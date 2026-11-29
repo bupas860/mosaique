@@ -999,7 +999,9 @@ async function gameAudit(page, baseUrl) {
       assert.equal(await page.evaluate("document.querySelector('.game-movement-help-button').getAttribute('aria-expanded')"), "true", "aide ouverte au clavier");
       await page.key("Escape");
     }
-    await page.focusAndActivate(`.game-decision-options button:nth-child(${index % 2 === 0 ? 1 : 2})`, "Enter");
+    const proposedDecision = await page.evaluate("(() => { const g = JSON.parse(sessionStorage.getItem('mosaique.game-session.v1')).active; return g.gameSet.situations[g.currentIndex].proposedDecision; })()");
+    const choice = index % 2 === 0 ? proposedDecision : (proposedDecision === "advance" ? "stay" : "advance");
+    await page.focusAndActivate(`.game-decision-options button:nth-child(${choice === "stay" ? 1 : 2})`, "Enter");
     await page.waitFor("Boolean(document.querySelector('section[aria-live=polite]'))", `feedback Jouer ${index + 1}`);
     const feedbackFocus = await page.evaluate(`(() => ({ matches: document.activeElement === document.querySelector("section[aria-live='polite'] h2"), active: document.activeElement?.outerHTML?.slice(0, 240), headings: [...document.querySelectorAll("section[aria-live='polite'] h2")].map((heading) => heading.outerHTML.slice(0, 240)) }))()`);
     assert.equal(feedbackFocus.matches, true, `focus sur le feedback Jouer ${index + 1} : ${JSON.stringify(feedbackFocus)}`);
@@ -1027,7 +1029,7 @@ async function gameAudit(page, baseUrl) {
   assert.equal(await page.evaluate("document.activeElement === document.querySelector('main h1')"), true, "focus sur le bilan Jouer");
   assert.equal(await page.evaluate("document.querySelectorAll('.summary-detail').length"), playedCount, "réponses au bilan Jouer");
   assert.equal(await page.evaluate("document.querySelectorAll('.game-journey__step').length"), playedCount, "parcours numéroté");
-  assert.equal(await page.evaluate("[...document.querySelectorAll('.summary-detail button[aria-expanded]')].every((button) => button.getAttribute('aria-expanded') === 'false')"), true, "dix réponses fermées par défaut");
+  assert.equal(await page.evaluate("[...document.querySelectorAll('.summary-detail button[aria-expanded]')].every((button) => button.getAttribute('aria-expanded') === 'false')"), true, "réponses fermées par défaut");
   assert.equal(await page.evaluate("document.querySelector('main').innerText.includes('Revoir mes réponses')"), false, "Revoir mes réponses absent");
   assert.ok(statuses.has("Lecture concordante") && statuses.has("Lecture différente"), `concordance et différence rencontrées : ${[...statuses].join(', ')}`);
   await page.focusAndActivate(".game-journey__step:nth-child(3)", "Enter");
@@ -1040,6 +1042,7 @@ async function gameAudit(page, baseUrl) {
   assert.ok(columns >= 2, "bilan en deux colonnes sur desktop");
   for (const width of [720, 360]) {
     await page.viewport(width, 900);
+    await page.waitFor("Boolean(document.querySelector('.game-summary__overview')) && document.querySelectorAll('main').length === 1 && document.querySelector('main').getBoundingClientRect().height > 0", `bilan rendu après redimensionnement ${width}px`);
     await pageAudit(page, `bilan Jouer reflow ${width}px`);
   }
   await page.viewport(1280);
@@ -1177,7 +1180,8 @@ async function deepLinksAndElea(page, baseUrl) {
   for (const hash of ["#/", "#/personnages", "#/jouer", "#/situations/X01", "#/situations/X13", "#/reperes"]) {
     await page.navigate(urlFor(baseUrl, hash, "?context=elea"));
     assert.equal(await page.evaluate("Boolean(document.querySelector('.public-nav'))"), false, `${hash} Éléa : navigation allégée`);
-    assert.equal(await page.evaluate("document.querySelector('.public-footer')?.textContent.trim()"), "La marche des privilèges", `${hash} Éléa : footer allégé`);
+    assert.equal(await page.evaluate("document.querySelector('.public-footer')?.textContent.trim()"), "La marche des privilèges — Pascal Busac · Code GPL-3.0-or-later · Contenus CC BY 4.0", `${hash} Éléa : footer allégé avec attribution`);
+    assert.equal(await page.evaluate("document.querySelectorAll('.public-footer a').length"), 0, `${hash} Éléa : aucun lien de sortie dans le footer`);
   }
   for (const query of ["?context=test", "?context=ELEA"]) {
     await page.navigate(urlFor(baseUrl, "#/personnages", query));

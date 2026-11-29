@@ -15,7 +15,7 @@ const spaces = [
   { label: "Personnages", href: PERSONNAGES_HASH, section: "personnages" },
   { label: "Situations", href: SITUATIONS_HASH, section: "situations" },
   { label: "Repères", href: REPERES_HASH, section: "reperes" },
-  { label: "Préparer une séance", href: "#/preparer", section: "teacher" },
+  { label: "Préparer une séance (mode enseignant·e·s)", href: "#/preparer", section: "teacher" },
 ] as const;
 
 function activeSection(route: AppRoute): string {
@@ -59,7 +59,7 @@ export default function PublicFrame({ route, routeKey, children }: PublicFramePr
         <li key={space.section} className={space.section === "teacher" ? "public-nav__teacher" : undefined}>
           <a
             href={space.href}
-            title={space.section === "teacher" ? "Espace enseignant : choisir les situations et les personnages, puis partager la séance" : undefined}
+            title={space.section === "teacher" ? "Espace enseignant·e·s : choisir les situations et les personnages, puis partager la séance" : undefined}
             aria-current={current === space.section ? "page" : undefined}
             onClick={mobile ? () => setMenuOpen(false) : undefined}
           >
