@@ -971,7 +971,8 @@ async function gameAudit(page, baseUrl) {
   await page.waitFor("Boolean(document.querySelector('.situation-card'))", "première situation Jouer");
   assert.equal(await page.evaluate("document.activeElement === document.querySelector('.situation-card h2')"), true, "focus sur la première situation Jouer");
   const statuses = new Set();
-  for (let index = 0; index < 10; index += 1) {
+  const playedCount = await page.evaluate("JSON.parse(sessionStorage.getItem('mosaique.game-session.v1')).active.gameSet.situationIds.length");
+  for (let index = 0; index < playedCount; index += 1) {
     const question = await page.evaluate(`(() => { const buttons = [...document.querySelectorAll('.game-decision-options button')]; const help = document.querySelector('.game-movement-help-button'); const helpStyle = getComputedStyle(help); return { prompt: document.querySelector('#game-decision-question')?.textContent.trim(), yes: buttons[0]?.textContent.trim(), no: buttons[1]?.textContent.trim(), helpHidden: document.querySelector('#game-movement-help')?.hidden, helpName: help?.getAttribute('aria-label'), heights: buttons.map((button) => button.getBoundingClientRect().height), backgrounds: buttons.map((button) => getComputedStyle(button).backgroundColor), borders: buttons.map((button) => getComputedStyle(button).borderTopWidth), borderColors: buttons.map((button) => getComputedStyle(button).borderTopColor), colors: buttons.map((button) => getComputedStyle(button).color), helpStyle: { height: help.getBoundingClientRect().height, background: helpStyle.backgroundColor, border: helpStyle.borderTopColor, color: helpStyle.color } }; })()`);
     assert.match(question.prompt, /^Pour .+, cette situation constitue-t-elle un obstacle\s?\?$/u, `question explicite ${index + 1}`);
     assert.match(question.yes, /^Oui — .+ reste sur place$/u, `option Oui ${index + 1}`);
@@ -1004,7 +1005,7 @@ async function gameAudit(page, baseUrl) {
     assert.equal(feedbackFocus.matches, true, `focus sur le feedback Jouer ${index + 1} : ${JSON.stringify(feedbackFocus)}`);
     const feedback = await page.evaluate(`(() => { const next = document.querySelector('.game-feedback__next button'); const details = document.querySelector('.game-feedback__details h3 button'); const statusElement = document.querySelector('.interpretation-status'); const status = statusElement?.querySelector('strong')?.textContent.trim(); const pieces = [...statusElement.children].map((element) => ({ text: element.textContent.trim(), rect: element.getBoundingClientRect().toJSON() })); return { status, pieces, action: next?.textContent.trim(), actionBeforeDetails: Boolean(next && details && (next.compareDocumentPosition(details) & Node.DOCUMENT_POSITION_FOLLOWING)), detailsExpanded: details?.getAttribute('aria-expanded') }; })()`);
     statuses.add(feedback.status);
-    assert.equal(feedback.action, index === 9 ? "Voir le bilan" : "Situation suivante", `action de progression ${index + 1}`);
+    assert.equal(feedback.action, index === playedCount - 1 ? "Voir le bilan" : "Situation suivante", `action de progression ${index + 1}`);
     assert.equal(feedback.actionBeforeDetails, true, `action avant l’analyse détaillée ${index + 1}`);
     assert.equal(feedback.detailsExpanded, "false", `analyse fermée par défaut ${index + 1}`);
     assert.ok(feedback.pieces.length >= 3 && feedback.pieces.every(({ text }) => text.length > 0), `bandeau composé d’éléments distincts ${index + 1}`);
@@ -1017,15 +1018,15 @@ async function gameAudit(page, baseUrl) {
       assert.ok(Math.abs(after.top - before.top) <= 1 && after.scrollY === before.scrollY, "aucun saut de scroll sur Comprendre");
     }
     await page.focusAndActivate(".game-feedback__next button", "Enter");
-    if (index < 9) {
-      await page.waitFor(`document.querySelector('.situation-panel')?.innerText.includes('Situation ${index + 2} / 10')`, `situation Jouer ${index + 2}`);
+    if (index < playedCount - 1) {
+      await page.waitFor(`document.querySelector('.situation-panel')?.innerText.includes('Situation ${index + 2} / ${playedCount}')`, `situation Jouer ${index + 2}`);
       assert.equal(await page.evaluate("document.activeElement === document.querySelector('.situation-card h2')"), true, `focus sur la situation Jouer ${index + 2}`);
     }
   }
   await page.waitFor("document.querySelector('h1')?.textContent.includes('Bilan de votre parcours')", "bilan Jouer");
   assert.equal(await page.evaluate("document.activeElement === document.querySelector('main h1')"), true, "focus sur le bilan Jouer");
-  assert.equal(await page.evaluate("document.querySelectorAll('.summary-detail').length"), 10, "10 réponses au bilan Jouer");
-  assert.equal(await page.evaluate("document.querySelectorAll('.game-journey__step').length"), 10, "parcours numéroté de 10 étapes");
+  assert.equal(await page.evaluate("document.querySelectorAll('.summary-detail').length"), playedCount, "réponses au bilan Jouer");
+  assert.equal(await page.evaluate("document.querySelectorAll('.game-journey__step').length"), playedCount, "parcours numéroté");
   assert.equal(await page.evaluate("[...document.querySelectorAll('.summary-detail button[aria-expanded]')].every((button) => button.getAttribute('aria-expanded') === 'false')"), true, "dix réponses fermées par défaut");
   assert.equal(await page.evaluate("document.querySelector('main').innerText.includes('Revoir mes réponses')"), false, "Revoir mes réponses absent");
   assert.ok(statuses.has("Lecture concordante") && statuses.has("Lecture différente"), `concordance et différence rencontrées : ${[...statuses].join(', ')}`);

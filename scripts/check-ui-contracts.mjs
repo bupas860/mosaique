@@ -60,7 +60,7 @@ for (const expected of [
   "loadGameSession", "clearActiveGame", "saveGamePreparation", "<GamePreparationPage",
   "<GamePage",
 ]) requireText(game, expected, "Parcours Jouer");
-for (const expected of ['version: 1', 'sessionStorage.getItem(STORAGE_KEY)', 'sessionStorage.setItem(STORAGE_KEY', 'isConfigured ? total < 1 || total > maximum : total !== 10', 'new Set(situationIds).size !== total', 'saveActiveGame', 'clearActiveGame']) requireText(gameSession, expected, "Session Jouer");
+for (const expected of ['version: 1', 'sessionStorage.getItem(STORAGE_KEY)', 'sessionStorage.setItem(STORAGE_KEY', 'isConfigured ? total < 1 || total > maximum : total !== 10 && !(value.selectedModeId === "discovery" && total === 8)', 'new Set(situationIds).size !== total', 'saveActiveGame', 'clearActiveGame']) requireText(gameSession, expected, "Session Jouer");
 for (const expected of [
   "Préparer votre partie", "1. Choisissez un mode", "2. Choisissez votre personnage",
   "Recommandé pour découvrir la marche des privilèges", "Commencer la partie", "Personnage sélectionné",

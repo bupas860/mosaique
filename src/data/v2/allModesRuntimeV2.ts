@@ -57,6 +57,11 @@ type DiscoveryRules = {
 };
 
 const discoveryRules = discoveryJson.rules as unknown as DiscoveryRules;
+// Shorter default play format; editorial source rules remain intact for traceability.
+export const DISCOVERY_PLAY_QUOTAS = { "visible-obstacles": 2, "ordinary-norms": 3, "invisible-effects": 3 } as const;
+export const DISCOVERY_PLAY_COUNT = 8;
+const discoveryPlayObstacleRange = { minimum: 3, maximum: 5 } as const;
+
 const generalCharacterIds = new Set((generalGalleryJson.characters as readonly { id: string }[]).map(({ id }) => id));
 const intersectionalCharacterIds = new Set((intersectionalGalleryJson.characters as readonly { id: string }[]).map(({ id }) => id));
 
@@ -134,9 +139,10 @@ function createResolvedGameSet(
   configured = false,
 ): RuntimeGameSetV2 {
   const maximum = modeId === "intersectionalities" ? 16 : modeId === "discovery" ? 45 : normalizedBanks[modeId].situations.length;
+  const expected = modeId === "discovery" ? DISCOVERY_PLAY_COUNT : 10;
   if (configured
     ? (selected.length < 1 || selected.length > maximum || new Set(selected.map(({ id }) => id)).size !== selected.length)
-    : (selected.length !== 10 || new Set(selected.map(({ id }) => id)).size !== 10)) {
+    : (selected.length !== expected || new Set(selected.map(({ id }) => id)).size !== expected)) {
     runtimeError(`mode ${modeId} — personnage ${characterId} — nombre de situations uniques incompatible`);
   }
   const situations = Object.freeze(selected.map((situation) => resolveSituation(situation, modeId, characterId)));
@@ -199,9 +205,9 @@ export function createDiscoveryGameSet(characterId: CharacterIdV2, random: Runti
     sourceBanks,
     characterId,
     random,
-    discoveryRules.quotas,
+    DISCOVERY_PLAY_QUOTAS,
     discoveryRules.characterRequirements[characterId],
-    discoveryRules.obstacleRangePerCharacter,
+    discoveryPlayObstacleRange,
   );
   return createResolvedGameSet("discovery", characterId, selected);
 }

@@ -21,15 +21,27 @@ try{
  await p.getByRole("button",{name:"Commencer la partie"}).click();
  const snap=()=>p.evaluate(()=>JSON.parse(sessionStorage.getItem("mosaique.game-session.v1")).active);
  await p.getByRole("button",{name:/^Oui —/}).waitFor();const played=(await snap()).gameSet.situationIds;
+ assert.equal(played.length,free?8:ids.length);
  for(let i=0;i<played.length;i++){
  await p.getByRole("button",{name:i%2===0?/^Oui —/:/^Non —/}).click();
  await p.getByRole("button",{name:i===played.length-1?"Voir le bilan":"Situation suivante"}).click();
  }
  await p.getByRole("heading",{name:"Bilan de votre parcours"}).waitFor();
  assert.equal(await p.locator("[data-proposed-portrait]").count(),cs.length);
+ assert.equal(await p.getByRole("heading",{name:"Récapitulatif de vos réponses",exact:true}).count(),1);
+ assert.equal(await p.getByRole("button",{name:"Par situation",exact:true}).count(),0);
+ assert.equal(await p.locator(".summary-detail").count(),played.length);
+ assert.ok(await p.locator(".summary-detail button[aria-expanded]").evaluateAll(es=>es.every(e=>e.getAttribute("aria-expanded")==="false")));
+ await p.locator("#open-advanced-debrief").click();
+ await p.getByRole("heading",{name:"Comprendre les parcours",exact:true}).waitFor();
+ assert.equal(await p.locator(".game-summary__walk").count(),0);
+ await p.getByRole("button",{name:/Retour au bilan de ma partie/}).click();
+ await p.getByRole("heading",{name:"Bilan de votre parcours"}).waitFor();
+ assert.equal(await p.locator(".game-summary__walk").count(),1);
  await p.waitForFunction(()=>[...document.querySelectorAll("[data-proposed-portrait] img")].length===document.querySelectorAll("[data-proposed-portrait]").length&&[...document.querySelectorAll("[data-proposed-portrait] img")].every(i=>i.complete&&i.naturalWidth>0));
  if(!free&&mode==="discovery"){await p.locator("[data-walk-character=P02]").scrollIntoViewIfNeeded();await p.screenshot({path:join(process.env.VISUAL_DIR || tmpdir(), "mosaique-summary-portraits.png")});}
  for(const c of cs){
+ if(await p.getByRole("button",{name:/Retour au bilan de ma partie/}).count()) await p.getByRole("button",{name:/Retour au bilan de ma partie/}).click();
  const marker=p.locator("[data-proposed-portrait="+c+"]");
  const expected=played.reduce((n,id)=>n+Number(canonical[id].effectsByCharacter[c]==="advance"),0);
  assert.ok((await marker.getAttribute("aria-label")).endsWith(expected+" pas sur "+played.length));
@@ -67,8 +79,8 @@ try{
  assert.equal(await comparison.locator("[data-debrief-comparison-character]").count(),cs.length);
  for(const c of cs){
  const card=comparison.locator("[data-debrief-comparison-character="+c+"]");
- const name=await p.locator("[data-profile-name="+c+"]").innerText();
- const characterName=name.replace(/\s*[↓▾▸]\s*$/,"").trim();
+ const name=await card.locator("h4").first().innerText();
+ const characterName=name.replace(" — Votre personnage","").trim();
  assert.equal(await card.locator("[data-journey-explanation]").innerText(),canonical[id].feedbacksByCharacter[c].explanation.replaceAll("[Prénom]",characterName));
  assert.equal(await card.locator(".interpretation-comparison").count(),Number(c===cs[0]));
  }
@@ -76,10 +88,16 @@ try{
  await comparison.locator("[data-debrief-scene] img").scrollIntoViewIfNeeded();
  await comparison.locator("[data-debrief-scene] img").evaluate(img=>img.decode());
  await p.screenshot({path:join(process.env.VISUAL_DIR || tmpdir(),"mosaique-debrief-"+mode+"-"+viewport.width+".png")});
+ await p.getByRole("button",{name:/Retour au bilan de ma partie/}).click();
  await p.locator("[data-profile-name="+cs.at(-1)+"]").click();
  await p.locator("[data-character-journey="+cs.at(-1)+"]").waitFor();
  assert.equal(await p.getByRole("button",{name:"Par personnage",exact:true}).getAttribute("aria-pressed"),"true");
  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ await p.getByRole("button",{name:/Retour au bilan de ma partie/}).click();
+ assert.equal(await p.getByRole("button",{name:"Par situation",exact:true}).count(),0);
+ await p.reload();
+ await p.getByRole("heading",{name:"Bilan de votre parcours"}).waitFor();
+ assert.equal(await p.locator(".summary-detail").count(),played.length);
  assert.deepEqual(errors,[]);
  console.log("SUMMARY_OK",mode,free?"libre":"personnalise",cs.length,played.length);
  await p.close();

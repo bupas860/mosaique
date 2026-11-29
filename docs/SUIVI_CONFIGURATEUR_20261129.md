@@ -108,3 +108,8 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - Les portraits et prénoms de la marche finale conduisent directement au personnage correspondant dans le débriefing ; pas de grand panneau dans la marche.
 - Réponses du joueur uniquement pour le personnage incarné. Corpus, moteur et illustrations inchangés.
 - Compilation et contrat UI OK ; lint 0 erreur, 6 avertissements préexistants. Tests Chromium : découverte personnalisée, intersectionnalités et découverte libre ; 126 explications, textes, images, positions et comparaison vérifiés.
+
+## Durée de la partie et séparation des bilans
+- Mode Découverte : huit situations (2 V, 3 N, 3 I), deux protections, 3 à 5 obstacles, contraintes et ordre conservés. Autres modes libres à dix ; séances personnalisées inchangées.
+- Bilan personnel par défaut et analyse approfondie facultative, avec retour explicite au bilan.
+- Recette : 440 parties générées, compilation, contrats UI, frontières des bundles et trois parcours Chromium réussis ; 108 explications contrôlées. Simulation de reprise à dix, fin à dix puis rejeu à huit réussie. Recette historique intégrale non relancée.

@@ -72,7 +72,7 @@ export default function PrivilegeMargin({
             <span className="flex items-center gap-2"><span className="h-3 w-3 rounded-full border-2 border-dashed border-slate-700 bg-white" />Position selon l’interprétation proposée</span>
           </div>
         )}
-        {proposedPositions && <p className="mt-2 text-sm text-slate-600">Cliquez sur un prénom ou un portrait pour découvrir le profil et le parcours de chaque personnage.</p>}
+        {proposedPositions && <p className="mt-2 text-sm text-slate-600">Cliquez sur un prénom ou un portrait pour ouvrir l’analyse approfondie de son parcours.</p>}
       </header>
 
       <div className="mb-3 flex justify-between text-sm text-slate-600">

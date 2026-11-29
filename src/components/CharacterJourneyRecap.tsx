@@ -13,6 +13,8 @@ import Illustration from "./Illustration";
 import InterpretationComparison from "./InterpretationComparison";
 
 interface Props {
+  personalOnly?: boolean;
+  onReturn?: () => void;
   characters: readonly GameCharacterV2[];
   situations: readonly RuntimeSituationV2[];
   history: readonly ChoiceHistoryEntryV2[];
@@ -27,10 +29,10 @@ const step = (decision: string | undefined) => Number(decision === "advance");
 const movement = (decision: string) => decision === "advance" ? "Avance d’un pas" : "Reste sur place";
 const namedMovement = (name: string, decision: string) => name + (decision === "advance" ? " avance" : " reste sur place");
 
-export default function CharacterJourneyRecap({ characters, situations, history, selectedCharacterId, selectedModeId, viewedCharacterId, onCharacterChange, mode, onModeChange }: Props) {
+export default function CharacterJourneyRecap({ personalOnly = false, onReturn, characters, situations, history, selectedCharacterId, selectedModeId, viewedCharacterId, onCharacterChange, mode, onModeChange }: Props) {
   const [openRecap, setOpenRecap] = useState<number>();
   const [viewedSituationIndex, setViewedSituationIndex] = useState(0);
-  const character = characters.find(c => c.id === viewedCharacterId) ?? characters[0];
+  const character = characters.find(c => c.id === (personalOnly ? selectedCharacterId : viewedCharacterId)) ?? characters[0];
   const playedCharacter = characters.find(c => c.id === selectedCharacterId) ?? character;
   const biography = summariesJson.summaries.find(c => c.id === character.id);
   const isSelected = character.id === selectedCharacterId;
@@ -75,14 +77,15 @@ export default function CharacterJourneyRecap({ characters, situations, history,
   }
   const tabClass = (active: boolean) => `rounded-lg border px-4 py-2 font-bold ${active ? "border-blue-700 bg-blue-700 text-white" : "border-slate-300 bg-white text-blue-950 hover:bg-blue-50"}`;
   return <section id="game-debrief" className="game-summary__recap app-surface rounded-xl border border-slate-300 p-3 sm:p-5" aria-labelledby="game-summary-recap-title">
-    <h2 id="game-summary-recap-title" tabIndex={-1}>Comprendre les parcours</h2>
-    <p className="mt-2 text-slate-700">Revenez sur les situations vécues et comparez les effets des obstacles selon les personnages. Avancer signifie que la situation ne constitue pas un obstacle pour le personnage.</p>
+    {onReturn && <button type="button" onClick={onReturn} className="mb-4 rounded-lg border border-slate-400 bg-white px-4 py-2 font-semibold text-blue-900 hover:bg-blue-50">← Retour au bilan de ma partie</button>}
+    {personalOnly ? <h2 id="game-summary-recap-title" tabIndex={-1}>Récapitulatif de vos réponses</h2> : <h1 id="game-summary-recap-title" tabIndex={-1} className="text-2xl font-bold text-blue-950">Comprendre les parcours</h1>}
+    {!personalOnly && <><p className="mt-2 text-slate-700">Revenez sur les situations vécues et comparez les effets des obstacles selon les personnages. Avancer signifie que la situation ne constitue pas un obstacle pour le personnage.</p>
     <div role="group" aria-label="Mode de consultation du bilan" className="mt-4 flex flex-wrap gap-2">
       <button type="button" aria-pressed={mode === "character"} className={tabClass(mode === "character")} onClick={() => onModeChange("character")}>Par personnage</button>
       <button type="button" aria-pressed={mode === "situation"} className={tabClass(mode === "situation")} onClick={() => onModeChange("situation")}>Par situation</button>
-    </div>
-    {mode === "character" ? <div className="mt-4" data-character-journey={character.id}>
-      <div role="group" aria-label="Choisir le personnage à consulter" className="flex flex-wrap gap-2">
+    </div></>}
+    {personalOnly || mode === "character" ? <div className="mt-4" data-character-journey={character.id}>
+      {!personalOnly && <><div role="group" aria-label="Choisir le personnage à consulter" className="flex flex-wrap gap-2">
         {characters.map(c => <button key={c.id} type="button" data-debrief-character={c.id} aria-pressed={character.id === c.id} onClick={() => onCharacterChange(c.id)} className={`flex min-w-0 items-center gap-2 rounded-lg border p-2 text-left text-sm ${character.id === c.id ? "border-blue-700 bg-blue-100 ring-1 ring-blue-700" : "border-slate-300 bg-white hover:bg-blue-50"}`}>
           <CharacterPortrait characterId={c.id} characterName={c.name} image={c.image} accentColor={c.accentColor} size="progress" decorative className="h-9 w-9 shrink-0" />
           <span><strong>{c.name}</strong>{c.id === selectedCharacterId && <span className="block text-xs">Votre personnage</span>}</span>
@@ -94,7 +97,7 @@ export default function CharacterJourneyRecap({ characters, situations, history,
         <p className="mt-2 text-sm leading-relaxed">{biography?.shortDescription}</p>
         <div className="mt-3 font-semibold" data-journey-total>{isSelected && <p>Vos réponses : {actual()} pas sur {situations.length} possibles.</p>}<p>Interprétation proposée : {total(character.id)} pas sur {situations.length} possibles.</p></div>
         <p className="mt-2 text-xs text-slate-600">La position cumulée indique les pas effectués depuis le départ. {isSelected ? "Vos réponses sont distinguées de l’interprétation proposée." : "Ce parcours correspond à l’interprétation pédagogique, pas aux réponses d’un autre élève."}</p>
-      </div>
+      </div></>}
       <ol>{situations.map((s, index) => {
         const entry = historyById.get(s.id);
         const decision = s.movements[character.id];

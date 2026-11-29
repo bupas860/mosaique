@@ -116,8 +116,9 @@ function validateOrder(game: RuntimeGameSetV2): void {
 }
 
 function validateGame(game: RuntimeGameSetV2): void {
-  assert(game.situations.length === 10 && game.situationIds.length === 10, game.modeId + " : dix cartes attendues");
-  assert(new Set(game.situationIds).size === 10, game.modeId + " : identifiants dupliqués");
+  const expected = game.modeId === "discovery" ? 8 : 10;
+  assert(game.situations.length === expected && game.situationIds.length === expected, game.modeId + " : nombre de cartes attendu");
+  assert(new Set(game.situationIds).size === expected, game.modeId + " : identifiants dupliqués");
   assert(game.situations.every((situation, index) => situation.id === game.situationIds[index]), game.modeId + " : ordre ids/objets divergent");
   assert(game.situations.every(({ proposedDecision, feedback, image }) => (proposedDecision === "advance" || proposedDecision === "stay") && feedback.decision === proposedDecision && feedback.explanation.length > 0 && image === null), game.modeId + " : décision, feedback ou image invalide");
   if (game.modeId === "discovery") {
@@ -126,11 +127,11 @@ function validateGame(game: RuntimeGameSetV2): void {
       assert(situation.originMode !== "intersectionalities" && !situation.id.startsWith("X"), "Découverte : carte X interdite");
       quotas[situation.originMode] += 1;
     }
-    assert(quotas["visible-obstacles"] === 3 && quotas["ordinary-norms"] === 3 && quotas["invisible-effects"] === 4, "Découverte : quotas invalides");
+    assert(quotas["visible-obstacles"] === 2 && quotas["ordinary-norms"] === 3 && quotas["invisible-effects"] === 3, "Découverte : quotas invalides");
     const protections = game.situations.filter(({ protective }) => protective);
     assert(protections.length === 2 && new Set(protections.map(({ originMode }) => originMode)).size === 2, "Découverte : protections invalides");
     for (const originMode of Object.keys(quotas) as Array<keyof typeof quotas>) assert(game.situations.some((item) => item.originMode === originMode && item.proposedDecision === "stay"), "Découverte : famille sans obstacle " + originMode);
-    assert(countObstacles(game) >= 3 && countObstacles(game) <= 7, "Découverte : obstacles hors limites");
+    assert(countObstacles(game) >= 3 && countObstacles(game) <= 5, "Découverte : obstacles hors limites");
     if (game.characterId === "P04") assert(game.situationIds.includes("I16"), "Découverte/Arthur : I16 absente");
     if (game.characterId === "P02" || game.characterId === "P06") assert(game.situationIds.includes("I12") || game.situationIds.includes("I13"), "Découverte : I12/I13 absente");
     if (game.characterId === "P07") assert(game.situationIds.includes("I13"), "Découverte/Camille : I13 absente");
@@ -240,7 +241,7 @@ for (const characterId of generalIds) {
       matchesProposedInterpretation: index % 2 === 0,
     }));
     const familySummary = summarizeDiscoveryChoices("discovery", history);
-    assert(JSON.stringify(familySummary.map(({ total }) => total)) === JSON.stringify([3, 3, 4]), "Découverte : dénominateurs du bilan par famille invalides");
+    assert(JSON.stringify(familySummary.map(({ total }) => total)) === JSON.stringify([2, 3, 3]), "Découverte : dénominateurs du bilan par famille invalides");
     assert(familySummary.reduce((sum, family) => sum + family.concordances, 0) === history.filter(({ matchesProposedInterpretation }) => matchesProposedInterpretation).length, "Découverte : concordances par famille divergentes du total global");
   }
 }

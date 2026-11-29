@@ -46,7 +46,8 @@ function isValidActiveGame(value: unknown): value is ActiveGameSnapshot {
   const maximum = value.selectedModeId === "intersectionalities" ? 16
     : value.selectedModeId === "discovery" ? 45
     : value.selectedModeId === "ordinary-norms" ? 13 : 16;
-  if (isConfigured ? total < 1 || total > maximum : total !== 10) return false;
+  // Keep old ten-situation discovery snapshots readable after the shorter default.
+  if (isConfigured ? total < 1 || total > maximum : total !== 10 && !(value.selectedModeId === "discovery" && total === 8)) return false;
   if (situations.length !== total || new Set(situationIds).size !== total ||
       !situations.every((situation, index) => isObject(situation) && situation.id === situationIds[index])) return false;
   if (!Number.isInteger(value.currentIndex) || (value.currentIndex as number) < 0 || (value.currentIndex as number) >= total) return false;
