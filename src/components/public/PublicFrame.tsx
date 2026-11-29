@@ -15,10 +15,12 @@ const spaces = [
   { label: "Personnages", href: PERSONNAGES_HASH, section: "personnages" },
   { label: "Situations", href: SITUATIONS_HASH, section: "situations" },
   { label: "Repères", href: REPERES_HASH, section: "reperes" },
+  { label: "Préparer une séance", href: "#/preparer", section: "teacher" },
 ] as const;
 
 function activeSection(route: AppRoute): string {
   if (route.kind === "game") return "game";
+  if (route.kind === "teacher-configurator") return "teacher";
   if (route.kind === "explorer-characters" || route.kind === "character-biography" || route.kind === "characters-words" || route.kind === "character-quiz") return "personnages";
   if (route.kind === "situations" || route.kind === "situations-focal" || route.kind === "situation-detail" || route.kind === "situation-quiz") return "situations";
   if (route.kind === "reperes" || route.kind === "repere-detail") return "reperes";
@@ -54,9 +56,10 @@ export default function PublicFrame({ route, routeKey, children }: PublicFramePr
   const links = (mobile: boolean) => (
     <ul className={mobile ? "public-nav__mobile-list" : "public-nav__desktop-list"}>
       {spaces.map((space) => (
-        <li key={space.section}>
+        <li key={space.section} className={space.section === "teacher" ? "public-nav__teacher" : undefined}>
           <a
             href={space.href}
+            title={space.section === "teacher" ? "Espace enseignant : choisir les situations et les personnages, puis partager la séance" : undefined}
             aria-current={current === space.section ? "page" : undefined}
             onClick={mobile ? () => setMenuOpen(false) : undefined}
           >

@@ -15,11 +15,6 @@ export default function PublicHomePage() {
           <a className="home-primary-link" href="#/jouer">Commencer une partie</a>
         </div>
       </div>
-      <a className="home-teacher-link" href="#/preparer" aria-labelledby="home-teacher-title" aria-describedby="home-teacher-description">
-        <span className="home-teacher-link__label">Espace enseignant</span>
-        <span id="home-teacher-title" className="home-teacher-link__title">Préparer une séance <span aria-hidden="true">→</span></span>
-        <span id="home-teacher-description" className="home-teacher-link__description">Choisissez les situations et les personnages, puis partagez le lien ou le QR code avec votre classe.</span>
-      </a>
     </section>
     <aside className="home-introduction">
       <div className="home-introduction__inner">

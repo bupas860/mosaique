@@ -86,3 +86,8 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - Le bouton de jeu bleu reste au centre de la zone d’introduction. Un encadré pourpre « Espace enseignant — Préparer une séance » est séparé, en haut à droite sur ordinateur, avec explication courte et lien unique cliquable.
 - Sur téléphone, l’encadré est placé avant l’illustration, après le bouton de jeu ; largeur réduite sur tablette pour éviter tout chevauchement.
 - Compilation réussie et recette Chromium à 320, 390, 768, 1024 et 1440 px : absence de chevauchement et de débordement horizontal, accès au configurateur au clavier et aucune erreur JavaScript. Captures ordinateur/téléphone examinées. Aucune modification du moteur.
+
+## Accueil — correction après retour visuel
+- Encadré flottant retiré ; accès « Préparer une séance » dans la navigation commune, en pourpre sur fond rose pâle, séparé par un filet. Les quatre entrées générales sont bleues.
+- État actif, survol, clavier et menu mobile conservés ; navigation générale toujours masquée en contexte Éléa et séance élève.
+- Compilation, contrôles navigation et Éléa, lint (0 erreur, 6 avertissements préexistants), et tests Chromium à 320, 390, 768, 1024 et 1440 px réussis. Capture bureau examinée.
