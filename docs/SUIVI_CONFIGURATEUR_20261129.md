@@ -96,3 +96,9 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - Caractéristiques courtes en petites étiquettes rectangulaires à coins arrondis ; phrases longues (> 32 caractères) en texte courant, sans fond ni bordure. Contenus canoniques inchangés.
 - Cartes de préparation : portrait, nom et âge en tête ; caractéristiques et sélection sur une zone plus large sous le portrait. Profil sélectionné : protection contre les débordements.
 - Reconstruction Atlas réussie. Test Chromium de la séance intersectionnelle Alex/Charlie/Lou : 1440, 1024, 768, 390 et 320 px ; absence de débordement, descriptions intactes, lancement de la partie fonctionnel.
+
+## Clarification des positions cumulées
+- Pour chaque situation du bilan : « Avance d’un pas » ou « Reste sur place », puis « Position cumulée : N pas ».
+- Total final sur le nombre de situations ; distinction explicite entre réponses du joueur et interprétation proposée pour le personnage incarné.
+- Formulation expliquée dans le récapitulatif ; moteur et corpus inchangés.
+- Compilation OK ; tests navigateur découverte personnalisée, intersectionnalités personnalisées et découverte libre OK (126 explications vérifiées).

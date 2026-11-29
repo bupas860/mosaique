@@ -43,12 +43,13 @@ try{
  const row=journey.locator("[data-journey-situation="+id+"]");
  const feedback=canonical[id].feedbacksByCharacter[c];
  position+=Number(feedback.decision==="advance");
- assert.ok((await row.locator("summary").innerText()).includes(position+"/"+played.length+" pas proposés"));
+ assert.ok((await row.locator("summary").innerText()).includes("Position cumulée : "+position+" pas"));
  await row.locator("summary").click();
  assert.equal(await row.locator("[data-journey-explanation]").innerText(),feedback.explanation.replaceAll("[Prénom]",(await profile.locator("p").first().innerText())));
  assert.equal((await row.locator("summary").innerText()).includes("Votre réponse :"),c===cs[0]);
  tested++;
  }
+ assert.ok((await journey.locator("[data-journey-total]").innerText()).includes(expected+" pas sur "+played.length+" possibles"));
  if(!free&&c===cs.at(-1)){await profile.scrollIntoViewIfNeeded();await p.screenshot({path:join(process.env.VISUAL_DIR || tmpdir(), "mosaique-summary-profile-"+mode+".png")});}
  await p.locator("[data-profile-name="+c+"]").click();assert.equal(await profile.count(),0);
  }
