@@ -11,8 +11,15 @@ export default function PublicHomePage() {
         <h1 id="home-title" className="home-hero__title">La marche des privilèges</h1>
         <div className="home-hero__paths" aria-hidden="true" />
         <p className="home-hero__intro">Incarnez un personnage et observez comment des situations ordinaires peuvent réduire ou élargir sa marge de manœuvre.</p>
-        <div className="home-hero__action"><a className="home-primary-link" href="#/jouer">Commencer une partie</a><div className="mt-3"><a className="inline-block rounded-lg bg-white/90 px-4 py-3 font-bold text-blue-900 underline underline-offset-4" href="#/preparer">Préparer une séance (enseignants)</a><p className="mt-2 max-w-md rounded-md bg-white/90 px-3 py-2 text-sm leading-snug text-slate-800">Choisissez les situations et les personnages de votre séance, puis partagez le lien ou le QR code avec votre classe.</p></div></div>
+        <div className="home-hero__action">
+          <a className="home-primary-link" href="#/jouer">Commencer une partie</a>
+        </div>
       </div>
+      <a className="home-teacher-link" href="#/preparer" aria-labelledby="home-teacher-title" aria-describedby="home-teacher-description">
+        <span className="home-teacher-link__label">Espace enseignant</span>
+        <span id="home-teacher-title" className="home-teacher-link__title">Préparer une séance <span aria-hidden="true">→</span></span>
+        <span id="home-teacher-description" className="home-teacher-link__description">Choisissez les situations et les personnages, puis partagez le lien ou le QR code avec votre classe.</span>
+      </a>
     </section>
     <aside className="home-introduction">
       <div className="home-introduction__inner">

@@ -81,3 +81,8 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - Sources éditoriales requises récupérées depuis le dépôt documentaire privé, hors du dépôt public ; 14 empreintes Git vérifiées. Les six contrôles auparavant bloqués (Situations, Personnages, Repères, Mots utiles et deux quiz) sont réussis. Aucun corpus canonique modifié.
 - Recette clavier historique isolée réussie après mise à jour de Vite. La validation intégrale de la recette historique reste distincte.
 - Avant publication : vérifier la recette intégrale, établir la correspondance avec la branche et le pipeline Forge actifs, préparer le retour arrière, puis obtenir la validation explicite de la publication. Ne pas fusionner main ni déclencher Pages prématurément.
+
+## Retouche de l’accueil — espace enseignant
+- Le bouton de jeu bleu reste au centre de la zone d’introduction. Un encadré pourpre « Espace enseignant — Préparer une séance » est séparé, en haut à droite sur ordinateur, avec explication courte et lien unique cliquable.
+- Sur téléphone, l’encadré est placé avant l’illustration, après le bouton de jeu ; largeur réduite sur tablette pour éviter tout chevauchement.
+- Compilation réussie et recette Chromium à 320, 390, 768, 1024 et 1440 px : absence de chevauchement et de débordement horizontal, accès au configurateur au clavier et aucune erreur JavaScript. Captures ordinateur/téléphone examinées. Aucune modification du moteur.

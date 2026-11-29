@@ -426,6 +426,80 @@ a {
   transform: translateY(1px);
 }
 
+.home-teacher-link {
+  position: absolute;
+  z-index: 3;
+  top: clamp(1rem, 3vw, 2rem);
+  right: clamp(1rem, 4vw, 3rem);
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  width: min(19rem, 35%);
+  padding: 1rem 1.2rem;
+  border: 1px solid #884873;
+  border-radius: 0.85rem;
+  background: #69234f;
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 5px 18px rgb(65 19 53 / 0.18);
+}
+
+.home-teacher-link:hover {
+  background: #551a41;
+  color: #fff;
+}
+
+.home-teacher-link:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 6px #69234f;
+}
+
+.home-teacher-link__label {
+  color: #f5d6e8;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.home-teacher-link__title {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem;
+  font-size: 1.125rem;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+.home-teacher-link__description {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #fff;
+}
+
+@media (min-width: 48rem) and (max-width: 64rem) {
+  .home-teacher-link {
+    width: min(19rem, 30%);
+    padding: 0.85rem;
+  }
+}
+
+@media (max-width: 47.999rem) {
+  .home-hero .home-teacher-link {
+    position: relative;
+    inset: auto;
+    grid-row: 2;
+    width: auto;
+    margin: 0.9rem clamp(1rem, 5vw, 2rem) 1.2rem;
+  }
+
+  .home-hero .home-hero__visual {
+    grid-row: 3;
+  }
+}
+
 .home-introduction {
   position: relative;
   padding: clamp(1.75rem, 3.5vw, 3rem) var(--ds-page-padding);
