@@ -91,3 +91,8 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - Encadré flottant retiré ; accès « Préparer une séance » dans la navigation commune, en pourpre sur fond rose pâle, séparé par un filet. Les quatre entrées générales sont bleues.
 - État actif, survol, clavier et menu mobile conservés ; navigation générale toujours masquée en contexte Éléa et séance élève.
 - Compilation, contrôles navigation et Éléa, lint (0 erreur, 6 avertissements préexistants), et tests Chromium à 320, 390, 768, 1024 et 1440 px réussis. Capture bureau examinée.
+
+## Lisibilité des caractéristiques des personnages
+- Caractéristiques courtes en petites étiquettes rectangulaires à coins arrondis ; phrases longues (> 32 caractères) en texte courant, sans fond ni bordure. Contenus canoniques inchangés.
+- Cartes de préparation : portrait, nom et âge en tête ; caractéristiques et sélection sur une zone plus large sous le portrait. Profil sélectionné : protection contre les débordements.
+- Reconstruction Atlas réussie. Test Chromium de la séance intersectionnelle Alex/Charlie/Lou : 1440, 1024, 768, 390 et 320 px ; absence de débordement, descriptions intactes, lancement de la partie fonctionnel.

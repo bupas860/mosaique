@@ -10,7 +10,7 @@ export default function CharacterPublicTags({ characterId, className = "" }: Pro
   const tags = getCharacterPublicTagsV2(characterId);
   return (
     <ul className={`character-markers ${className}`} aria-label="Caractéristiques publiques du personnage">
-      {tags.map((tag) => <li key={tag}>{tag}</li>)}
+      {tags.map((tag) => <li key={tag} className={tag.length > 32 ? "character-markers__description" : undefined}>{tag}</li>)}
     </ul>
   );
 }
