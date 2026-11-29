@@ -102,3 +102,9 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - Total final sur le nombre de situations ; distinction explicite entre réponses du joueur et interprétation proposée pour le personnage incarné.
 - Formulation expliquée dans le récapitulatif ; moteur et corpus inchangés.
 - Compilation OK ; tests navigateur découverte personnalisée, intersectionnalités personnalisées et découverte libre OK (126 explications vérifiées).
+
+## Bilan — comprendre les parcours
+- Débriefing unifié sous la marche : consultation par personnage (portraits, profil, positions cumulées, situation intégrale illustrée, explication) et par situation (scène unique, comparaison des personnages).
+- Les portraits et prénoms de la marche finale conduisent directement au personnage correspondant dans le débriefing ; pas de grand panneau dans la marche.
+- Réponses du joueur uniquement pour le personnage incarné. Corpus, moteur et illustrations inchangés.
+- Compilation et contrat UI OK ; lint 0 erreur, 6 avertissements préexistants. Tests Chromium : découverte personnalisée, intersectionnalités et découverte libre ; 126 explications, textes, images, positions et comparaison vérifiés.

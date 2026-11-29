@@ -34,25 +34,51 @@ try{
  const expected=played.reduce((n,id)=>n+Number(canonical[id].effectsByCharacter[c]==="advance"),0);
  assert.ok((await marker.getAttribute("aria-label")).endsWith(expected+" pas sur "+played.length));
  await marker.click();
- const profile=p.locator("[data-walk-profile="+c+"]");await profile.waitFor();
- const journey=profile.locator("[data-character-journey="+c+"]");
- await journey.locator(":scope > details > summary").click();
+ const journey=p.locator("[data-character-journey="+c+"]");await journey.waitFor();
+ assert.equal(await p.locator("[data-walk-profile]").count(),0);
+ assert.equal(await p.locator("[data-debrief-character="+c+"]").getAttribute("aria-pressed"),"true");
+ const name=(await p.locator("[data-debrief-character="+c+"] strong").innerText());
  assert.equal(await journey.locator("[data-journey-situation]").count(),played.length);
  let position=0;
  for(const id of played){
  const row=journey.locator("[data-journey-situation="+id+"]");
  const feedback=canonical[id].feedbacksByCharacter[c];
  position+=Number(feedback.decision==="advance");
- assert.ok((await row.locator("summary").innerText()).includes("Position cumulée : "+position+" pas"));
- await row.locator("summary").click();
- assert.equal(await row.locator("[data-journey-explanation]").innerText(),feedback.explanation.replaceAll("[Prénom]",(await profile.locator("p").first().innerText())));
- assert.equal((await row.locator("summary").innerText()).includes("Votre réponse :"),c===cs[0]);
+ const button=row.locator("h3 button");
+ assert.ok((await button.innerText()).includes("Position cumulée : "+position+" pas"));
+ if(await button.getAttribute("aria-expanded")==="false") await button.click();
+ assert.equal(await row.locator("[data-journey-explanation]").innerText(),feedback.explanation.replaceAll("[Prénom]",name));
+ const scene=row.locator("[data-debrief-scene]");
+ assert.ok((await scene.innerText()).includes(canonical[id].playerText.replaceAll("[Prénom]",name)));
+ assert.ok((await scene.innerText()).includes("Pour "+name+", cette situation constitue-t-elle un obstacle"));
+ await scene.locator("img").scrollIntoViewIfNeeded();
+ await scene.locator("img").evaluate(img=>img.decode());
+ assert.equal((await button.innerText()).includes("Votre réponse :"),c===cs[0]);
  tested++;
  }
  assert.ok((await journey.locator("[data-journey-total]").innerText()).includes(expected+" pas sur "+played.length+" possibles"));
- if(!free&&c===cs.at(-1)){await profile.scrollIntoViewIfNeeded();await p.screenshot({path:join(process.env.VISUAL_DIR || tmpdir(), "mosaique-summary-profile-"+mode+".png")});}
- await p.locator("[data-profile-name="+c+"]").click();assert.equal(await profile.count(),0);
  }
+ await p.getByRole("button",{name:"Par situation",exact:true}).click();
+ const comparison=p.locator("[data-debrief-by-situation]");
+ for(let i=0;i<played.length;i++){
+ await comparison.locator("select").selectOption(String(i));
+ const id=played[i];
+ assert.equal(await comparison.locator("[data-debrief-scene]").count(),1);
+ assert.equal(await comparison.locator("[data-debrief-comparison-character]").count(),cs.length);
+ for(const c of cs){
+ const card=comparison.locator("[data-debrief-comparison-character="+c+"]");
+ const name=await p.locator("[data-profile-name="+c+"]").innerText();
+ const characterName=name.replace(/\s*[↓▾▸]\s*$/,"").trim();
+ assert.equal(await card.locator("[data-journey-explanation]").innerText(),canonical[id].feedbacksByCharacter[c].explanation.replaceAll("[Prénom]",characterName));
+ assert.equal(await card.locator(".interpretation-comparison").count(),Number(c===cs[0]));
+ }
+ }
+ await comparison.locator("[data-debrief-scene] img").scrollIntoViewIfNeeded();
+ await comparison.locator("[data-debrief-scene] img").evaluate(img=>img.decode());
+ await p.screenshot({path:join(process.env.VISUAL_DIR || tmpdir(),"mosaique-debrief-"+mode+"-"+viewport.width+".png")});
+ await p.locator("[data-profile-name="+cs.at(-1)+"]").click();
+ await p.locator("[data-character-journey="+cs.at(-1)+"]").waitFor();
+ assert.equal(await p.getByRole("button",{name:"Par personnage",exact:true}).getAttribute("aria-pressed"),"true");
  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
  assert.deepEqual(errors,[]);
  console.log("SUMMARY_OK",mode,free?"libre":"personnalise",cs.length,played.length);

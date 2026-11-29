@@ -81,10 +81,13 @@ for (const expected of ['role="dialog"', 'aria-modal="true"', 'Quitter cette par
 for (const expected of [
   "Votre parcours dans {playedSituations.length} situation", "Votre bilan", "Lecture par focale",
   "Cet indicateur n’est pas une note.", "Situation {selectedStep + 1}",
-  "Récapitulatif de vos réponses", "aria-expanded={open}", "hidden={!open}",
+  "CharacterJourneyRecap", "onCharacterJourney={openCharacterJourney}",
   "Rejouer", "Changer de personnage", "backHomeLabel",
 ]) requireText(summary, expected, "Bilan Jouer 8G");
 for (const forbidden of ["Revoir mes réponses", "Lecture par famille", "correct", "incorrect"]) if (summary.includes(forbidden)) throw new Error(`Vocabulaire ou action obsolète dans le bilan : ${forbidden}`);
+
+const debrief = await read("src/components/CharacterJourneyRecap.tsx");
+for (const expected of ["Comprendre les parcours", "Par personnage", "Par situation", "aria-expanded={open}", "hidden={!open}"]) requireText(debrief, expected, "Débriefing Jouer");
 
 const routes = await read("src/utils/appRoute.ts");
 for (const expected of [

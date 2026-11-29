@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from "react";
+import { useState } from "react";
 
 import type { GameCharacterV2 } from "../types/choiceHistory";
 import CharacterInformation from "./CharacterInformation";
@@ -14,7 +14,7 @@ interface Props {
   className?: string;
   prominent?: boolean;
   allowCharacterBiographyLink?: boolean;
-  renderCharacterJourney?: (character: GameCharacterV2) => ReactNode;
+  onCharacterJourney?: (id: GameCharacterV2["id"]) => void;
 }
 
 function getMarkerPosition(steps: number, totalExperiences: number) {
@@ -38,12 +38,12 @@ export default function PrivilegeMargin({
   className = "mb-8",
   prominent = false,
   allowCharacterBiographyLink = true,
-  renderCharacterJourney,
+  onCharacterJourney,
 }: Props) {
   const [hoveredProfileId, setHoveredProfileId] = useState<string>();
   const [openProfileId, setOpenProfileId] = useState<string>();
   const visibleProfileId = proposedPositions ? openProfileId : hoveredProfileId ?? openProfileId;
-  function toggleProfile(id: string) { setOpenProfileId(current => current === id ? undefined : id); }
+  function toggleProfile(id: GameCharacterV2["id"]) { if (onCharacterJourney) onCharacterJourney(id); else setOpenProfileId(current => current === id ? undefined : id); }
   const labelInterval = getLabelInterval(totalExperiences);
   const steps = Array.from({ length: totalExperiences + 1 }, (_, index) => index);
   const selectedCharacter = characters.find(({ id }) => id === selectedCharacterId);
@@ -151,9 +151,9 @@ export default function PrivilegeMargin({
               <div className="mb-2 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                 <div className="flex flex-wrap items-center gap-3">
                   {proposedPositions ? <button type="button" onClick={() => toggleProfile(character.id)}
-                    aria-expanded={visibleProfileId === character.id} aria-controls={`walk-profile-${character.id}`}
+                    aria-expanded={onCharacterJourney ? undefined : visibleProfileId === character.id} aria-controls={onCharacterJourney ? "game-debrief" : `walk-profile-${character.id}`}
                     data-profile-name={character.id} className="font-semibold underline decoration-dotted underline-offset-4 focus-visible:outline-2 focus-visible:outline-blue-700" style={{ color: character.accentColor }}>
-                    {character.name} <span aria-hidden="true">{visibleProfileId === character.id ? "▾" : "▸"}</span>
+                    {character.name} <span aria-hidden="true">{onCharacterJourney ? "↓" : visibleProfileId === character.id ? "▾" : "▸"}</span>
                   </button> : <p className="font-semibold" style={{ color: character.accentColor }}>{character.name}</p>}
                   {isSelected && (
                     <span className="selected-character-badge rounded-full border px-2.5 py-1 text-xs font-bold">
@@ -205,13 +205,11 @@ export default function PrivilegeMargin({
                   aria-label={proposedPositions
                     ? `${character.name}, position issue de vos réponses : ${character.position} pas sur ${totalExperiences}`
                     : `Voir le personnage ${character.name}, ${character.position} pas sur ${totalExperiences}`}
-                  aria-expanded={visibleProfileId === character.id}
-                  aria-controls={`walk-profile-${character.id}`}
+                  aria-expanded={onCharacterJourney ? undefined : visibleProfileId === character.id}
+                  aria-controls={onCharacterJourney ? "game-debrief" : `walk-profile-${character.id}`}
                   onMouseEnter={() => { if (!proposedPositions) setHoveredProfileId(character.id); }}
                   onMouseLeave={() => setHoveredProfileId(undefined)}
-                  onClick={() => setOpenProfileId((current) =>
-                    current === character.id ? undefined : character.id
-                  )}
+                  onClick={() => toggleProfile(character.id)}
                   className={`absolute top-1/2 flex items-center justify-center motion-safe:transition-[left] motion-safe:duration-300 rounded-full focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-600 focus-visible:ring-offset-2 ${
                     isSelected
                       ? "selected-character-marker h-10 w-10 border-2 border-white"
@@ -238,7 +236,7 @@ export default function PrivilegeMargin({
                   <button type="button"
                     data-proposed-portrait={character.id}
                     aria-label={`Voir le parcours de ${character.name}, position selon l’interprétation proposée : ${proposedPosition} pas sur ${totalExperiences}`}
-                    aria-expanded={visibleProfileId === character.id} aria-controls={`walk-profile-${character.id}`}
+                    aria-expanded={onCharacterJourney ? undefined : visibleProfileId === character.id} aria-controls={onCharacterJourney ? "game-debrief" : `walk-profile-${character.id}`}
                     onClick={() => toggleProfile(character.id)}
                     className={`absolute flex h-10 w-10 items-center justify-center rounded-full border-2 border-dashed bg-white p-0.5 focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-blue-600 focus-visible:ring-offset-2 ${isSelected ? "top-full mt-2" : "top-1/2"}`}
                     style={{
@@ -253,7 +251,7 @@ export default function PrivilegeMargin({
                 )}
               </div>
 
-              {visibleProfileId === character.id && (
+              {!onCharacterJourney && visibleProfileId === character.id && (
                 <aside id={`walk-profile-${character.id}`} data-walk-profile={character.id} className="mt-5 rounded-lg border border-slate-300 bg-white p-3 text-sm text-slate-700">
                   <div className="flex flex-wrap items-start gap-3">
                     <CharacterPortrait characterId={character.id} characterName={character.name} image={character.image}
@@ -261,10 +259,9 @@ export default function PrivilegeMargin({
                     <div className="min-w-[10rem] flex-1">
                       <p className="text-base font-bold text-slate-900">{character.name}</p>
                       <CharacterInformation character={character} className="mt-2" />
-                      {!renderCharacterJourney && "profile" in character && <p className="mt-3 leading-relaxed">{character.profile}</p>}
+                      {"profile" in character && <p className="mt-3 leading-relaxed">{character.profile}</p>}
                     </div>
                   </div>
-                  {renderCharacterJourney?.(character)}
                 </aside>
               )}
             </div>
