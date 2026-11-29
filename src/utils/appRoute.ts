@@ -3,7 +3,7 @@ import type { UnderstandModuleId } from "../types/understand";
 
 export type AppRoute =
   | { readonly kind: "home" }
-  | { readonly kind: "teacher-configurator"; readonly sessionCode?: string }
+  | { readonly kind: "teacher-configurator"; readonly sessionCode?: string; readonly savedId?: string }
   | { readonly kind: "game"; readonly sessionCode?: string }
   | { readonly kind: "explorer-characters" }
   | { readonly kind: "character-biography"; readonly characterId: EditorialCharacterIdV2; readonly context?: CharacterBiographyContext }
@@ -107,7 +107,7 @@ export function parseAppRoute(hash = window.location.hash): AppRoute {
   if (hash.startsWith("#/preparer?")) {
     const params = new URLSearchParams(hash.slice("#/preparer?".length));
     const sessionCode = params.get("config");
-    if (sessionCode !== null) return { kind: "teacher-configurator", sessionCode };
+    if (sessionCode !== null) return { kind: "teacher-configurator", sessionCode, ...(params.get("local") ? { savedId: params.get("local")! } : {}) };
     return { kind: "not-found", fragment: hash };
   }
   if (hash === PERSONNAGES_HASH) return { kind: "explorer-characters" };

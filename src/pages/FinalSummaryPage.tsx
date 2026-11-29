@@ -5,6 +5,7 @@ import CharacterInformation from "../components/CharacterInformation";
 import CharacterPortrait from "../components/CharacterPortrait";
 import InterpretationComparison from "../components/InterpretationComparison";
 import PrivilegeMargin from "../components/PrivilegeMargin";
+import CharacterJourneyRecap from "../components/CharacterJourneyRecap";
 import { movementDecisionToStep } from "../data/v2";
 import { getRevealedSituationFamilyLabel, summarizeDiscoveryChoices, type ActiveGameModeIdV2 } from "../data/v2/activeModesRuntimeV2";
 import type { EditorialCharacterIdV2 } from "../types/editorialV2";
@@ -63,7 +64,7 @@ export default function FinalSummaryPage({ teacherSession = false, characters, i
     </header>
     <section className="game-journey" aria-labelledby="game-journey-title"><h2 id="game-journey-title">Votre parcours dans {playedSituations.length} situation{playedSituations.length > 1 ? "s" : ""}</h2><div className="game-journey__steps">{choiceHistory.map((entry, index) => <button key={entry.situationId} type="button" className={entry.matchesProposedInterpretation ? "game-journey__step game-journey__step--concordant" : "game-journey__step game-journey__step--different"} aria-label={`Situation ${index + 1} — ${entry.matchesProposedInterpretation ? "lecture concordante" : "lecture différente"}`} aria-pressed={selectedStep === index} onClick={() => setSelectedStep(index)}>{index + 1}</button>)}</div></section>
     <div className="game-summary__overview">
-      <div className="game-summary__walk"><PrivilegeMargin characters={characters} selectedCharacterId={selectedCharacterId} totalExperiences={playedSituations.length} proposedPositions={proposedPositions} className="mb-0" prominent allowCharacterBiographyLink={!teacherSession} /></div>
+      <div className="game-summary__walk"><PrivilegeMargin characters={characters} selectedCharacterId={selectedCharacterId} totalExperiences={playedSituations.length} proposedPositions={proposedPositions} className="mb-0" prominent allowCharacterBiographyLink={!teacherSession} renderCharacterJourney={character => <CharacterJourneyRecap character={character} situations={playedSituations} history={choiceHistory} isSelected={character.id === selectedCharacterId} />} /></div>
       <aside className="game-summary__pedagogy" aria-labelledby="game-summary-pedagogy-title"><h2 id="game-summary-pedagogy-title">Votre bilan</h2>
         <section><h3>Comparaison avec l’interprétation proposée</h3><p><strong>{concordanceCount} lectures concordantes</strong> sur {playedSituations.length}.</p><p>Cet indicateur n’est pas une note. Il montre simplement combien de fois votre lecture rejoint l’interprétation proposée dans l’activité.</p></section>
         <section><h3>Lecture par focale</h3><ul>{focalSummary.map((focal) => <li key={focal.originMode}><strong>{focal.label} :</strong> {focal.concordances} concordances sur {focal.total}</li>)}</ul><p>Cette répartition montre les angles d’analyse rencontrés parmi les situations de votre partie.</p></section>

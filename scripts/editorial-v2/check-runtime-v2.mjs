@@ -182,7 +182,7 @@ const availableModes = gameModes.filter(({ available }) => available).map(({ id 
 assert(JSON.stringify(availableModes) === JSON.stringify(["discovery", "visible-obstacles", "ordinary-norms", "invisible-effects", "intersectionalities"]), "modes disponibles dans l’interface invalides");
 assert(gameModes.every(({ available }) => available), "un mode reste indisponible");
 assert(gameModes.find(({ id }) => id === "discovery")?.description === "Découvrez, dans une même partie, les obstacles visibles, les normes ordinaires et les effets invisibles.", "description Découverte invalide");
-assert(gameModes.find(({ id }) => id === "discovery")?.recommended === true && gameModes.find(({ id }) => id === "discovery")?.recommendedLabel === "Recommandé pour découvrir Mosaïque", "Découverte n’est pas le mode recommandé");
+assert(gameModes.find(({ id }) => id === "discovery")?.recommended === true && gameModes.find(({ id }) => id === "discovery")?.recommendedLabel === "Recommandé pour découvrir l’activité", "Découverte n’est pas le mode recommandé");
 assert(gameModes.filter(({ recommended }) => recommended).length === 1, "plusieurs modes recommandés");
 assert(gameModes.find(({ id }) => id === "ordinary-norms")?.description === "Repérez comment des procédures, des catégories ou des organisations habituelles peuvent créer des obstacles sans intention explicite de discriminer.", "description Normes ordinaires invalide");
 assert(gameModes.find(({ id }) => id === "invisible-effects")?.description === "Repérez les effets moins visibles de l’invisibilisation, des représentations limitées, de l’anticipation et de l’autocensure.", "description Effets invisibles invalide");

@@ -22,7 +22,7 @@ export default function GameApp({ sessionCode }: { readonly sessionCode?: string
     catch (error) { configurationError = error instanceof Error ? error.message : "Lien de séance invalide."; }
   }
   const [storedSession] = useState(loadGameSession);
-  const storedActive = storedSession?.active && storedSession.active.configurationKey === sessionCode ? storedSession.active : undefined;
+  const [storedActive, setStoredActive] = useState(() => storedSession?.active && storedSession.active.configurationKey === sessionCode ? storedSession.active : undefined);
   const [screen, setScreen] = useState<Screen>(storedActive ? "game" : "preparation");
   const previousScreen = useRef<Screen>(screen);
   const remembered = window.history.state?.mosaiqueGamePreparation as { modeId?: GameModeId; characterId?: EditorialCharacterIdV2 } | undefined;
@@ -59,6 +59,7 @@ export default function GameApp({ sessionCode }: { readonly sessionCode?: string
   function startGame() {
     const selectedMode = gameModes.find(({ id }) => id === selectedModeId);
     if (!selectedCharacterId || !selectedMode?.available || !isActiveGameModeId(selectedMode.id)) throw new Error(`Préparation de partie incomplète pour le mode ${selectedModeId}`);
+    setStoredActive(undefined);
     setGameSet(teacherSession
       ? createConfiguredGameSet(teacherSession.mode, selectedCharacterId, teacherSession.situationIds)
       : createActiveGameSet(selectedMode.id, selectedCharacterId));
@@ -67,6 +68,7 @@ export default function GameApp({ sessionCode }: { readonly sessionCode?: string
 
   function returnToPreparation(preserveCharacter = true) {
     clearActiveGame();
+    setStoredActive(undefined);
     setGameSet(undefined);
     if (!preserveCharacter) setSelectedCharacterId(undefined);
     setScreen("preparation");
@@ -75,6 +77,7 @@ export default function GameApp({ sessionCode }: { readonly sessionCode?: string
   function chooseAnotherCharacter() { returnToPreparation(false); }
   function leaveSummary() {
     clearActiveGame();
+    setStoredActive(undefined);
     setGameSet(undefined);
     if (isEleaContext() || teacherSession) setScreen("preparation");
     else window.location.hash = "#/";

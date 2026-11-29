@@ -159,6 +159,8 @@ body {
 .game-loading { min-height: 50vh; display: grid; place-items: center; padding: var(--ds-page-padding); }
 
 @media (max-width: 47.999rem) {
+  .public-brand { flex: 1 1 auto; min-width: 0; overflow-wrap: anywhere; }
+  .public-nav { flex: none; }
   .public-nav__desktop-list { display: none; }
   .public-nav__toggle { display: grid; }
   .public-home__cards { grid-template-columns: 1fr; }

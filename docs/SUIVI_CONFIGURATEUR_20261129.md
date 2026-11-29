@@ -1,0 +1,76 @@
+# Configurateur enseignant — suivi de la recette du 29 novembre 2026
+
+Branche de travail : dev-configurateur. Prévisualisation privée de développement.
+Ce document est un carnet de suivi de la recette, pas une validation du moteur ni une autorisation de publier.
+
+## Acquis à conserver
+- Présentation des 45 situations générales en trois colonnes par famille, validée visuellement par l'utilisateur.
+- Galerie intersectionnelle distincte (16 situations, 8 personnages), sans mélange implicite avec la galerie générale.
+- Sélection indépendante de la consultation des fiches ; clic sur le titre pour déplier illustration, texte et explication.
+- Étape personnages : portraits, caractéristiques publiques et descriptions dépliables.
+- Guide de démarrage et entrée enseignant sur l'accueil.
+- Récapitulatif, repères pédagogiques, lien élève, QR code local, projection, téléchargement PNG.
+- Lien élève : choix d'un personnage parmi ceux proposés avant de commencer ; comportement accepté.
+- Séance de 4 situations : échelle de 0 à 4, comportement accepté.
+
+## Backlog ordonné
+### P0 — MOTEUR : recette technique réussie, essai utilisateur réussi
+Capture de recette : situation 3/4, Mehdi incarné, Sofia et Noé, tous à 0/4 ; situation affichée N02 « Le formulaire Père — Mère ». L'utilisateur indique que personne n'avance malgré la progression de la partie. Les quatre identifiants et les deux réponses antérieures ne sont pas établis. La capture seule ne prouve pas une erreur de calcul.
+- Reproduire avec un lien configuré, comparer à la matrice canonique et aux réponses réellement données.
+- Tester les mouvements attendus de chaque personnage : personnage incarné selon le choix du joueur ; autres personnages selon la décision proposée.
+- Contrôler la création du jeu configuré, les positions après chaque réponse, la reprise de partie, le redémarrage, le bilan et la parité avec le jeu libre ; vérifier aussi l'affichage des marqueurs qui se chevauchent à zéro.
+- Tester les cas 1, 2, 4, 10, 20 et maximum de situations, les deux galeries, les choix avance/reste, et des cas mixtes avec résultats non nuls prévus.
+- Ne pas modifier les règles éditoriales pour forcer artificiellement des mouvements. Corriger la cause réelle si un défaut est reproduit.
+
+**Résultat du 29 novembre :** la reproduction V01, I01, N02, N01 avec Mehdi, Sofia et Noé confirme que les deux premiers tours peuvent légitimement laisser tout le monde à zéro. Les positions finales de cette reproduction sont 2, 1, 1. Les identifiants et réponses de la partie initiale restent inconnus.
+Deux défauts reproduits et corrigés : double translation verticale des portraits (16 à 20 px trop haut), et réutilisation d'un snapshot obsolète après rechargement puis changement de personnage (erreur Snapshot de partie invalide). Animation horizontale et message explicite sur le nombre de personnages qui avancent ajoutés.
+Tests navigateur sur la prévisualisation privée compilée : 9 parties (général 1, 2, 4, 10, 20, 45 ; intersectionnalités 4 et 16 ; libre 10 avec 9 personnages), 396 positions cumulées contrôlées, exactitude des décisions et des marqueurs, reprise après rechargement et changement de personnage, sans erreur JavaScript. Parité moteur et compilation réussies. Aucune modification du corpus ni des règles de calcul. Test reproductible : scripts/game-ui/configured-movement-browser.test.mjs. Les cas personnalisés utilisent trois personnages par galerie ; ce n'est pas un test exhaustif de toutes les combinaisons. Reste à vérifier visuellement avec l'utilisateur, en particulier sa séance initiale si le lien est encore disponible.
+
+**Retour de recette du 29 novembre :** nouvel essai réussi (« Ça a bien fonctionné »). Le bilan final est accessible ; les autres personnages sont représentés par des initiales et non leurs portraits. Validation utilisateur des déplacements, sans prétendre à une recette exhaustive.
+
+### P1 — BILAN FINAL INTERACTIF : réalisé, recette technique réussie
+- Afficher les portraits de tous les personnages sur la marche finale, y compris les marqueurs d'interprétation proposée (exemple Sofia et Noé).
+- Permettre l'ouverture des profils par clic sur le portrait ou le prénom : caractéristiques publiques, description de référence, portrait.
+- Étudier un récapitulatif individuel dépliable pour chaque personnage : ordre des situations jouées, avance/reste, position cumulée et explication propre à ce personnage issue du feedback canonique.
+- Pour le personnage incarné, distinguer les réponses de l'élève et l'interprétation proposée ; pour les autres, ne pas inventer de réponses d'élève, ne montrer que leur parcours proposé.
+- P2 : comparaison de parcours de plusieurs personnages, sans classement ni note.
+- Appliquer au jeu libre et aux séances personnalisées, dans les deux galeries ; tester sur ordinateur et mobile. Garder le bilan lisible et les détails facultatifs. Ne pas modifier le moteur ou le corpus pour cette amélioration.
+- Statut : portraits, profils et parcours individuels réalisés dans la prévisualisation privée. Les marqueurs en pointillés montrent l’interprétation proposée ; le personnage incarné conserve aussi son marqueur de réponses. Clic sur prénom ou portrait pour ouvrir le profil, puis parcours dépliable et explications par situation. Les autres personnages n’ont pas de réponses d’élève fictives. Les textes proviennent des feedbacks canoniques propres à chaque personnage. Aucun changement de la matrice ou du moteur.
+- Recette du 29 novembre : compilation réussie ; 3 parties Chromium (personnalisée générale avec Jade/Sofia/Inès/Mehdi/Noé, intersectionnalités sur mobile avec 8 personnages, jeu libre avec 9 personnages), tous les 17 portraits chargés, 126 explications comparées au corpus, positions cumulées et distinction des réponses contrôlées, aucun débordement horizontal ni erreur JS. Captures examinées. Script : scripts/game-ui/summary-portraits-browser.test.mjs. Comparaison côte à côte des parcours détaillés non réalisée ; les positions restent comparables sur la marche et les profils s’ouvrent individuellement.
+
+### P1 — RÉCAPITULATIF : recette technique et utilisateur réussies
+Vérifier que les situations et personnages choisis sont consultables depuis le récapitulatif (clic sur titre/prénom, contenu correspondant), que les repères pédagogiques sont cohérents et que les liens de retour à la sélection conservent les choix. Ne pas présumer que les détails sont déjà disponibles à cet endroit.
+
+### P1 — LIENS : recette technique et utilisateur réussies
+Le lien enseignant de modification existe déjà (config encodée), dans un panneau replié. Le rendre visible et clairement distinct du lien élève ; tester copie, réouverture, édition, génération d'une nouvelle configuration sans modifier l'ancienne séance. Ce lien n'est pas une authentification ni une permission serveur.
+
+**29 novembre :** récapitulatif enseignant interactif livré dans la prévisualisation privée. Les titres déplient les illustrations, le texte, la question, le mécanisme et les éventuels points de vigilance ; les portraits et prénoms déplient la description publique. Les boutons Modifier les situations / Modifier les personnages conservent les choix. Lien enseignant visible sans ouvrir de panneau, avec explication sur la conservation et le fait que chaque nouvelle configuration produit ses propres liens. Tests Chromium : galerie générale (1360 × 820) et intersectionnalités (390 × 844), consultation des fiches, génération QR, retour aux choix, réouverture depuis le lien enseignant, ajout d'une situation et distinction des anciens/nouveaux liens : réussis. Compilation réussie. Validation utilisateur obtenue le 29 novembre (« Tout vérifié, tout fonctionne comme tu dis ») ; aucun déploiement public.
+
+### P2 — NOMMER / RETROUVER LES SÉANCES : réalisé, recette technique réussie
+Étudier un nom de séance libre, réutilisable dans le récapitulatif et lors de la reprise. Étudier un historique local facultatif (nom, date, sélection, lien de reprise), avec modification, duplication, suppression et export/import si pertinent. Le lien enseignant doit rester utilisable indépendamment de l'historique local. Pas de compte imposé ni de collecte de données d'élèves. Décisions d'ergonomie et format de stockage à valider.
+
+**29 novembre — réalisation et recette autonome :** nom facultatif (80 caractères), champ à l’étape 3, historique local repliable en haut du configurateur. Enregistrement explicite des séances nommées, réouverture dans un nouvel onglet, mise à jour, copie indépendante, retrait avec confirmation. Les données restent dans le stockage local du navigateur ; le nom est transporté dans le lien enseignant seulement, pour une reprise indépendante du navigateur. Les anciens liens v1 restent lisibles ; les liens élèves ne changent pas en cas de simple renommage. Un identifiant local permet de distinguer deux copies identiques, et une vérification de révision protège contre l’écrasement d’une modification réalisée dans un autre onglet. Le lien portable ne dépend pas de cet identifiant.
+Tests Chromium isolés : anciens liens, nom Unicode, conservation après rechargement, reprise dans un autre navigateur sans historique, QR code, modification, duplication, retrait annulé puis confirmé, refus d’un écrasement obsolète, général et intersectionnalités, ordinateur et mobile. Compilation réussie ; captures examinées et largeur du champ corrigée sur mobile. Test réutilisable : scripts/game-ui/teacher-history-browser.test.mjs. Export/import non réalisé (le lien enseignant portable suffit pour une reprise individuelle ; export groupé à envisager si utile). Pas de synchronisation entre appareils, pas de compte, pas de publication publique.
+
+### P2 — LIENS PLUS COURTS : réalisé, recette technique réussie
+Étudier l'encodage compact versionné, compatible avec les anciens liens, sans perdre les choix ni leur ordre. Mesurer le gain pour petite et grande séance, vérifier QR code et liens sur La Forge statique. Un identifiant très court partagé entre appareils peut nécessiter un stockage serveur ; ne pas choisir un service tiers ou introduire de backend sans validation.
+
+**29 novembre — réalisation :** format compact de transport v2 (préfixe 2_, tables d’identifiants figées, ordre conservé, UTF-8 pour le titre enseignant, contrôle CRC-16 contre les erreurs de copie). Le modèle métier reste v1 et le lecteur accepte les anciens liens JSON/Base64URL ainsi que l'ancien historique local. Aucun serveur, raccourcisseur externe ni collecte de données. Le contrôle CRC n'est pas une signature de sécurité. Les codes élèves restent sans titre. Tables figées : ne pas réordonner ou réaffecter les identifiants ; versionner tout format futur incompatible.
+Mesures (code seul, avec tous les personnages) : général 4 situations 151 → 26 caractères, 10 situations 199 → 34, 45 situations 479 → 81 ; intersectionnalités 16 situations 263 → 41. URL complète de test pour les deux maxima : 141 et 101 caractères. Le nom de séance peut augmenter le lien enseignant.
+Recette : 212 allers-retours sur les cinq modes, ancien/nouveau format, ordre, Unicode et liens altérés ; compilation réussie ; Chromium avec 45 situations/9 personnages puis 16/8 sur mobile : décodage réel du QR, copie presse-papiers, projection, téléchargement, réouverture enseignant, démarrage jeu, reprise et refus d'un lien tronqué. Historique complet et ancien enregistrement local testés. Captures examinées. Scripts : scripts/check-teacher-links.mjs et scripts/game-ui/compact-links-browser.test.mjs. Le contrôle unitaire est ajouté à la chaîne de compilation. Prévisualisation privée uniquement : publication La Forge et recette globale restantes.
+
+### Règle de recette autonome
+Le développement inclut d’abord la recette technique et fonctionnelle dans Chromium dans la prévisualisation privée, y compris les interactions, le contrôle des résultats, les captures d'écran examinées et les corrections des anomalies. Utiliser une session de test isolée, sans toucher à la session personnelle de l'utilisateur. Ne pas demander de refaire des tests automatisables déjà réussis. Solliciter l'utilisateur seulement pour les arbitrages pédagogiques/ergonomiques, une appréciation visuelle subjective ou les manipulations impossibles à réaliser directement ; expliquer précisément le motif. Une autorisation de son onglet n'est pas nécessaire pour les tests autonomes dans la prévisualisation privée.
+
+## Méthode de recette
+Traiter les points un par un, P0 d'abord. Reproduire, corriger si nécessaire, tester dans la prévisualisation privée, faire valider visuellement, puis consigner et synchroniser sur GitHub dev-configurateur. Ne pas toucher à main ni à La Forge. Les améliorations d'interface de ce jour sont encore locales ; publication non effectuée.
+
+## Ordre de reprise convenu
+Une seule conversation de développement à la fois sur cette copie de travail, afin d'éviter les modifications concurrentes. Priorités restantes : recette globale ; synchronisation GitHub sur dev-configurateur uniquement ; préparer ensuite la publication La Forge pour validation. Comparaison détaillée simultanée de plusieurs personnages : option P2, à arbitrer. Les décisions de priorisation ultérieures de l'utilisateur priment. Ne pas publier sur main/La Forge sans validation.
+
+## Recette générale — état avant sauvegarde GitHub
+- Compilation, lint, contrôles des frontières de données et de bundles, contrats UI, contexte Éléa, navigation publique, adressage public, parité moteur, sélection et runtime réussis après adaptation des assertions historiques aux séances personnalisées.
+- Les 17 descriptions de personnages sont identiques dans les résumés publics et les biographies complètes : le bilan utilise les résumés pour préserver l’isolation du corpus.
+- Recette fonctionnelle : 396 positions, 126 explications, 212 conversions, historique et QR validés. Smoke de la version compilée : 9 routes, 7 ressources. Recette historique : 121 routes contrôlées ; l’exécution intégrale reste non validée (assertion de navigation Maj+Tab dans le banc CDP). Test ciblé Playwright sur mobile 320 px : Tab, Maj+Tab, Échap et retour du focus réussis ; en-tête corrigé, accueil et préparation sans débordement.
+- Six vérifications éditoriales non exécutables sans les sources externes mosaique-import (situations, personnages, repères, mots utiles, deux quiz). Le corpus et les illustrations canoniques n’ont pas été modifiés.
+- Sauvegarder sur dev-configurateur seulement, sans déclencher le déploiement public. Avant publication, finaliser la recette historique et les contrôles éditoriaux ou documenter explicitement leur statut, puis vérifier le build statique et les routes sur l’hébergement cible.

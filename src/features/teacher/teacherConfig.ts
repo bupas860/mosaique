@@ -6,6 +6,7 @@ import type { NormalizedRuntimeSituationV2 } from "../../types/runtimeV2";
 /** La configuration est publique, sans donnée personnelle ni serveur. */
 export interface TeacherSessionV1 {
   readonly version: 1;
+  readonly title?: string;
   readonly mode: ActiveGameModeIdV2;
   readonly situationIds: readonly EditorialSituationIdV2[];
   readonly characterIds: readonly EditorialCharacterIdV2[];
@@ -59,19 +60,83 @@ export function validateTeacherSession(value: unknown): TeacherSessionV1 {
       }
     }
   }
+  const title = normalizeTeacherTitle(config.title);
   return {
     version: 1,
+    ...(title ? { title } : {}),
     mode,
     situationIds: situationIds as EditorialSituationIdV2[],
     characterIds: characterIds as EditorialCharacterIdV2[],
   };
 }
 
-/** Base64URL compact : uniquement des identifiants publics. */
-export function encodeTeacherSession(value: TeacherSessionV1): string {
+export function normalizeTeacherTitle(value: unknown): string {
+  if (value === undefined) return "";
+  if (typeof value !== "string" || value.length > 80 || /[\u0000-\u001f\u007f]/.test(value)) {
+    throw new Error("Nom de séance invalide (80 caractères maximum).");
+  }
+  return value.trim();
+}
+
+// Format de transport v2 : tables figées, indépendantes de l'ordre des banques.
+// Ne jamais réordonner ces tables ni réutiliser un identifiant. Nouveau format
+// si le corpus dépasse la capacité de cette version.
+const WIRE_MODES = ["discovery", "visible-obstacles", "ordinary-norms", "invisible-effects", "intersectionalities"] as const;
+const numbered = (prefix: string, count: number) => Array.from({ length: count }, (_, i) => prefix + String(i + 1).padStart(2, "0"));
+const WIRE_SITUATIONS = [...numbered("V",16), ...numbered("N",13), ...numbered("I",16), ...numbered("X",16)];
+const WIRE_CHARACTERS = [...numbered("P",9), ...numbered("XP",8)];
+const COMPACT_PREFIX = "2_";
+function base64url(bytes: Uint8Array): string {
+  return btoa(String.fromCharCode(...bytes)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/g, "");
+}
+function fromBase64url(value: string): Uint8Array {
+  const bytes = Uint8Array.from(atob(value.replace(/-/g, "+").replace(/_/g, "/")), char => char.charCodeAt(0));
+  if (base64url(bytes) !== value) throw new Error("Encodage non canonique");
+  return bytes;
+}
+// CRC-16/CCITT-FALSE : détection des erreurs de copie, pas une signature.
+function checksum(bytes: Uint8Array): number {
+  let crc = 0xffff;
+  for (const byte of bytes) {
+    crc ^= byte << 8;
+    for (let bit = 0; bit < 8; bit++) crc = ((crc << 1) ^ ((crc & 0x8000) ? 0x1021 : 0)) & 0xffff;
+  }
+  return crc;
+}
+function wireId(table: readonly string[], id: string): number {
+  const index = table.indexOf(id);
+  if (index < 0) throw new Error("Identifiant non pris en charge par ce format de lien");
+  return index;
+}
+
+/** Transport compact v2 ; le modèle de séance reste v1. Le titre reste réservé au lien enseignant. */
+export function encodeTeacherSession(value: TeacherSessionV1, includeTitle = false): string {
   const valid = validateTeacherSession(value);
-  const serialized = JSON.stringify({ v: 1, m: valid.mode, s: valid.situationIds, c: valid.characterIds });
-  return btoa(serialized).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/g, "");
+  const title = new TextEncoder().encode(includeTitle ? valid.title ?? "" : "");
+  const body = Uint8Array.from([
+    wireId(WIRE_MODES, valid.mode), valid.situationIds.length, valid.characterIds.length,
+    ...valid.situationIds.map(id => wireId(WIRE_SITUATIONS, id)),
+    ...valid.characterIds.map(id => wireId(WIRE_CHARACTERS, id)),
+    ...title,
+  ]);
+  const crc = checksum(body);
+  return COMPACT_PREFIX + base64url(Uint8Array.from([...body, crc >> 8, crc & 255]));
+}
+
+function decodeCompact(code: string): TeacherSessionV1 {
+  const bytes = fromBase64url(code.slice(COMPACT_PREFIX.length));
+  if (bytes.length < 7) throw new Error("Lien incomplet");
+  const body = bytes.subarray(0, -2);
+  if (checksum(body) !== ((bytes[bytes.length - 2] << 8) | bytes[bytes.length - 1])) throw new Error("Contrôle du lien incorrect");
+  const [mode, count, characterCount] = body;
+  const end = 3 + count + characterCount;
+  if (!count || count > 45 || !characterCount || characterCount > 9 || end > body.length) throw new Error("Longueur invalide");
+  const title = new TextDecoder("utf-8", { fatal: true }).decode(body.subarray(end));
+  return validateTeacherSession({
+    version: 1, mode: WIRE_MODES[mode], title,
+    situationIds: Array.from(body.subarray(3, 3 + count), id => WIRE_SITUATIONS[id]),
+    characterIds: Array.from(body.subarray(3 + count, end), id => WIRE_CHARACTERS[id]),
+  });
 }
 
 export function decodeTeacherSession(code: string): TeacherSessionV1 {
@@ -79,15 +144,15 @@ export function decodeTeacherSession(code: string): TeacherSessionV1 {
     throw new Error("Le lien de séance est invalide ou incomplet.");
   }
   try {
-    const raw = atob(code.replace(/-/g, "+").replace(/_/g, "/"));
+    if (code.startsWith(COMPACT_PREFIX)) return decodeCompact(code);
+    // Compatibilité avec les anciens liens et l'historique local v1.
+    const raw = new TextDecoder("utf-8", { fatal: true }).decode(fromBase64url(code));
     const payload: unknown = JSON.parse(raw);
     if (!payload || typeof payload !== "object") throw new Error("Format invalide");
     const data = payload as Record<string, unknown>;
     return validateTeacherSession({
-      version: data.v,
-      mode: data.m,
-      situationIds: data.s,
-      characterIds: data.c,
+      version: data.v, title: data.n, mode: data.m,
+      situationIds: data.s, characterIds: data.c,
     });
   } catch {
     throw new Error("Impossible de lire cette séance. Demandez un nouveau lien à votre enseignant.");
@@ -97,5 +162,11 @@ export function decodeTeacherSession(code: string): TeacherSessionV1 {
 export function teacherSessionUrl(session: TeacherSessionV1): string {
   const url = new URL(window.location.href);
   url.hash = `#/jouer?seance=${encodeTeacherSession(session)}`;
+  return url.toString();
+}
+
+export function teacherEditUrl(session: TeacherSessionV1): string {
+  const url = new URL(window.location.href);
+  url.hash = `#/preparer?config=${encodeTeacherSession(session, true)}`;
   return url.toString();
 }

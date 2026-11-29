@@ -15,6 +15,7 @@ const chunks = outputs.filter((item) => item.type === "chunk");
 const byFile = new Map(chunks.map((chunk) => [chunk.fileName, chunk]));
 const mainChunk = chunks.find((chunk) => chunk.isEntry);
 const gameChunk = chunks.find((chunk) => Object.keys(chunk.modules).some((id) => relative(id) === "src/game/GameApp.tsx"));
+const teacherChunk = chunks.find((chunk) => Object.keys(chunk.modules).some((id) => relative(id) === "src/features/teacher/TeacherConfiguratorPage.tsx"));
 const situationsChunk = chunks.find((chunk) => Object.keys(chunk.modules).some((id) => relative(id) === "src/features/situations/SituationsApp.tsx"));
 const charactersChunk = chunks.find((chunk) => Object.keys(chunk.modules).some((id) => relative(id) === "src/features/characters/CharactersApp.tsx"));
 const reperesChunk = chunks.find((chunk) => Object.keys(chunk.modules).some((id) => relative(id) === "src/features/reperes/ReperesApp.tsx"));
@@ -22,7 +23,8 @@ const usefulWordsChunk = chunks.find((chunk) => Object.keys(chunk.modules).some(
 const characterQuizChunk = chunks.find((chunk) => Object.keys(chunk.modules).some((id) => relative(id) === "src/features/quiz/CharacterQuizApp.tsx"));
 const situationQuizChunk = chunks.find((chunk) => Object.keys(chunk.modules).some((id) => relative(id) === "src/features/quiz/SituationQuizApp.tsx"));
 if (!mainChunk) throw new Error("Chunk d’entrée principal introuvable");
-if (!gameChunk) throw new Error("Chunk du point d’entrée Jouer introuvable");
+if (!gameChunk || !teacherChunk) throw new Error("Chunk Jouer ou Préparer introuvable");
+if ([mainChunk.fileName, gameChunk.fileName].includes(teacherChunk.fileName)) throw new Error("Point d’entrée enseignant non isolé");
 if (!situationsChunk) throw new Error("Chunk du point d’entrée Situations introuvable");
 if (!charactersChunk) throw new Error("Chunk du point d’entrée Personnages introuvable");
 if (!reperesChunk || !usefulWordsChunk) throw new Error("Chunk Repères ou Mots utiles introuvable");
@@ -90,7 +92,8 @@ for (const [label, chunk] of [["Quiz Personnages", characterQuizChunk], ["Quiz S
   if (modules.some((id) => /publicBiographiesV2|publicSituations\.generated|understand|registre/i.test(id))) throw new Error(`Corpus complet ou registre dans ${label}`);
 }
 
-const editorialDynamicRoots = mainChunk.dynamicImports.filter((filename) => filename !== gameChunk.fileName);
+const teacherGraph = reachable([teacherChunk.fileName], true);
+const editorialDynamicRoots = mainChunk.dynamicImports.filter((filename) => filename !== gameChunk.fileName && filename !== teacherChunk.fileName);
 const editorialGraph = reachable(editorialDynamicRoots, true);
 for (const filename of editorialGraph) {
   const internal = operativeModules(byFile.get(filename));
@@ -99,8 +102,8 @@ for (const filename of editorialGraph) {
 
 for (const chunk of chunks) {
   const internal = operativeModules(chunk);
-  if (internal.length > 0 && !gameGraph.has(chunk.fileName)) {
-    throw new Error(`Chunk opératoire hors du graphe Jouer ${chunk.fileName} : ${internal.join(", ")}`);
+  if (internal.length > 0 && !gameGraph.has(chunk.fileName) && !teacherGraph.has(chunk.fileName)) {
+    throw new Error(`Chunk opératoire hors des graphes Jouer et Préparer ${chunk.fileName} : ${internal.join(", ")}`);
   }
 }
 
@@ -113,3 +116,5 @@ console.log(`Chunk Repères : ${reperesChunk.fileName} (${Object.keys(reperesChu
 console.log(`Chunk Mots utiles : ${usefulWordsChunk.fileName} (${Object.keys(usefulWordsChunk.modules).length} modules, aucun module opératoire).`);
 console.log(`Chunks quiz : ${characterQuizChunk.fileName} et ${situationQuizChunk.fileName} (aucun module opératoire).`);
 console.log(`Graphe éditorial différé : ${editorialGraph.size} chunk(s), aucun module opératoire.`);
+
+console.log(`Graphe Préparer : ${teacherGraph.size} chunk(s), isolé du graphe éditorial.`);

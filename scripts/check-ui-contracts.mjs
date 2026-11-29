@@ -60,7 +60,7 @@ for (const expected of [
   "loadGameSession", "clearActiveGame", "saveGamePreparation", "<GamePreparationPage",
   "<GamePage",
 ]) requireText(game, expected, "Parcours Jouer");
-for (const expected of ['version: 1', 'sessionStorage.getItem(STORAGE_KEY)', 'sessionStorage.setItem(STORAGE_KEY', 'situationIds.length !== 10', 'new Set(situationIds).size !== 10', 'saveActiveGame', 'clearActiveGame']) requireText(gameSession, expected, "Session Jouer");
+for (const expected of ['version: 1', 'sessionStorage.getItem(STORAGE_KEY)', 'sessionStorage.setItem(STORAGE_KEY', 'isConfigured ? total < 1 || total > maximum : total !== 10', 'new Set(situationIds).size !== total', 'saveActiveGame', 'clearActiveGame']) requireText(gameSession, expected, "Session Jouer");
 for (const expected of [
   "Préparer votre partie", "1. Choisissez un mode", "2. Choisissez votre personnage",
   "Recommandé pour découvrir la marche des privilèges", "Commencer la partie", "Personnage sélectionné",
@@ -79,7 +79,7 @@ for (const expected of [
 ]) requireText(gamePage, expected, "Feedback Jouer 8G");
 for (const expected of ['role="dialog"', 'aria-modal="true"', 'Quitter cette partie', 'Votre progression dans cette partie sera perdue.', 'Continuer la partie', 'event.key === "Escape"', 'cancelRef.current?.focus()']) requireText(quitDialog, expected, "Dialogue Quitter Jouer");
 for (const expected of [
-  "Votre parcours dans les 10 situations", "Votre bilan", "Lecture par focale",
+  "Votre parcours dans {playedSituations.length} situation", "Votre bilan", "Lecture par focale",
   "Cet indicateur n’est pas une note.", "Situation {selectedStep + 1}",
   "Récapitulatif de vos réponses", "aria-expanded={open}", "hidden={!open}",
   "Rejouer", "Changer de personnage", "backHomeLabel",

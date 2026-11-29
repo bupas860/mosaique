@@ -161,9 +161,13 @@ class CdpPage {
   }
 
   async navigate(url) {
+    // Le changement de fragment peut précéder le rendu de la route React différée.
+    // Attendre un titre visible et stable sur plusieurs trames, pas l'ancien titre.
     await this.call("Page.navigate", { url });
+    await wait(150);
     await this.waitFor("Boolean(document.querySelector('main h1')) && !document.querySelector('.game-loading')", url);
-    await wait(40);
+    await wait(100);
+    await this.waitFor("Boolean(document.querySelector('main h1')) && !document.querySelector('.game-loading')", url);
   }
 
   async viewport(width, height = 900) {

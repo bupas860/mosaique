@@ -110,6 +110,9 @@ export default function GamePage({ initialGameSet, initialSnapshot, selectedChar
   if (phase === "end") return <FinalSummaryPage teacherSession={!!configuredSession} characters={characters} initialCharacters={initialGameCharacters(selectedModeId, configuredSession?.characterIds)} playedSituations={gameSet.situations} choiceHistory={choiceHistory} selectedCharacterId={selectedCharacterId} selectedModeId={selectedModeId} onRestart={restart} onChooseAnotherCharacter={onChooseAnotherCharacter} onBackHome={onBackHome} backHomeLabel={backHomeLabel} />;
   const latest = choiceHistory.at(-1);
   const feedback = phase === "feedback" ? situation.feedback : undefined;
+  const advancedCount = phase === "feedback" && latest
+    ? characters.filter(({ id }) => (id === selectedCharacterId ? latest.playerDecision : situation.movements[id]) === "advance").length
+    : 0;
   const playerSituation = preparePlayerSituation(situation);
   const selectedGameCharacter = characters.find(
     ({ id }) => id === selectedCharacterId,
@@ -131,6 +134,9 @@ export default function GamePage({ initialGameSet, initialSnapshot, selectedChar
         {phase === "feedback" && latest && feedback && <section aria-live="polite" aria-atomic="true" className="game-feedback mt-6">
           <h2 className="text-2xl font-bold">Retour sur votre réponse</h2>
           <InterpretationComparison id={`game-comparison-${situation.id}`} isCoherent={latest.matchesProposedInterpretation} playerMovement={decisionLabel(selectedCharacter.name, latest.playerDecision)} proposedMovement={decisionLabel(selectedCharacter.name, latest.proposedDecision)} />
+          <p className="mt-3 rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm text-slate-700" data-testid="game-movement-summary">
+            {advancedCount === 0 ? "Pour cette situation, aucun des personnages proposés n’avance." : `Pour cette situation, ${advancedCount} personnage${advancedCount > 1 ? "s avancent" : " avance"} sur ${characters.length}.`}
+          </p>
           <div className="game-feedback__next"><Button onClick={continueAfterFeedback}>{currentIndex === gameSet.situations.length - 1 ? "Voir le bilan" : "Situation suivante"}</Button></div>
           <div className="game-feedback__details"><h3><button type="button" id={`game-feedback-details-button-${situation.id}`} aria-expanded={detailsOpen} aria-controls={`game-feedback-details-${situation.id}`} onClick={() => setDetailsOpen((open) => !open)}><span>Comprendre cette situation</span><span aria-hidden="true">{detailsOpen ? "−" : "+"}</span></button></h3><div role="region" id={`game-feedback-details-${situation.id}`} aria-labelledby={`game-feedback-details-button-${situation.id}`} hidden={!detailsOpen} className="game-feedback__details-panel">
             {revealedFamilyLabel && <p className="game-feedback__focal"><strong>Focale :</strong> {revealedFamilyLabel}</p>}
