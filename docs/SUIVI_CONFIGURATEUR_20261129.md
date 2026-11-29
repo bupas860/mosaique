@@ -74,3 +74,10 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - Recette fonctionnelle : 396 positions, 126 explications, 212 conversions, historique et QR validés. Smoke de la version compilée : 9 routes, 7 ressources. Recette historique : 121 routes contrôlées ; l’exécution intégrale reste non validée (assertion de navigation Maj+Tab dans le banc CDP). Test ciblé Playwright sur mobile 320 px : Tab, Maj+Tab, Échap et retour du focus réussis ; en-tête corrigé, accueil et préparation sans débordement.
 - Six vérifications éditoriales non exécutables sans les sources externes mosaique-import (situations, personnages, repères, mots utiles, deux quiz). Le corpus et les illustrations canoniques n’ont pas été modifiés.
 - Sauvegarder sur dev-configurateur seulement, sans déclencher le déploiement public. Avant publication, finaliser la recette historique et les contrôles éditoriaux ou documenter explicitement leur statut, puis vérifier le build statique et les routes sur l’hébergement cible.
+
+## Recette générale — complément de sécurisation
+- Sauvegarde initiale : commit 5f99373, synchronisé avec le poste de développement.
+- Mise à jour Vite 8.1.3 → 8.4.0 : audit npm à zéro vulnérabilité, compilation et neuf contrôles (lint, frontières des bundles, contrats UI, contexte Éléa, parité moteur, version compilée, liens compacts, historique, portraits et parcours) réussis.
+- Sources éditoriales requises récupérées depuis le dépôt documentaire privé, hors du dépôt public ; 14 empreintes Git vérifiées. Les six contrôles auparavant bloqués (Situations, Personnages, Repères, Mots utiles et deux quiz) sont réussis. Aucun corpus canonique modifié.
+- Recette clavier historique isolée réussie après mise à jour de Vite. La validation intégrale de la recette historique reste distincte.
+- Avant publication : vérifier la recette intégrale, établir la correspondance avec la branche et le pipeline Forge actifs, préparer le retour arrière, puis obtenir la validation explicite de la publication. Ne pas fusionner main ni déclencher Pages prématurément.

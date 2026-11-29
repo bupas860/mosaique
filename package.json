@@ -64,7 +64,7 @@
     "@vitejs/plugin-react": "^6.0.3",
     "oxlint": "^1.71.0",
     "typescript": "~6.0.2",
-    "vite": "^8.1.1"
+    "vite": "^8.4.0"
   },
   "license": "GPL-3.0-or-later",
   "description": "Application pédagogique interactive de marche des privilèges, avec un premier parcours LGBTI+ et une architecture multi-parcours.",
