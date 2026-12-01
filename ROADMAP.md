@@ -15,6 +15,21 @@ Cette feuille de route décrit les grandes étapes publiques du projet. Elle ne 
 - [x] recette Chrome/Chromium headless ;
 - [x] pipeline GitLab Pages préparé.
 
+## Accompagnement pédagogique et usages scolaires
+
+Chantier prioritaire de la prochaine version. La ressource est un support de séance, et non une séance complète ; pour les élèves, prévoir un accompagnement éducatif et un débriefing collectif. Ne pas modifier le moteur ou le corpus sans nécessité démontrée.
+
+- [ ] Recentrer la page d’accueil sur les personnels éducatifs, distinguer préparation, exploration et accès à la simulation ; expliciter les usages scolaires accompagnés.
+- [ ] Finaliser, rendre accessible depuis l’application et expérimenter le [guide pédagogique](docs/GUIDE_PEDAGOGIQUE.md) (première version de travail rédigée).
+- [ ] Mettre en évidence la comparaison d’une même situation entre personnages et vérifier les explications de leurs parcours dans une séance configurée.
+- [ ] Ajouter des pistes de débriefing : échanges, écoute, argumentation, empathie, comportements protecteurs et actions collectives.
+- [ ] Revoir les textes et rétroactions selon le niveau scolaire, avec exemples précis, limites des interprétations et sources pertinentes ; distinguer faits documentés et hypothèses de simulation.
+- [ ] Simplifier la présentation des modes et expliciter l’appropriation de la fiche du personnage avant de jouer.
+- [ ] Harmoniser les intentions documentées, les consignes et les liens, sans supprimer les acquis du configurateur ni rompre les liens existants (Éléa, QR, séances sauvegardées).
+- [ ] Vérifier la lisibilité et l’accessibilité sur ordinateur et mobile ; rejouer les contrôles du moteur, de navigation, de comparaison et de reprise.
+- [ ] Constituer un dossier de preuves pédagogiques et comparer les usages/documentations de ressources similaires ; clarifier les critères de diffusion avant nouvelle présentation institutionnelle.
+- [ ] Obtenir la validation pédagogique et la décision de publication avant fusion ou mise en ligne.
+
 ## Préparation Forge
 
 - [ ] importer le dépôt et son historique sur la Forge des communs numériques éducatifs ;
