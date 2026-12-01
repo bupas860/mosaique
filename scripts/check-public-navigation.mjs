@@ -79,12 +79,13 @@ for (const hash of ["#/mots-utiles/mu-ori?from=https://example.org", "#/mots-uti
 const home = await read("src/pages/public/PublicHomePage.tsx");
 for (const expected of [
   "La marche des privilèges",
-  "Incarnez un personnage et observez comment des situations ordinaires peuvent réduire ou élargir sa marge de manœuvre.",
+  "Comprendre pourquoi des personnes confrontées à une même situation ne rencontrent pas toujours les mêmes obstacles.",
   "Parcours actuel :", "LGBTI-phobies", "d’autres parcours thématiques",
   'href="#/jouer"', "Commencer une partie", "Comment se déroule une partie",
+  'href="#/preparer"', "Préparer une séance", "Guide pédagogique", "séance accompagnée",
 ]) requireText(home, expected, "Accueil public");
 for (const forbidden of ["public-home__cards", "Explorer Personnages", "title: \"Jouer\""]) if (home.includes(forbidden)) throw new Error(`Répétition de navigation sur l’accueil : ${forbidden}`);
-for (const forbidden of ["Comprendre", "progression", "score"]) if (home.includes(forbidden)) throw new Error(`Contenu interdit sur l’accueil : ${forbidden}`);
+for (const forbidden of ["progression", "score"]) if (home.includes(forbidden)) throw new Error(`Contenu interdit sur l’accueil : ${forbidden}`);
 
 const frame = await read("src/components/public/PublicFrame.tsx");
 for (const expected of [

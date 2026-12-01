@@ -19,6 +19,8 @@ Cette feuille de route décrit les grandes étapes publiques du projet. Elle ne 
 
 Chantier prioritaire de la prochaine version. La ressource est un support de séance, et non une séance complète ; pour les élèves, prévoir un accompagnement éducatif et un débriefing collectif. Ne pas modifier le moteur ou le corpus sans nécessité démontrée.
 
+**01/12/2026 — première version de travail :** accueil orienté enseignants, scénario de 60 minutes intégré, guide détaillé et distinction des usages scolaires/adultes. Build, navigation, contrats UI, contexte Éléa et smoke de la version compilée (9 routes) réussis. Vérification Playwright à 320, 390, 768, 1024 et 1440 px, accès clavier au configurateur, accès au jeu et Éléa réussis ; captures mobile et ordinateur examinées. La recette historique ciblée Jouer sur le serveur source a échoué par délai dépassé à l’accueil ; ne pas assimiler les tests ciblés réussis à une recette globale. Validation pédagogique et publication encore à décider.
+
 - [ ] Recentrer la page d’accueil sur les personnels éducatifs, distinguer préparation, exploration et accès à la simulation ; expliciter les usages scolaires accompagnés.
 - [ ] Finaliser, rendre accessible depuis l’application et expérimenter le [guide pédagogique](docs/GUIDE_PEDAGOGIQUE.md) (première version de travail rédigée).
 - [ ] Mettre en évidence la comparaison d’une même situation entre personnages et vérifier les explications de leurs parcours dans une séance configurée.

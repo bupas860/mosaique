@@ -58,7 +58,8 @@ Le jeu est conçu principalement pour :
 
 Le jeu peut être utilisé :
 
-- en autonomie ;
+- en autonomie pour les adultes et professionnels ;
+- avec accompagnement éducatif et débriefing collectif pour les élèves ;
 - en formation présentielle ;
 - en formation à distance ;
 - lors d'animations ou d'ateliers.

@@ -1724,6 +1724,18 @@ a {
 }
 .home-primary-link:hover { background: #1e40af; }
 .home-primary-link:focus-visible { outline: 3px solid var(--ds-focus); outline-offset: 3px; }
+.home-hero__audience { max-width: 31rem; margin-top: 0.75rem; color: #334155; line-height: 1.5; }
+.home-teacher-link { background: #6b21a8; }
+.home-teacher-link:hover { background: #581c87; }
+.home-secondary-link {
+  display: inline-flex; min-height: 3rem; align-items: center; justify-content: center;
+  border: 2px solid #1d4ed8; border-radius: var(--radius-control);
+  padding: 0.75rem 1.5rem; background: #fff; color: #1e40af;
+  font-size: 1rem; font-weight: 800; text-decoration: none;
+}
+.home-secondary-link:hover { background: #eff6ff; }
+.home-secondary-link:focus-visible { outline: 3px solid var(--ds-focus); outline-offset: 3px; }
+
 
 .game-preparation { min-height: 100vh; padding: var(--ds-page-padding); }
 .game-preparation__inner { position: relative; z-index: 1; width: min(100%, 82rem); margin: 0 auto; }

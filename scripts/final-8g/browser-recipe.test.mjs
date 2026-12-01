@@ -939,8 +939,8 @@ async function gameAudit(page, baseUrl) {
   await page.viewport(1280);
   await page.navigate(urlFor(baseUrl, "#/"));
   const home = await page.evaluate(`(() => ({ brand: document.querySelector('.public-brand')?.textContent.trim(), h1: document.querySelector('h1')?.textContent.trim(), action: document.querySelector('.home-primary-link')?.textContent.trim(), cards: document.querySelectorAll('.public-card').length }))()`);
-  assert.deepEqual(home, { brand: "La marche des privilèges", h1: "La marche des privilèges", action: "Commencer une partie", cards: 0 }, "nouvel accueil Jouer sans grille redondante");
-  await page.focusAndActivate(".home-primary-link", "Enter");
+  assert.deepEqual(home, { brand: "La marche des privilèges", h1: "La marche des privilèges", action: "Préparer une séance", cards: 0 }, "nouvel accueil Jouer sans grille redondante");
+  await page.focusAndActivate(".home-game-link", "Enter");
   await page.waitFor("document.querySelector('h1')?.textContent.includes('Préparer votre partie')", "préparation unique");
   assert.equal(await page.evaluate("document.activeElement === document.getElementById('main-content') || document.activeElement === document.querySelector('main h1')"), true, "focus logique sur la préparation");
   const preparation = await page.evaluate(`(() => ({ modes: document.querySelectorAll('input[name=game-mode]').length, selectedModes: document.querySelectorAll('input[name=game-mode]:checked').length, selectedMode: document.querySelector('input[name=game-mode]:checked')?.value, available: [...document.querySelectorAll('main *')].filter((node) => node.children.length === 0 && node.textContent.trim() === 'Disponible').length, characters: document.querySelectorAll('input[name=game-character]').length, startDisabled: document.querySelector('.game-preparation__action button').disabled }))()`);
