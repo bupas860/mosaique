@@ -266,7 +266,7 @@ Le jeu ne corrige pas immédiatement les réponses.
 
 Le joueur construit ainsi progressivement sa propre représentation du parcours du personnage.
 
-À la fin de la partie, cette représentation est comparée au parcours réellement vécu.
+À la fin de la partie, cette représentation est comparée au parcours proposé par la simulation.
 
 Les écarts deviennent alors visibles.
 

@@ -130,6 +130,15 @@ export default function CharacterJourneyRecap({ personalOnly = false, onReturn, 
           {scene(situation,playedCharacter,true)}
         </div>
         <h3 className="text-lg font-bold text-blue-950">Comment les personnages vivent-ils cette situation ?</h3>
+        <aside aria-label="Échanges en groupe" className="rounded-lg border border-teal-300 bg-teal-50 p-4 text-slate-800">
+          <h4 className="font-bold">À discuter ensemble</h4>
+          <ol className="mt-2 list-decimal space-y-1 pl-5 text-sm leading-relaxed">
+            <li>Comparez deux personnages : quel élément de la situation explique une différence ?</li>
+            <li>Écoutez et reformulez l’argument d’un autre groupe. Une autre interprétation est-elle possible ?</li>
+            <li>Quel soutien ou changement dans l’environnement pourrait réduire un obstacle ? Qui pourrait agir ?</li>
+          </ol>
+          <p className="mt-2 text-sm">Les explications sont des hypothèses de simulation, pas des prédictions sur des personnes réelles.</p>
+        </aside>
         <div className="grid items-start gap-3 md:grid-cols-2">{characters.map(c => {
           const decision = situation.movements[c.id];
           return <article key={c.id} data-debrief-comparison-character={c.id} className="min-w-0 rounded-lg border border-slate-300 bg-white p-3 space-y-2">

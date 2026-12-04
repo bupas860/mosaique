@@ -113,3 +113,9 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - Mode Découverte : huit situations (2 V, 3 N, 3 I), deux protections, 3 à 5 obstacles, contraintes et ordre conservés. Autres modes libres à dix ; séances personnalisées inchangées.
 - Bilan personnel par défaut et analyse approfondie facultative, avec retour explicite au bilan.
 - Recette : 440 parties générées, compilation, contrats UI, frontières des bundles et trois parcours Chromium réussis ; 108 explications contrôlées. Simulation de reprise à dix, fin à dix puis rejeu à huit réussie. Recette historique intégrale non relancée.
+
+## Accompagnement pédagogique — complément du 4 décembre
+- Guide enrichi : classe entière (30 min), groupes (60 min), adultes (90 min), adaptations collège/lycée, activité CPS d’écoute, reformulation et action. Repères EMC/EVARS/CPS accessibles sur l’accueil hors Éléa.
+- Comparaison par situation : questions de discussion sur les différences, les autres interprétations et les soutiens possibles. Préparation : lecture guidée du personnage. Cinq descriptions de modes simplifiées. Aucun identifiant, corpus, mécanisme ou format de sauvegarde modifié.
+- Build, contrats UI, navigation, Éléa et lint réussis (6 avertissements connus). Chromium : guide et préparation à 320/390/1440 px, débriefing CPS à 390 px ; trois parties complètes de comparaison, 108 explications inchangées vérifiées. Captures dans le dossier privé de recette du 04/12 sur Atlas. Le premier lancement avec un autre Playwright a échoué faute de binaire correspondant ; reprise avec le Playwright du dispositif de prévisualisation réussie.
+- Reste à expérimenter les scénarios avec des professionnels, relire les contenus canoniques et les rétroactions, achever la recette intégrale. Pas de validation pédagogique implicite.

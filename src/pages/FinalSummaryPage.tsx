@@ -73,7 +73,7 @@ export default function FinalSummaryPage({ teacherSession = false, characters, i
       </aside>
     </div>
     <section className="mt-6 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-blue-200 bg-blue-50 p-4" aria-label="Analyse approfondie facultative">
-      <div><h2 className="font-bold text-blue-950">Pour aller plus loin</h2><p className="text-sm text-slate-700">Comparez les situations et les parcours de tous les personnages.</p></div>
+      <div><h2 className="font-bold text-blue-950">Pour aller plus loin</h2><p className="text-sm text-slate-700">Comparez les parcours de tous les personnages, ou leurs expériences face à une même situation. Discutez des explications et des moyens d’agir.</p></div>
       <button id="open-advanced-debrief" type="button" onClick={() => openCharacterJourney(selectedCharacterId)} className="rounded-lg bg-blue-700 px-4 py-3 font-bold text-white hover:bg-blue-800">Approfondir : comparer les parcours des personnages →</button>
     </section></>}
     <CharacterJourneyRecap key={advanced ? "advanced" : "personal"} personalOnly={!advanced} onReturn={advanced ? returnToPersonalSummary : undefined} characters={initialCharacters} situations={playedSituations} history={choiceHistory} selectedCharacterId={selectedCharacterId} selectedModeId={selectedModeId} viewedCharacterId={viewedCharacterId} onCharacterChange={setViewedCharacterId} mode={debriefMode} onModeChange={setDebriefMode} />

@@ -29,6 +29,16 @@ Dans l’espace « Préparer une séance », choisir un ensemble commun de situa
 | 20 min | Comparaison et débriefing | Mettre en regard les parcours et les explications, discuter les écarts et les limites du modèle. |
 | 10 min | Agir et synthétiser | Faire proposer des comportements de soutien et des actions collectives ; identifier les adultes et dispositifs ressources. |
 
+## Adapter selon le public et la durée
+
+| Format | Déroulé indicatif | Production collective |
+| --- | --- | --- |
+| 30 min, classe entière | 5 min cadrage ; 5 min lecture de deux fiches ; 10 min sur deux situations projetées ; 10 min comparaison et action. | Une différence expliquée et un geste protecteur. |
+| 60 min, petits groupes | Scénario précédent ; un personnage par groupe, mêmes situations pour tous. | Arguments comparés puis synthèse. |
+| 90 min, formation d’adultes | 10 min cadrage ; 15 min sélection et lecture ; 20 min simulation ; 25 min comparaison critique ; 20 min transposition professionnelle. | Proposition de modification d’une pratique ou d’une règle, avec personnes ressources. |
+
+Au collège, retenir des situations concrètes de la vie scolaire et expliquer le vocabulaire avant la simulation. Au lycée, approfondir les mécanismes, les interprétations possibles, les protections et les responsabilités collectives. Pour chaque niveau, l’enseignant vérifie les situations et les objectifs du programme ; aucun âge minimal universel n’est affirmé pour tout le corpus. Les durées et les modalités sont des propositions, non des prescriptions.
+
 ## Questions pour le débriefing
 
 - Qu’est-ce qui est identique dans la situation ? Qu’est-ce qui change selon les personnages ?
@@ -41,6 +51,10 @@ Dans l’espace « Préparer une séance », choisir un ensemble commun de situa
 
 La simulation est un support, pas une preuve d’acquisition de compétences. Pendant les échanges, observer la capacité à écouter, reformuler une autre lecture, argumenter sans attaquer une personne et proposer une réponse protectrice. Faire produire une courte synthèse collective ou une proposition d’action, sans évaluer les identités ni recueillir de confidences.
 
+## Activité CPS : écouter, comparer, agir
+
+Sur une même situation, deux groupes formulent chacun une hypothèse et citent un élément du récit. Chaque groupe reformule ensuite l’argument de l’autre avant d’exprimer un désaccord. L’enseignant distingue les éléments présents dans le récit des interprétations proposées. Les groupes identifient un geste de soutien réalisable (écouter, accompagner vers un adulte, signaler une exclusion sans s’exposer), puis une action sur l’environnement (règle, organisation, accueil, accès à l’aide). Vérifier que la proposition respecte la personne et ne lui impose pas de révéler sa vie privée. Une trace collective peut être : obstacle identifié / soutien possible / personne ou dispositif ressource. Ne pas transformer cette trace en évaluation des identités.
+
 ## Cadre de confiance et vigilance
 
 Ne demander aucune révélation personnelle sur l’orientation sexuelle, l’identité de genre, la santé, la famille ou une expérience de discrimination. Autoriser une autre modalité de participation ou le retrait d’une situation. Ne pas attribuer les personnages en fonction des caractéristiques réelles des élèves. Recadrer les propos discriminatoires ; accueillir les questions sans imposer une réponse personnelle. Si un élève évoque une situation préoccupante, appliquer les procédures de protection de l’établissement et orienter vers les personnes compétentes, sans enquêter collectivement. Adapter le vocabulaire et les situations au niveau scolaire. Ne jamais présenter les profils fictifs comme représentatifs de toutes les personnes d’une catégorie.
@@ -52,6 +66,9 @@ Les usages possibles comprennent l’EMC (égalité et discriminations), l’EVA
 - [Circulaire du 4 février 2025 relative à la mise en œuvre de l’EVAR et de l’EVARS](https://www.education.gouv.fr/bo/2025/Hebdo6/MENE2503565C).
 - [Éduscol : connaître les enjeux de l’éducation à la sexualité](https://eduscol.education.gouv.fr/5949/connaitre-les-enjeux-de-l-education-la-sexualite).
 
+- [Programme d’EMC, BO du 13 juin 2024](https://www.education.gouv.fr/bo/2024/Hebdo24/MENE2413934A).
+- [Référentiel opérationnel des compétences psychosociales, Santé publique France](https://www.santepubliquefrance.fr/les-actualites/competences-psychosociales-un-referentiel-operationnel-destine-aux-formateurs-experts).
+
 ## Avant diffusion
 
-Expérimenter le scénario avec des professionnels, relire les contenus selon le niveau visé, vérifier le fonctionnement des liens de séance, recueillir des retours et adapter. Prévoir également une variante courte en classe entière et une variante de formation d’adultes.
+Expérimenter le scénario avec des professionnels, relire les contenus selon le niveau visé, vérifier le fonctionnement des liens de séance, recueillir des retours et adapter. Expérimenter également les variantes de 30 et 90 minutes et recueillir des retours sur leur faisabilité.
