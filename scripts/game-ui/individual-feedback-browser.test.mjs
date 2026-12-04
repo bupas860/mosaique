@@ -1,0 +1,52 @@
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
+import { join } from "node:path";
+import { tmpdir } from "node:os";
+const { chromium } = await import(process.env.PLAYWRIGHT_MODULE ? pathToFileURL(process.env.PLAYWRIGHT_MODULE).href : "playwright");
+const base=process.env.PREVIEW_URL || "http://127.0.0.1:17881/";
+const modes=["visible-obstacles","ordinary-norms","invisible-effects","intersectionalities"];
+const scenes=Object.fromEntries(modes.flatMap(mode=>JSON.parse(readFileSync(new URL("../../src/data/generated-v2/modes/"+mode+".json",import.meta.url))).situations.map(s=>[s.id,s])));
+const cases=[
+ ["discovery","V01","P01","P07",390],["discovery","V01","P07","P01",1440],
+ ["ordinary-norms","N01","P01","P03",320],["ordinary-norms","N01","P03","P01",1440],
+ ["invisible-effects","I01","P08","P04",390],["invisible-effects","I01","P04","P08",1440],
+ ["intersectionalities","X01","XP01","XP08",390],["intersectionalities","X01","XP08","XP01",1440]
+];
+const b=await chromium.launch({args:["--no-sandbox"]});
+try{
+ for(const [index,[mode,sid,cid,other,width]] of cases.entries()){
+  const p=await b.newPage({viewport:{width,height:900}}); const errors=[];p.on("pageerror",e=>errors.push(String(e)));
+  const code=Buffer.from(JSON.stringify({v:1,m:mode,s:[sid],c:[cid,other]})).toString("base64url");
+  await p.goto(base+"#/jouer?seance="+code);
+  await p.locator('input[name=game-character][value='+cid+']').check();
+  await p.getByRole("button",{name:"Commencer la partie"}).click();
+  const expected=scenes[sid].feedbacksByCharacter[cid];
+  const choice=index%2===0?expected.decision:expected.decision==="stay"?"advance":"stay";
+  await p.getByRole("button",{name:choice==="stay"?/^Oui —/:/^Non —/}).click();
+  assert.equal(await p.locator(".interpretation-status strong").innerText(),choice===expected.decision?"Lecture concordante":"Lecture différente");
+  const explanation=p.getByTestId("game-individual-explanation");
+  await explanation.waitFor({state:"visible"});
+  assert.equal(await explanation.innerText(),expected.explanation);
+  const details=p.getByRole("button",{name:"Comprendre cette situation"});
+  assert.equal(await details.getAttribute("aria-expanded"),"false");
+  assert.equal(await p.getByRole("heading",{name:"Pour en discuter"}).isVisible(),false);
+  await details.click();
+  assert.equal(await p.getByRole("heading",{name:"Pour en discuter"}).isVisible(),true);
+  assert.equal(await explanation.count(),1);
+  assert.ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+  await details.click();
+  await explanation.scrollIntoViewIfNeeded();
+  await p.screenshot({path:join(process.env.VISUAL_DIR || tmpdir(),"feedback-"+sid+"-"+cid+"-"+width+".png")});
+  if(sid==="V01"&&cid==="P01"){
+   await p.reload();
+   await explanation.waitFor({state:"visible"});
+   assert.equal(await explanation.innerText(),expected.explanation);
+  }
+  await p.getByRole("button",{name:"Voir le bilan"}).click();
+  await p.getByRole("heading",{name:"Bilan de votre parcours"}).waitFor();
+  assert.deepEqual(errors,[]);
+  console.log("FEEDBACK_OK",sid,cid,width);
+  await p.close();
+ }
+} finally{await b.close()}

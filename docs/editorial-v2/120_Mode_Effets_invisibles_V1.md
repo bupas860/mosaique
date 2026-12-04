@@ -189,15 +189,15 @@ Aucun exemple de relation heureuse, de soutien, de réussite ou de vie ordinaire
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | Les personnes trans et LGBT+ ne sont montrées qu’à travers la souffrance. Il peut avoir le sentiment que son avenir est nécessairement dangereux ou malheureux, malgré le soutien dont il dispose déjà. |
-| P02 — Jade | reste | La séance associe sa possible vie lesbienne à la violence et au mal-être sans lui offrir de modèles ordinaires ou heureux. Cela peut renforcer son hésitation à rendre sa relation visible. |
-| P03 — Sam | reste | Les identités minoritaires ne sont présentées qu’à travers les risques. Iel ne trouve aucun récit permettant d’imaginer une vie quotidienne, des relations ou des projets au-delà de la souffrance. |
-| P04 — Arthur | avance | La séance lui transmet une vision incomplète des personnes LGBT+, mais elle ne crée pas pour lui un obstacle personnel comparable à celui vécu par les personnages directement concernés. |
-| P05 — Sofia | reste | La vie de ses mères et sa famille sont implicitement rattachées à un univers de violence et de difficultés. Elle ne retrouve pas l’expérience ordinaire et protectrice qu’elle connaît chez elle. |
+| P01 — Noé | reste | La séance montre les personnes LGBT+ uniquement à travers les violences et la souffrance. Noé pourrait avoir du mal à imaginer un avenir heureux, alors même que sa famille le soutient et que des adultes respectent son prénom. |
+| P02 — Jade | reste | Jade a une relation avec une fille. La séance ne montre aucune relation heureuse ni situation ordinaire. Elle pourrait renforcer ses inquiétudes à l’idée de parler de sa relation à d’autres personnes. |
+| P03 — Sam | reste | La séance ne présente aucun exemple de personnes LGBT+ qui vivent des amitiés, des relations ou des projets heureux. Sam pourrait avoir du mal à se reconnaître dans ces récits limités à la souffrance. |
+| P04 — Arthur | avance | Arthur peut recevoir une image incomplète des personnes LGBT+. Dans cette scène, la simulation ne retient pas pour lui d’obstacle personnel supplémentaire. Cela ne signifie pas que cette présentation soit satisfaisante. |
+| P05 — Sofia | reste | Sofia connaît une vie familiale ordinaire avec ses deux mères. La séance ne montre que des difficultés et pourrait lui donner l’impression que cette expérience familiale positive n’a pas sa place. |
 | P06 — Mehdi | reste | Le cadrage peut confirmer l’idée qu’être gay conduit surtout au rejet. Dans un contexte sportif où il reste discret, cela peut renforcer sa vigilance et son choix de ne pas parler de sa relation. |
-| P07 — Camille | reste | Son aromantisme et son asexualité n’apparaissent pas comme des expériences possibles et ordinaires, mais seulement dans un ensemble défini par la souffrance. Elle ne peut pas se projeter positivement. |
-| P08 — Lou | reste | Les réalités intersexes risquent d’être réduites aux violences, aux soins ou aux difficultés. Sa vie ordinaire et son identité de fille disparaissent derrière une représentation uniquement problématique. |
-| P09 — Inès | reste | La bisexualité ne lui est présentée qu’à travers les discriminations et le mal-être. Aucun modèle ne montre qu’elle peut vivre son orientation sans devoir choisir ou souffrir en permanence. |
+| P07 — Camille | reste | Les amitiés comptent beaucoup pour Camille, qui ne souhaite pas être en couple. Cette séance ne montre pas de façon positive les différentes manières de vivre ses relations. Camille pourrait avoir du mal à s’y reconnaître. |
+| P08 — Lou | reste | Lou ne souhaite pas que sa vie soit réduite aux questions médicales. Si la séance associe les personnes LGBT+ uniquement à la souffrance, elle pourrait ne pas y retrouver sa vie quotidienne. Le récit ne précise pas que les réalités intersexes sont abordées. |
+| P09 — Inès | reste | Inès est bisexuelle. La séance ne propose aucun exemple de vie LGBT+ heureuse ou ordinaire. Elle pourrait avoir du mal à y trouver une représentation positive de son avenir. |
 
 ---
 

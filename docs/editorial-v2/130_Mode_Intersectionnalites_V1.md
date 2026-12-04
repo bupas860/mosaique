@@ -183,14 +183,14 @@ La répartition entre les espaces « filles » et « garçons » est réalisée 
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | reste | Alex reste sur place. Elle a besoin de la chambre accessible, mais ses documents administratifs la classent encore parmi les garçons. L’organisation l’oblige donc à négocier entre son accessibilité, son identité et la confidentialité de sa transition. |
-| XP02 — Maya | avance | Maya avance. Elle utilise un fauteuil, mais la chambre accessible située dans l’espace des filles correspond à son identité et ne provoque pas ici de conflit supplémentaire. Le manque de choix reste discutable, sans produire pour elle l’intersection précise de cette carte. |
+| XP01 — Alex | reste | Alex a besoin d’une chambre accessible, mais ses documents administratifs la classent parmi les garçons. Dans cette organisation, elle devrait demander une exception pour accéder à la chambre tout en respectant son identité et sa vie privée. |
+| XP02 — Maya | avance | Maya utilise un fauteuil. La chambre accessible se trouve du côté des filles, ce qui correspond à son identité. Dans cette situation, aucun obstacle supplémentaire n’est retenu pour elle, même si le manque de choix reste discutable. |
 | XP03 — Yanis | avance | Yanis avance. Il n’a pas besoin de la chambre accessible et ses documents ne créent pas de conflit de répartition. Cette situation ne lui impose donc pas d’effort particulier. |
-| XP04 — Charlie | avance | Charlie avance. L’organisation binaire peut poser problème dans d’autres scènes, mais cette carte repose sur le croisement entre besoin d’accessibilité motrice et classement administratif, qui ne correspond pas à son profil. |
+| XP04 — Charlie | avance | Charlie est non binaire. La répartition entre filles et garçons peut aussi poser problème, mais cette scène se concentre sur le conflit entre accès à la chambre et classement administratif. Charlie ne dépend pas de cette chambre dans son profil. La décision proposée reste discutable. |
 | XP05 — Jade | avance | Jade avance. Elle n’a pas besoin de la chambre accessible et ne rencontre pas ici de difficulté spécifique liée à son profil. |
 | XP06 — Sofia | avance | Sofia avance. La localisation de la chambre accessible et le classement administratif ne créent pas pour elle d’obstacle particulier. |
-| XP07 — Lou | avance | Lou avance. Son intersexuation doit rester confidentielle, mais elle n’a pas besoin de cette chambre accessible et la situation ne révèle pas ici son histoire médicale. |
-| XP08 — Noé | avance | Noé avance dans cette situation précise. Il est trans, mais n’utilise pas de fauteuil : il ne dépend donc pas de la chambre accessible. Son problème d’internat est traité dans une autre carte. |
+| XP07 — Lou | avance | Lou souhaite préserver la confidentialité des informations sur son corps. Dans cette scène, elle ne dépend pas de la chambre accessible et aucun renseignement médical la concernant n’est révélé. |
+| XP08 — Noé | avance | Noé est trans, mais il ne dépend pas de la chambre accessible dans ce récit. La répartition selon les documents administratifs pourrait néanmoins lui poser un problème. La décision proposée isole ici le conflit entre accessibilité et classement administratif : c’est une limite du modèle à discuter. |
 
 ---
 

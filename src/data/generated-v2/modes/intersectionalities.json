@@ -31,11 +31,11 @@
       "feedbacksByCharacter": {
         "XP01": {
           "decision": "stay",
-          "explanation": "Alex reste sur place. Elle a besoin de la chambre accessible, mais ses documents administratifs la classent encore parmi les garçons. L’organisation l’oblige donc à négocier entre son accessibilité, son identité et la confidentialité de sa transition."
+          "explanation": "Alex a besoin d’une chambre accessible, mais ses documents administratifs la classent parmi les garçons. Dans cette organisation, elle devrait demander une exception pour accéder à la chambre tout en respectant son identité et sa vie privée."
         },
         "XP02": {
           "decision": "advance",
-          "explanation": "Maya avance. Elle utilise un fauteuil, mais la chambre accessible située dans l’espace des filles correspond à son identité et ne provoque pas ici de conflit supplémentaire. Le manque de choix reste discutable, sans produire pour elle l’intersection précise de cette carte."
+          "explanation": "Maya utilise un fauteuil. La chambre accessible se trouve du côté des filles, ce qui correspond à son identité. Dans cette situation, aucun obstacle supplémentaire n’est retenu pour elle, même si le manque de choix reste discutable."
         },
         "XP03": {
           "decision": "advance",
@@ -43,7 +43,7 @@
         },
         "XP04": {
           "decision": "advance",
-          "explanation": "Charlie avance. L’organisation binaire peut poser problème dans d’autres scènes, mais cette carte repose sur le croisement entre besoin d’accessibilité motrice et classement administratif, qui ne correspond pas à son profil."
+          "explanation": "Charlie est non binaire. La répartition entre filles et garçons peut aussi poser problème, mais cette scène se concentre sur le conflit entre accès à la chambre et classement administratif. Charlie ne dépend pas de cette chambre dans son profil. La décision proposée reste discutable."
         },
         "XP05": {
           "decision": "advance",
@@ -55,11 +55,11 @@
         },
         "XP07": {
           "decision": "advance",
-          "explanation": "Lou avance. Son intersexuation doit rester confidentielle, mais elle n’a pas besoin de cette chambre accessible et la situation ne révèle pas ici son histoire médicale."
+          "explanation": "Lou souhaite préserver la confidentialité des informations sur son corps. Dans cette scène, elle ne dépend pas de la chambre accessible et aucun renseignement médical la concernant n’est révélé."
         },
         "XP08": {
           "decision": "advance",
-          "explanation": "Noé avance dans cette situation précise. Il est trans, mais n’utilise pas de fauteuil : il ne dépend donc pas de la chambre accessible. Son problème d’internat est traité dans une autre carte."
+          "explanation": "Noé est trans, mais il ne dépend pas de la chambre accessible dans ce récit. La répartition selon les documents administratifs pourrait néanmoins lui poser un problème. La décision proposée isole ici le conflit entre accessibilité et classement administratif : c’est une limite du modèle à discuter."
         }
       }
     },

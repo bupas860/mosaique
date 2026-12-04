@@ -134,17 +134,22 @@ export default function GamePage({ initialGameSet, initialSnapshot, selectedChar
         {phase === "feedback" && latest && feedback && <section aria-live="polite" aria-atomic="true" className="game-feedback mt-6">
           <h2 className="text-2xl font-bold">Retour sur votre réponse</h2>
           <InterpretationComparison id={`game-comparison-${situation.id}`} isCoherent={latest.matchesProposedInterpretation} playerMovement={decisionLabel(selectedCharacter.name, latest.playerDecision)} proposedMovement={decisionLabel(selectedCharacter.name, latest.proposedDecision)} />
+          <section aria-labelledby="feedback-explanation-title" className="mt-4 rounded-xl border border-blue-200 bg-blue-50 p-4 text-slate-800">
+            <h3 id="feedback-explanation-title" className="font-bold text-blue-950">Pourquoi cette interprétation pour {selectedCharacter.name}&nbsp;?</h3>
+            <p className="mt-2 leading-relaxed" data-testid="game-individual-explanation">{personalizePlayerText(feedback.explanation, selectedCharacter.name)}</p>
+            <p className="mt-2 text-sm text-slate-700">C’est une lecture possible pour ce personnage fictif, pas une réponse sur toutes les personnes qui lui ressemblent.</p>
+          </section>
           <p className="mt-3 rounded-lg border border-slate-200 bg-slate-50 p-3 text-sm text-slate-700" data-testid="game-movement-summary">
             {advancedCount === 0 ? "Pour cette situation, aucun des personnages proposés n’avance." : `Pour cette situation, ${advancedCount} personnage${advancedCount > 1 ? "s avancent" : " avance"} sur ${characters.length}.`}
           </p>
           <div className="game-feedback__next"><Button onClick={continueAfterFeedback}>{currentIndex === gameSet.situations.length - 1 ? "Voir le bilan" : "Situation suivante"}</Button></div>
           <div className="game-feedback__details"><h3><button type="button" id={`game-feedback-details-button-${situation.id}`} aria-expanded={detailsOpen} aria-controls={`game-feedback-details-${situation.id}`} onClick={() => setDetailsOpen((open) => !open)}><span>Comprendre cette situation</span><span aria-hidden="true">{detailsOpen ? "−" : "+"}</span></button></h3><div role="region" id={`game-feedback-details-${situation.id}`} aria-labelledby={`game-feedback-details-button-${situation.id}`} hidden={!detailsOpen} className="game-feedback__details-panel">
             {revealedFamilyLabel && <p className="game-feedback__focal"><strong>Focale :</strong> {revealedFamilyLabel}</p>}
-            <section><h4>Pourquoi pour {selectedCharacter.name}&nbsp;?</h4><p>{personalizePlayerText(feedback.explanation, selectedCharacter.name)}</p></section>
             <section><h4>Mécanisme en jeu</h4><p>{personalizePlayerText(situation.mechanism, selectedCharacter.name)}</p></section>
             {situation.interpretation && <section><h4>Interprétation pédagogique</h4><p>{personalizePlayerText(situation.interpretation, selectedCharacter.name)}</p></section>}
             {situation.vigilance && <section><h4>Point de vigilance</h4><p>{personalizePlayerText(situation.vigilance, selectedCharacter.name)}</p></section>}
             {situation.intersectionalTest && <section><h4>Test intersectionnel</h4><p>{personalizePlayerText(situation.intersectionalTest, selectedCharacter.name)}</p></section>}
+            <section><h4>Pour en discuter</h4><p>Quel élément du récit ou de la fiche explique cette lecture ? Quel soutien ou changement dans la situation pourrait faire une différence ?</p></section>
           </div></div>
         </section>}
       </aside>

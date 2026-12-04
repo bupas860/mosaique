@@ -221,6 +221,18 @@ Le jeu et le débrief sont complémentaires.
 
 ---
 
+# Écrire une rétroaction individuelle
+
+Une rétroaction relie un élément précis de la situation au contexte du personnage. Elle explique la décision proposée par la simulation, sans prétendre prédire la réaction d'une personne réelle.
+
+- Privilégier des phrases courtes et un vocabulaire courant. Expliquer un terme spécialisé lorsqu'il est nécessaire plutôt que supprimer la notion.
+- Distinguer ce que le récit indique, ce que le profil établit, ce qu'un mécanisme social documenté permet de comprendre et ce qui reste une hypothèse.
+- Ne pas attribuer automatiquement un sentiment, une intention ou une réaction à une identité. Préserver les ressources, les solidarités et les choix du personnage.
+- Une absence d'obstacle retenu dans une scène ne signifie ni absence de discrimination dans la société ni approbation du comportement décrit. Lorsque la décision isole un mécanisme précis, expliciter cette limite.
+- Ouvrir la discussion sur les autres interprétations plausibles et les moyens d'agir. Une comparaison n'est pas une note.
+- Toute révision passe par les sources Markdown déclarées dans la chaîne éditoriale ; régénérer les données et vérifier les identifiants, les décisions et les règles. Signaler séparément toute décision de simulation qui mérite un arbitrage pédagogique. Ne pas modifier automatiquement les matrices.
+- Distinguer un tri automatique par indices de lisibilité d'une relecture contextualisée et d'une validation scientifique ou pédagogique humaine.
+
 # Nos limites
 
 Nous refusons :

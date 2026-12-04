@@ -182,12 +182,12 @@ for (const modeId of modes) {
 const availableModes = gameModes.filter(({ available }) => available).map(({ id }) => id);
 assert(JSON.stringify(availableModes) === JSON.stringify(["discovery", "visible-obstacles", "ordinary-norms", "invisible-effects", "intersectionalities"]), "modes disponibles dans l’interface invalides");
 assert(gameModes.every(({ available }) => available), "un mode reste indisponible");
-assert(gameModes.find(({ id }) => id === "discovery")?.description === "Découvrez, dans une même partie, les obstacles visibles, les normes ordinaires et les effets invisibles.", "description Découverte invalide");
+assert(gameModes.find(({ id }) => id === "discovery")?.description === "Pour une première partie : explorez plusieurs types d’obstacles dans la vie quotidienne.", "description Découverte invalide");
 assert(gameModes.find(({ id }) => id === "discovery")?.recommended === true && gameModes.find(({ id }) => id === "discovery")?.recommendedLabel === "Recommandé pour découvrir l’activité", "Découverte n’est pas le mode recommandé");
 assert(gameModes.filter(({ recommended }) => recommended).length === 1, "plusieurs modes recommandés");
-assert(gameModes.find(({ id }) => id === "ordinary-norms")?.description === "Repérez comment des procédures, des catégories ou des organisations habituelles peuvent créer des obstacles sans intention explicite de discriminer.", "description Normes ordinaires invalide");
-assert(gameModes.find(({ id }) => id === "invisible-effects")?.description === "Repérez les effets moins visibles de l’invisibilisation, des représentations limitées, de l’anticipation et de l’autocensure.", "description Effets invisibles invalide");
-assert(gameModes.find(({ id }) => id === "intersectionalities")?.description === "Repérez comment plusieurs rapports sociaux se combinent et produisent des obstacles spécifiques, qui ne se réduisent pas à une simple addition.", "description Intersectionnalités invalide");
+assert(gameModes.find(({ id }) => id === "ordinary-norms")?.description === "Observez comment des règles ou habitudes peuvent mettre certaines personnes en difficulté, même sans intention de les exclure.", "description Normes ordinaires invalide");
+assert(gameModes.find(({ id }) => id === "invisible-effects")?.description === "Explorez les obstacles moins visibles : ne pas se sentir représenté, craindre une réaction ou renoncer à s’exprimer.", "description Effets invisibles invalide");
+assert(gameModes.find(({ id }) => id === "intersectionalities")?.description === "Explorez comment plusieurs facteurs, comme le genre, le handicap ou la précarité, peuvent se combiner et créer des obstacles particuliers.", "description Intersectionnalités invalide");
 for (const modeId of ["discovery", "visible-obstacles", "ordinary-norms", "invisible-effects"] as const) {
   const gallery = getActiveCharactersForMode(modeId);
   assert(gallery.length === 9 && gallery.every(({ id }) => id.startsWith("P")), modeId + " : galerie générale active invalide");

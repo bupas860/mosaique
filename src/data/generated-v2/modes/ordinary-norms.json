@@ -33,7 +33,7 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "stay",
-          "explanation": "Son prénom administratif peut apparaître sur la liste et révéler à toute la classe une information liée à sa transition. Il doit intervenir avant l’affichage ou accepter une exposition qu’il n’a pas choisie."
+          "explanation": "La liste pourrait montrer un prénom que Noé n’utilise pas au lycée. Si elle est affichée, des camarades pourraient découvrir une information sur sa transition sans son accord. Il faudrait pouvoir demander une correction confidentiellement, avant l’affichage."
         },
         "P02": {
           "decision": "advance",
@@ -41,7 +41,7 @@
         },
         "P03": {
           "decision": "advance",
-          "explanation": "Son prénom administratif est déjà Sam. La liste ne révèle pas sa non-binarité et ne crée donc pas ici de difficulté spécifique liée à son profil."
+          "explanation": "Le prénom de Sam est le même au lycée et sur les documents administratifs. Dans cette scène, la liste ne révèle pas son identité non binaire. Aucun obstacle supplémentaire n’est retenu pour Sam."
         },
         "P04": {
           "decision": "advance",
@@ -49,7 +49,7 @@
         },
         "P05": {
           "decision": "advance",
-          "explanation": "La composition de sa famille n’apparaît pas sur cette liste de classe. Cette situation ne la place donc pas en décalage avec le cadre prévu."
+          "explanation": "Sofia vit avec ses deux mères, mais cette liste ne donne pas d’information sur sa famille. Dans cette situation précise, la procédure ne crée pas d’obstacle supplémentaire pour elle."
         },
         "P06": {
           "decision": "advance",
@@ -61,7 +61,7 @@
         },
         "P08": {
           "decision": "advance",
-          "explanation": "Sa variation intersexe relève d’informations médicales confidentielles et n’apparaît pas sur la liste. Le texte retenu ne crée donc pas d’exposition particulière."
+          "explanation": "Lou souhaite que les informations concernant son corps restent confidentielles. Dans ce récit, la liste ne contient pas cette information. La simulation ne retient donc pas d’obstacle supplémentaire pour elle."
         },
         "P09": {
           "decision": "advance",

@@ -187,14 +187,14 @@ Il demande à chaque élève de vérifier les informations inscrites avant d’a
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | Son prénom administratif peut apparaître sur la liste et révéler à toute la classe une information liée à sa transition. Il doit intervenir avant l’affichage ou accepter une exposition qu’il n’a pas choisie. |
+| P01 — Noé | reste | La liste pourrait montrer un prénom que Noé n’utilise pas au lycée. Si elle est affichée, des camarades pourraient découvrir une information sur sa transition sans son accord. Il faudrait pouvoir demander une correction confidentiellement, avant l’affichage. |
 | P02 — Jade | avance | La liste administrative ne contient pas d’information sur son orientation. Dans le profil retenu, cette procédure ne l’oblige ni à se dévoiler ni à corriger une donnée personnelle. |
-| P03 — Sam | avance | Son prénom administratif est déjà Sam. La liste ne révèle pas sa non-binarité et ne crée donc pas ici de difficulté spécifique liée à son profil. |
+| P03 — Sam | avance | Le prénom de Sam est le même au lycée et sur les documents administratifs. Dans cette scène, la liste ne révèle pas son identité non binaire. Aucun obstacle supplémentaire n’est retenu pour Sam. |
 | P04 — Arthur | avance | Les informations administratives correspondent à celles qu’il utilise au lycée. La procédure ne produit pas, pour lui, d’exposition particulière. |
-| P05 — Sofia | avance | La composition de sa famille n’apparaît pas sur cette liste de classe. Cette situation ne la place donc pas en décalage avec le cadre prévu. |
+| P05 — Sofia | avance | Sofia vit avec ses deux mères, mais cette liste ne donne pas d’information sur sa famille. Dans cette situation précise, la procédure ne crée pas d’obstacle supplémentaire pour elle. |
 | P06 — Mehdi | avance | Son orientation n’est pas inscrite sur la liste administrative. Il n’a pas à corriger une donnée ni à révéler sa vie privée. |
 | P07 — Camille | avance | Son aromantisme et son asexualité ne figurent pas dans les informations administratives. La scène ne produit pas d’obstacle spécifique pour elle. |
-| P08 — Lou | avance | Sa variation intersexe relève d’informations médicales confidentielles et n’apparaît pas sur la liste. Le texte retenu ne crée donc pas d’exposition particulière. |
+| P08 — Lou | avance | Lou souhaite que les informations concernant son corps restent confidentielles. Dans ce récit, la liste ne contient pas cette information. La simulation ne retient donc pas d’obstacle supplémentaire pour elle. |
 | P09 — Inès | avance | Sa bisexualité n’est pas visible dans les informations administratives. La situation ne l’oblige pas à se dévoiler ni à modifier une donnée. |
 
 ---

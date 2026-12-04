@@ -195,15 +195,15 @@ Dans la cour, plusieurs élèves lancent un jeu : « Si tu bouges, tu es gay. »
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | Même hétérosexuel, Noé est exposé à une police de la masculinité. Pour un garçon trans, un jeu qui associe le fait d’être gay à une sanction peut renforcer la peur d’être jugé « pas assez garçon » ou d’être pris pour cible. |
-| P02 — Jade | reste | Le jeu présente une orientation non hétérosexuelle comme quelque chose d’indésirable. Jade peut y entendre que son orientation doit rester cachée pour ne pas devenir un motif de ridicule. |
-| P03 — Sam | reste | Sam appartient à une minorité sexuelle et de genre. Même si le mot utilisé est « gay », la plaisanterie installe un climat où les identités LGBTI+ servent de sanction sociale. |
-| P04 — Arthur | reste | Les goûts et l’expression de genre d’Arthur peuvent déjà conduire certains élèves à le supposer gay. Ce jeu peut servir à surveiller sa masculinité et à le rappeler à l’ordre. |
-| P05 — Sofia | reste | Le jeu dévalorise les relations entre personnes du même genre. Il peut atteindre Sofia indirectement en présentant la relation de ses deux mères comme honteuse ou risible. |
-| P06 — Mehdi | reste | Mehdi est directement concerné : son orientation est utilisée comme une sanction. Le jeu lui rappelle que parler de sa vie affective peut l’exposer aux moqueries. |
-| P07 — Camille | avance | Cette scène ne vise pas directement l’aromantisme ou l’asexualité de Camille et ne crée pas, dans son profil, de difficulté spécifique supplémentaire. Avancer ne signifie pas que le jeu est acceptable. |
-| P08 — Lou | avance | La plaisanterie ne porte pas directement sur l’intersexuation de Lou et ne révèle aucune information la concernant. La scène reste homophobe, mais elle ne produit pas ici un obstacle spécifique pour elle. |
-| P09 — Inès | reste | Le jeu présente toute orientation non hétérosexuelle comme une position dévalorisée. Il peut conforter Inès dans l’idée que sa bisexualité doit rester invisible. |
+| P01 — Noé | reste | Dans ce jeu, être gay est présenté comme une punition. Noé est hétérosexuel, mais il sait que certains garçons jugent les autres selon leur façon d’être un garçon. Il pourrait craindre d’être pris pour cible. |
+| P02 — Jade | reste | Jade choisit à qui parler de sa relation avec une fille. Puisque le jeu fait de l’homosexualité un motif de moquerie, elle pourrait hésiter davantage à en parler. |
+| P03 — Sam | reste | Les amis de Sam respectent son identité non binaire. Mais dans cette cour, le jeu utilise une identité LGBT+ pour se moquer. Sam pourrait craindre que d’autres identités soient également tournées en ridicule. |
+| P04 — Arthur | reste | Arthur aime le théâtre et la danse et porte parfois du vernis. Certains élèves peuvent le supposer gay à cause de ces goûts. Le jeu risque de renforcer cette pression à se comporter comme ils attendent d’un garçon. |
+| P05 — Sofia | reste | Sofia vit avec ses deux mères. Entendre les autres utiliser le mot « gay » comme une punition pourrait lui donner l’impression que la relation de ses mères est aussi tournée en ridicule. |
+| P06 — Mehdi | reste | Mehdi fréquente un garçon et n’en a pas parlé à ses coéquipiers. Entendre le mot « gay » utilisé comme une punition pourrait lui faire craindre des moqueries s’il parle de sa relation. |
+| P07 — Camille | avance | Camille ne ressent ni attirance romantique ni attirance sexuelle. Le jeu ne vise pas directement ces caractéristiques et, dans ce récit, aucun obstacle supplémentaire n’est retenu pour elle. Cela ne rend pas le jeu acceptable. |
+| P08 — Lou | avance | Lou est une fille intersexe et souhaite garder cette information privée. Le jeu ne parle pas de cette caractéristique et ne la révèle pas. Dans ce scénario, aucun obstacle supplémentaire n’est retenu pour elle, sans que cela rende la plaisanterie acceptable. |
+| P09 — Inès | reste | Seule une amie proche connaît la bisexualité d’Inès. Puisque le jeu utilise l’homosexualité comme un motif de moquerie, Inès pourrait hésiter à parler de son orientation. |
 
 ---
 
