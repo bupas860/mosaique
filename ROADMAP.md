@@ -6,7 +6,7 @@ Cette feuille de route décrit les grandes étapes publiques du projet. Elle ne 
 
 - [x] parcours LGBTI+ jouable ;
 - [x] 5 modes de jeu ;
-- [x] espaces publics Personnages, Situations, Repères, Mots utiles et Quiz ;
+- [x] espaces publics Personnages, Situations, Repères et Mots utiles ;
 - [x] intégration Éléa par `?context=elea` ;
 - [x] contrat de données d’un parcours ;
 - [x] manifeste machine du parcours LGBTI+ ;
@@ -74,3 +74,5 @@ Parcours envisagés, sans contenu annoncé à ce stade :
 ## Principe de progression
 
 Un nouveau parcours ne doit pas être présenté comme disponible avant d’avoir son corpus, ses médias, ses contrôles de qualité et sa validation pédagogique.
+
+- 05/12/2026 : retrait des deux quiz publics à la demande du responsable éditorial ; anciens liens redirigés vers les galeries.

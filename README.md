@@ -18,7 +18,7 @@ Elle ne cherche ni à classer les personnes ni à hiérarchiser les discriminati
 - 17 personnages jouables ;
 - 61 situations éditoriales ;
 - des parties de 10 situations uniques ;
-- des espaces publics consacrés aux personnages, situations, Repères, Mots utiles et quiz ;
+- des espaces publics consacrés aux personnages, situations, Repères et Mots utiles ;
 - un contexte d’intégration Éléa via `?context=elea` ;
 - une interface testée au clavier, sur plusieurs largeurs d’écran et à fort niveau de zoom.
 
@@ -28,7 +28,7 @@ Le parcours LGBTI+ porte principalement sur les LGBTI-phobies, les orientations,
 
 **Mosaïque** désigne le projet et la plateforme.  
 **La marche des privilèges** désigne le dispositif pédagogique.  
-Un **parcours thématique** fournit ensuite son propre corpus de personnages, situations, Repères, vocabulaire et quiz.
+Un **parcours thématique** fournit ensuite son propre corpus de personnages, situations, Repères et vocabulaire.
 
 Le parcours LGBTI+ est le premier parcours actif. L’architecture réserve déjà la possibilité d’accueillir ultérieurement d’autres parcours, par exemple :
 
@@ -79,7 +79,7 @@ Le dépôt contient une recette navigateur automatisée qui contrôle notamment 
 - responsive design ;
 - zooms 200 % et 400 % ;
 - contrastes ;
-- galeries, fiches, quiz et partie complète ;
+- galeries, fiches et partie complète ;
 - contexte Éléa ;
 - version construite pour publication.
 

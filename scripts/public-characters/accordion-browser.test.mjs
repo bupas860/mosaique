@@ -309,8 +309,8 @@ try {
   assert.equal(await page.evaluate("Boolean(document.querySelector('.public-nav'))"), false, "chrome Éléa allégé");
   await assertActiveTab(page, biography("P02"), 0);
   await page.navigate(`${baseUrl}#/personnages/quiz`);
-  assert.equal(await page.evaluate("document.querySelector('h1')?.textContent.trim()"), "Quiz Personnages", "route directe Quiz Personnages conservée");
-  console.log(`Onglets et accordéons Personnages conformes : galerie 17 cartes, 5 biographies, contenus canoniques, ouverture exclusive, déplacement maximal ${Math.max(...triggerShifts)}px, surfaces teintées, clavier, arbre AX, 320/360/390/768 px, zooms 200/400 %, Éléa et route directe Quiz.`);
+  assert.equal(await page.evaluate("document.querySelector('h1')?.textContent.trim()"), "Personnages", "ancien lien Quiz Personnages redirigé");
+  console.log(`Onglets et accordéons Personnages conformes : galerie 17 cartes, 5 biographies, contenus canoniques, ouverture exclusive, déplacement maximal ${Math.max(...triggerShifts)}px, surfaces teintées, clavier, arbre AX, 320/360/390/768 px, zooms 200/400 %, Éléa et redirection historique.`);
 } finally {
   page?.close(); await browser?.close(); await vite.close();
 }

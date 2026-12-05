@@ -27,8 +27,6 @@ const declaredPaths = [
   manifest.content.references.reperesPath,
   manifest.content.references.usefulWordsPath,
   manifest.content.references.journeyWordsPath,
-  manifest.content.quizzes.charactersPath,
-  manifest.content.quizzes.situationsPath,
   manifest.licensing.contentLicenseFile,
   manifest.licensing.aiNoticeFile,
 ];
@@ -51,10 +49,7 @@ const words = await readJson(manifest.content.references.usefulWordsPath);
 if (words.words?.length !== manifest.content.references.usefulWordsCount) fail("cardinalité des Mots utiles");
 if (words.words.filter((word) => word.isJourneyWord).length !== manifest.content.references.journeyWordsCount) fail("cardinalité des Mots et parcours");
 
-for (const [pathKey, countKey] of [["charactersPath", "charactersQuestions"], ["situationsPath", "situationsQuestions"]]) {
-  const quiz = await readJson(manifest.content.quizzes[pathKey]);
-  if (quiz.quiz?.questions?.length !== manifest.content.quizzes[countKey]) fail(`cardinalité du quiz ${pathKey}`);
-}
+if ("quizzes" in manifest.content) fail("quiz retirés du parcours");
 
 const situationsSource = await readFile(path.join(root, manifest.content.situations.path), "utf8");
 const marker = "export const publicSituations = [";

@@ -65,12 +65,6 @@
       "usefulWordsCount": 25,
       "journeyWordsPath": "src/data/public/publicJourneyWords.generated.ts",
       "journeyWordsCount": 15
-    },
-    "quizzes": {
-      "charactersPath": "src/data/public/publicCharacterQuiz.generated.json",
-      "charactersQuestions": 8,
-      "situationsPath": "src/data/public/publicSituationQuiz.generated.json",
-      "situationsQuestions": 8
     }
   },
   "compatibility": {

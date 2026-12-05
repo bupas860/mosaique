@@ -9,16 +9,6 @@ import { createServer, preview } from "vite";
 const ROOT = fileURLToPath(new URL("../..", import.meta.url));
 const DIST_MODE = process.argv.includes("--dist");
 const VIEWPORTS = [320, 360, 390, 768, 1024, 1280, 1440];
-const FORBIDDEN_QS = [
-  ["N02", "Le formulaire « Père — Mère »", "Normes ordinaires", "obstacle"],
-  ["V10", "Le soutien d’un camarade", "Obstacles visibles", "protection"],
-  ["X01", "La chambre accessible", "Intersectionnalités", "obstacle"],
-  ["I01", "Sensibiliser par la peur", "Effets invisibles", "obstacle"],
-  ["N13", "L’organisation préparée en privé", "Normes ordinaires", "protection"],
-  ["X13", "Une adaptation coordonnée", "Intersectionnalités", "protection"],
-  ["V01", "Si tu bouges, tu es gay", "Obstacles visibles", "obstacle"],
-  ["I14", "Une histoire ordinaire", "Effets invisibles", "protection"],
-];
 
 const biographies = JSON.parse(readFileSync(join(ROOT, "src/data/public/publicCharacters.generated.json"), "utf8")).biographies;
 const reperes = JSON.parse(readFileSync(join(ROOT, "src/data/public/publicReperes.generated.json"), "utf8")).reperes;
@@ -283,14 +273,12 @@ async function exhaustiveRoutes(page, baseUrl) {
     ["#/jouer", "Préparer votre partie"],
     ["#/personnages", "Personnages"],
     ["#/personnages/mots-et-parcours", "Mots et parcours"],
-    ["#/personnages/quiz", "Quiz Personnages"],
     ...biographies.map(({ id, name, portraitAlt }) => [`#/personnages/${id.toLowerCase()}`, name, portraitAlt]),
     ["#/situations", "Situations"],
     ["#/situations/focales/obstacles-visibles", "Obstacles visibles"],
     ["#/situations/focales/normes-ordinaires", "Normes ordinaires"],
     ["#/situations/focales/effets-invisibles", "Effets invisibles"],
     ["#/situations/focales/intersectionnalites", "Intersectionnalités"],
-    ["#/situations/quiz", "Quiz Situations"],
     ...situations.map(({ code, title, altText }) => [`#/situations/${code}`, title, altText]),
     ["#/reperes", "Repères"],
     ...reperes.map(({ routeSegment }) => [`#/reperes/${routeSegment}`, "Repères"]),
@@ -310,7 +298,7 @@ async function exhaustiveRoutes(page, baseUrl) {
 
 async function navigationAndKeyboard(page, baseUrl) {
   await page.viewport(1280);
-  for (const hash of ["#/", "#/jouer", "#/situations/quiz"]) {
+  for (const hash of ["#/", "#/jouer", "#/situations"]) {
     await page.call("Page.navigate", { url: "about:blank" });
     await wait(50);
     await page.navigate(urlFor(baseUrl, hash));
@@ -490,8 +478,8 @@ async function journeyWordsAudit(page, baseUrl) {
 
 async function responsiveAudit(page, baseUrl) {
   const matrix = [
-    "#/", "#/jouer", "#/personnages", "#/personnages/mots-et-parcours", "#/personnages/p01", "#/personnages/quiz",
-    "#/situations", "#/situations/focales/obstacles-visibles", "#/situations/X01", "#/situations/quiz", "#/reperes/r4", "#/mots-utiles/mu-conf",
+    "#/", "#/jouer", "#/personnages", "#/personnages/mots-et-parcours", "#/personnages/p01",
+    "#/situations", "#/situations/focales/obstacles-visibles", "#/situations/X01", "#/reperes/r4", "#/mots-utiles/mu-conf",
   ];
   let checks = 0;
   for (const width of VIEWPORTS) {
@@ -506,7 +494,7 @@ async function responsiveAudit(page, baseUrl) {
 }
 
 async function zoomAudit(page, baseUrl) {
-  const routes = ["#/", "#/jouer", "#/personnages", "#/personnages/mots-et-parcours", "#/personnages/p01", "#/personnages/quiz", "#/situations", "#/situations/focales/obstacles-visibles", "#/situations/X01", "#/situations/quiz", "#/reperes/r4", "#/mots-utiles/mu-conf"];
+  const routes = ["#/", "#/jouer", "#/personnages", "#/personnages/mots-et-parcours", "#/personnages/p01", "#/situations", "#/situations/focales/obstacles-visibles", "#/situations/X01", "#/reperes/r4", "#/mots-utiles/mu-conf"];
   const results = [];
   for (const scale of [2, 4]) {
     await page.viewport(1440, 900);
@@ -542,7 +530,6 @@ async function contrastAndTargetsAudit(page, baseUrl) {
     ["#/situations/V03", [".public-situation-canonical", ".public-situation-tabs button", ".public-disclosure-heading button"]],
     ["#/personnages/p01", [".biography-profile__metadata", ".biography-tabs__list button", ".biography-blocks"]],
     ["#/reperes", [".reference-page--compact > header p", ".reference-accordion > h2 button", ".reference-primary p", ".reference-compact-links a"]],
-    ["#/personnages/quiz", [".quiz-page p", ".quiz-page button", ".quiz-note"]],
   ];
   const ratios = [];
   for (const [hash, selectors] of samples) {
@@ -589,8 +576,6 @@ async function contrastAndTargetsAudit(page, baseUrl) {
     assert.ok(sample.ratio >= 3, `${sample.selector} : contraste de bordure essentielle ${sample.ratio.toFixed(2)} < 3`);
   }
   targets.push(...await page.evaluate(`(() => [".public-situation-filters select", ".public-situation-filters button"].map((selector) => { const rect = document.querySelector(selector).getBoundingClientRect(); return { selector, width: rect.width, height: rect.height }; }))()`));
-  await page.navigate(urlFor(baseUrl, "#/personnages/quiz"));
-  targets.push(...await page.evaluate(`(() => [".quiz-page button"].map((selector) => { const rect = document.querySelector(selector).getBoundingClientRect(); return { selector, width: rect.width, height: rect.height }; }))()`));
   assert.ok(targets.every(({ width, height }) => width >= 44 && height >= 44), `cibles tactiles principales : ${JSON.stringify(targets)}`);
   return { minimumRatio: Math.min(...ratios), minimumEssentialBorderRatio: Math.min(...essentialBorders.map(({ ratio }) => ratio)), targets };
 }
@@ -661,8 +646,8 @@ async function situationsUiAudit(page, baseUrl) {
   assert.deepEqual(gallery.focals.map(({ href }) => href), ["#/situations/focales/obstacles-visibles", "#/situations/focales/normes-ordinaires", "#/situations/focales/effets-invisibles", "#/situations/focales/intersectionnalites"], "quatre portes d’entrée focales");
   assert.ok(gallery.focals.every(({ text }) => /situations/.test(text)), "compte lisible sur chaque focale");
   assert.equal(gallery.cardCodes, 0, "aucun code technique visible dans les cartes");
-  assert.equal(gallery.quizAfterGrid, true, "Quiz Situations après la galerie");
-  assert.ok(gallery.quizLinks.length === 1 && gallery.quizLinks.every(Boolean), "promotion du quiz uniquement en zone secondaire");
+  assert.equal(gallery.quizAfterGrid, false, "absence de promotion Quiz Situations");
+  assert.equal(gallery.quizLinks.length, 0, "aucun lien vers le quiz");
   assert.equal(gallery.statsInteractive, false, "statistiques non interactives");
   assert.ok(gallery.roles.some(({ text }) => text === "Obstacle") && gallery.roles.some(({ text }) => text === "Protection"), "deux rôles écrits");
   assert.notEqual(gallery.roles.find(({ text }) => text === "Obstacle")?.background, gallery.roles.find(({ text }) => text === "Protection")?.background, "rôles visuellement distincts");
@@ -773,67 +758,19 @@ async function biographyTabsAudit(page, baseUrl) {
   assert.ok(Math.abs(afterAccordion.rect.top - beforeAccordion.top) <= 1, "déclencheur d’accordéon géométriquement stable");
 }
 
-async function situationQuizAudit(page, baseUrl) {
-  await page.viewport(1024);
-  await page.navigate(urlFor(baseUrl, "#/situations/quiz"));
-  await page.focusAndActivate(".quiz-page button", "Enter");
-  for (let index = 0; index < FORBIDDEN_QS.length; index += 1) {
-    const [code, title, expectedFocal, expectedRole] = FORBIDDEN_QS[index];
-    await page.waitFor(`document.querySelector('.quiz-progress')?.textContent.includes('Situation ${index + 1} sur 8')`, `QS${index + 1}`);
-    const before = await page.evaluate(`(() => {
-      const main = document.querySelector("main");
-      const html = main.outerHTML;
-      const attributes = [...main.querySelectorAll("*")].flatMap((element) => [...element.attributes].filter((attribute) => /^(aria-|data-|title)/.test(attribute.name)).map((attribute) => attribute.value)).join(" ");
-      return { text: main.innerText, html, attributes, headings: [...main.querySelectorAll("h1,h2,h3,h4,h5,h6")].map((heading) => heading.textContent.trim()), title: document.title, href: location.href, checked: main.querySelectorAll("input:checked").length, feedback: Boolean(main.querySelector(".quiz-feedback")), links: [...main.querySelectorAll("a")].map((link) => link.textContent.trim()) };
-    })()`);
-    assert.ok(!before.text.includes(code) && !before.html.includes(code), `QS${index + 1} : code prématuré ${code}`);
-    assert.ok(!before.headings.some((heading) => heading.includes(title)) && !before.attributes.includes(title), `QS${index + 1} : titre prématuré`);
-    assert.ok(!before.title.includes(code) && !before.title.includes(title) && !before.href.includes(code), `QS${index + 1} : fuite route/titre document`);
-    assert.equal(before.checked, 0, `QS${index + 1} : aucune réponse précochée`);
-    assert.equal(before.feedback, false, `QS${index + 1} : feedback absent`);
-    assert.ok(!before.links.some((label) => label.includes(code)), `QS${index + 1} : lien fiche absent`);
-    assert.ok(!before.attributes.includes(`expected`) && !before.attributes.includes(`${expectedFocal}|${expectedRole}`), `QS${index + 1} : métadonnée révélatrice absente`);
-    const axBefore = await page.accessibilityTree();
-    const axText = axBefore.filter((node) => !node.ignored).map((node) => node.name?.value ?? "").join(" ");
-    const axHeadings = axBefore.filter((node) => !node.ignored && node.role?.value === "heading").map((node) => node.name?.value ?? "");
-    assert.ok(!axText.includes(code) && !axHeadings.some((heading) => heading.includes(title)), `QS${index + 1} : identité absente de l'arbre AX`);
-
-    await page.focusAndActivate("input[name=focal]", " ");
-    await page.focusAndActivate("form button[type=submit]", "Enter");
-    assert.equal(await page.evaluate("document.querySelectorAll('input[name=role]').length"), 2, `QS${index + 1} : étape rôle`);
-    await page.focusAndActivate("input[name=role]", " ");
-    await page.focusAndActivate("form button[type=submit]", "Enter");
-    await page.waitFor("Boolean(document.querySelector('.quiz-feedback'))", `feedback QS${index + 1}`);
-    const after = await page.evaluate(`(() => ({ text: document.querySelector("main").innerText, focus: document.activeElement?.textContent.trim(), link: document.querySelector(".quiz-feedback a")?.getAttribute("href") }))()`);
-    assert.ok(after.text.includes(code) && after.text.includes(title) && after.text.toLowerCase().includes(expectedRole), `QS${index + 1} : révélation complète`);
-    assert.equal(after.focus, "Correction de la situation", `QS${index + 1} : focus feedback`);
-    assert.equal(after.link, `#/situations/${code}`, `QS${index + 1} : lien fiche exact`);
-    await page.focusAndActivate(".quiz-feedback button", "Enter");
-  }
-  await page.waitFor("document.querySelector('h1')?.textContent.includes('Bilan du quiz Situations')", "bilan QS");
-  assert.ok((await page.evaluate("document.querySelector('main').innerText")).includes("focales retrouvées sur 8"), "bilan QS séparé");
-}
-
-async function characterQuizAudit(page, baseUrl) {
-  await page.navigate(urlFor(baseUrl, "#/personnages/quiz"));
-  await page.focusAndActivate(".quiz-page button", "Enter");
-  for (let index = 0; index < 8; index += 1) {
-    await page.waitFor(`document.querySelector('.quiz-progress')?.textContent.includes('Question ${index + 1} sur 8')`, `QP${index + 1}`);
-    const association = await page.evaluate("Boolean(document.querySelector('.quiz-association select'))");
-    if (association) {
-      const count = await page.evaluate("document.querySelectorAll('.quiz-association select').length");
-      for (let selectIndex = 0; selectIndex < count; selectIndex += 1) {
-        await page.focusAndActivate(`.quiz-association:nth-of-type(${selectIndex + 1}) select`, "ArrowDown");
-      }
-    } else {
-      await page.focusAndActivate("form input", " ");
+async function retiredQuizRoutesAudit(page, baseUrl) {
+  for (const [old,target,title] of [["#/personnages/quiz","#/personnages","Personnages"],["#/situations/quiz","#/situations","Situations"]]) {
+    await page.call("Page.navigate", { url: "about:blank" });
+    await wait(100);
+    await page.call("Page.navigate", { url: urlFor(baseUrl, old) });
+    try {
+      await page.waitFor(`location.hash === ${JSON.stringify(target)} && document.querySelector("h1")?.textContent.trim() === ${JSON.stringify(title)}`, "ancien quiz redirigé", 400);
+    } catch (error) {
+      console.error("État navigateur au délai :", await page.evaluate("({url:location.href, ready:document.readyState, title:document.title, text:document.body?.innerText.slice(0,400)})"));
+      throw error;
     }
-    await page.focusAndActivate("form button[type=submit]", "Enter");
-    await page.waitFor("Boolean(document.querySelector('.quiz-feedback'))", `feedback QP${index + 1}`);
-    assert.equal(await page.evaluate("document.activeElement?.textContent.trim()"), "Correction", `QP${index + 1} : focus feedback`);
-    await page.focusAndActivate(".quiz-feedback button", "Enter");
+    assert.equal(await page.evaluate("document.querySelectorAll('.quiz-page,.public-situations-quiz,a[href$=\"/quiz\"]').length"),0,"aucun quiz accessible");
   }
-  await page.waitFor("document.querySelector('h1')?.textContent.includes('repères retrouvés sur 8')", "bilan QP");
 }
 
 async function reperesAudit(page, baseUrl) {
@@ -1203,7 +1140,6 @@ async function focusVisibilityAudit(page, baseUrl) {
     ["#/personnages/mots-et-parcours", ".journey-word-card"],
     ["#/mots-utiles/mu-ori?from=parcours", ".context-return"],
     ["#/mots-utiles/mu-ori?from=parcours", ".reference-detail > p:last-child a"],
-    ["#/personnages/quiz", ".quiz-page button"],
   ];
   for (const [hash, selector] of cases) {
     await page.navigate(urlFor(baseUrl, hash));
@@ -1223,7 +1159,7 @@ async function sourceRecipe(page, baseUrl) {
   if (process.env.RECIPE_SECTION === "situations") { await situationsUiAudit(page, baseUrl); return { section: "situations" }; }
   if (process.env.RECIPE_SECTION === "reperes") { await reperesAudit(page, baseUrl); return { section: "reperes" }; }
   if (process.env.RECIPE_SECTION === "words") { await journeyWordsAudit(page, baseUrl); await filtersHistoryAndContextLinksAudit(page, baseUrl); return { section: "words" }; }
-  if (process.env.RECIPE_SECTION === "quizzes") { await characterQuizAudit(page, baseUrl); await situationQuizAudit(page, baseUrl); return { section: "quizzes" }; }
+  if (process.env.RECIPE_SECTION === "retired-quizzes") { await retiredQuizRoutesAudit(page, baseUrl); return { section: "retired-quizzes" }; }
   if (process.env.RECIPE_SECTION === "game") { await gameAudit(page, baseUrl); await gameNavigationAndEleaAudit(page, baseUrl); return { section: "game" }; }
   const routeCount = await exhaustiveRoutes(page, baseUrl);
   console.log(`Routes publiques contrôlées : ${routeCount}`);
@@ -1244,15 +1180,14 @@ async function sourceRecipe(page, baseUrl) {
   console.log("Galerie, focales et fiches Situations contrôlées");
   await reperesAudit(page, baseUrl);
   console.log("Repères compacts, routes historiques et disclosures contrôlés");
-  await characterQuizAudit(page, baseUrl);
-  await situationQuizAudit(page, baseUrl);
-  console.log("Quiz Personnages et Situations contrôlés");
+  await retiredQuizRoutesAudit(page, baseUrl);
+  console.log("Anciens liens de quiz redirigés");
   await gameAudit(page, baseUrl);
   await gameNavigationAndEleaAudit(page, baseUrl);
   console.log("Partie Jouer complète contrôlée");
   await deepLinksAndElea(page, baseUrl);
   await filtersHistoryAndContextLinksAudit(page, baseUrl);
-  for (const hash of ["#/", "#/personnages/mots-et-parcours", "#/personnages/p01", "#/situations/X13", "#/personnages/quiz", "#/situations/quiz"]) {
+  for (const hash of ["#/", "#/personnages/mots-et-parcours", "#/personnages/p01", "#/situations/X13"]) {
     await page.navigate(urlFor(baseUrl, hash));
     await axAudit(page, hash);
   }
@@ -1271,6 +1206,7 @@ async function distRecipe(page, baseUrl) {
   assert.equal(await page.evaluate("Boolean(document.querySelector('.public-nav'))"), false, "dist Éléa");
   await page.navigate(urlFor(baseUrl, "#/reperes", "?context=elea"));
   assert.equal(await page.evaluate("Boolean(document.querySelector('.public-nav'))"), false, "dist Repères Éléa");
+  await retiredQuizRoutesAudit(page, baseUrl);
   const resources = await page.evaluate("performance.getEntriesByType('resource').map((entry) => entry.name)");
   assert.ok(resources.every((resource) => resource.startsWith(baseUrl) || resource.startsWith("blob:")), "assets servis depuis la base courante");
   assert.ok(resources.every((resource) => !resource.includes("/home/")), "aucun chemin local dans les ressources");

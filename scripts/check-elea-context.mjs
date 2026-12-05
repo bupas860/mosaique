@@ -20,6 +20,8 @@ for (const expected of ['const eleaPresentation = isEleaContext()', '!eleaPresen
 for (const expected of ['className="skip-link"', 'href="#main-content"', 'id="main-content"', 'tabIndex={-1}', 'event.key !== "Escape"', 'menuButton.current?.focus()']) if (!frame.includes(expected)) throw new Error(`Contrat accessible absent : ${expected}`);
 const gallery = await read("src/pages/ExplorerCharactersPage.tsx");
 if (!gallery.includes('!eleaPresentation && <a href="#/"') || gallery.includes('#/personnages/quiz')) throw new Error("Allègement de la galerie Personnages ou retrait de la promotion Quiz incomplet");
-if (routes.parseAppRoute("#/personnages/quiz").kind !== "character-quiz") throw new Error("Route directe Quiz Personnages supprimée");
+for (const [hash,target] of [["#/personnages/quiz","#/personnages"],["#/situations/quiz","#/situations"]]) {
+  const route=routes.parseAppRoute(hash); if(route.kind!=="redirect"||route.target!==target) throw new Error("Ancien lien de quiz non redirigé");
+}
 
-console.log("Contexte Éléa contrôlé : valeur exacte, cinq deep links, accueil et chrome réduits, route Quiz Personnages conservée.");
+console.log("Contexte Éléa contrôlé : valeur exacte, cinq deep links, accueil et chrome réduits, anciens liens de quiz redirigés.");

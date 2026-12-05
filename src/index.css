@@ -241,11 +241,8 @@ body {
 .public-situations-empty { border: 1px dashed var(--ds-border-strong); border-radius: var(--radius-panel); padding: 2rem; text-align: center; }
 .public-situations-empty h2 { font-size: var(--text-card-title); font-weight: 850; }
 .public-situations-empty button { margin-top: 1rem; }
-.public-situations-quiz { margin-top: 2.5rem; border: 1px solid var(--ds-border); border-radius: var(--radius-panel); padding: 1.25rem; background: #f5f7fc; }
-.public-situations-quiz h2,
 .public-focal-depth > h2,
 .public-focal-results h2 { font-size: var(--text-section-title); font-weight: 850; }
-.public-situations-quiz p { margin-top: 0.6rem; }
 .public-situations-back { margin-top: 2rem; }
 .public-situations-back a,
 .public-situation-breadcrumb a { color: var(--color-brand-700); font-weight: 800; }
@@ -1685,27 +1682,6 @@ a {
 .reference-compact-links a:focus-visible,
 .reference-sequence a:focus-visible { outline: 3px solid var(--ds-focus); outline-offset: 3px; }
 .reference-page--compact .reference-sequence { margin-top: 1.25rem; }
-.quiz-page { width: min(100%, 56rem); margin: 0 auto; padding: clamp(2rem, 5vw, 4rem) var(--ds-page-padding); }
-.quiz-page > * + * { margin-top: 1.25rem; }
-.quiz-page h1 { color: var(--color-brand-950); font-size: var(--text-page-title); font-weight: 900; line-height: 1.08; }
-.quiz-page h2 { color: var(--color-brand-950); font-size: var(--text-section-title); font-weight: 850; }
-.quiz-page p, .quiz-page li, .quiz-page legend { line-height: 1.6; }
-.quiz-page button { min-height: 2.75rem; border: 1px solid var(--ds-border-strong); border-radius: var(--radius-control); padding: 0.55rem 0.85rem; background: #fff; color: var(--color-brand-700); font-weight: 800; }
-.quiz-page button:hover { background: var(--color-brand-50); }
-.quiz-page button:focus-visible,
-.quiz-page input:focus-visible,
-.quiz-page select:focus-visible,
-.quiz-page a:focus-visible { outline: 3px solid var(--ds-focus); outline-offset: 3px; }
-.quiz-note, .quiz-feedback { border-left: 0.3rem solid var(--color-brand-600); border-radius: var(--radius-control); padding: 1rem 1.25rem; background: var(--ds-surface-soft); }
-.quiz-options { display: grid; gap: 0.75rem; margin: 1rem 0; }
-.quiz-options label { display: flex; align-items: flex-start; gap: 0.75rem; min-height: 3rem; border: 1px solid var(--ds-border); border-radius: var(--radius-control); padding: 0.8rem; background: #fff; }
-.quiz-options input { flex: 0 0 auto; margin-top: 0.25rem; }
-.quiz-association { display: grid; gap: 0.5rem; margin: 1rem 0; }
-.quiz-association select { min-height: 2.75rem; }
-.quiz-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
-.quiz-progress, .quiz-result { font-weight: 850; }
-.quiz-canonical-text { border-radius: var(--radius-control); padding: 1rem; background: #fff; }
-.situation-quiz .public-situation-image { width: 100%; height: auto; border-radius: var(--radius-panel); }
 
 /* Finition 8G — accueil et parcours Jouer */
 .home-primary-link {

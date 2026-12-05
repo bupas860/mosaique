@@ -8,11 +8,9 @@ export type AppRoute =
   | { readonly kind: "explorer-characters" }
   | { readonly kind: "character-biography"; readonly characterId: EditorialCharacterIdV2; readonly context?: CharacterBiographyContext }
   | { readonly kind: "characters-words" }
-  | { readonly kind: "character-quiz" }
   | { readonly kind: "situations" }
   | { readonly kind: "situations-focal"; readonly focalSlug: "obstacles-visibles" | "normes-ordinaires" | "effets-invisibles" | "intersectionnalites" }
   | { readonly kind: "situation-detail"; readonly code: string }
-  | { readonly kind: "situation-quiz" }
   | { readonly kind: "reperes" }
   | { readonly kind: "repere-detail"; readonly repereId: string }
   | { readonly kind: "useful-words" }
@@ -112,7 +110,7 @@ export function parseAppRoute(hash = window.location.hash): AppRoute {
   }
   if (hash === PERSONNAGES_HASH) return { kind: "explorer-characters" };
   if (hash === `${PERSONNAGES_HASH}/mots-et-parcours`) return { kind: "characters-words" };
-  if (hash === `${PERSONNAGES_HASH}/quiz`) return { kind: "character-quiz" };
+  if (hash === `${PERSONNAGES_HASH}/quiz`) return { kind: "redirect", target: PERSONNAGES_HASH };
   const characterRoute = hash.match(/^#\/personnages\/(p\d{2}|xp\d{2})(?:\?from=([^#]*))?$/i);
   if (characterRoute) {
     const characterId = characterRoute[1].toUpperCase() as EditorialCharacterIdV2;
@@ -125,7 +123,7 @@ export function parseAppRoute(hash = window.location.hash): AppRoute {
   if (hash === SITUATIONS_HASH) return { kind: "situations" };
   const focalRoute = hash.match(/^#\/situations\/focales\/([a-z-]+)$/);
   if (focalRoute && focalSlugs.has(focalRoute[1] as never)) return { kind: "situations-focal", focalSlug: focalRoute[1] as "obstacles-visibles" | "normes-ordinaires" | "effets-invisibles" | "intersectionnalites" };
-  if (hash === "#/situations/quiz") return { kind: "situation-quiz" };
+  if (hash === "#/situations/quiz") return { kind: "redirect", target: SITUATIONS_HASH };
   const situationRoute = hash.match(/^#\/situations\/([vnix]\d{2})$/i);
   if (situationRoute) {
     const code = situationRoute[1].toUpperCase();

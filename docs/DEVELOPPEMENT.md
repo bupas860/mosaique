@@ -72,8 +72,7 @@ La dépendance à `MOSAIQUE_IMPORT_DIR` ou `../mosaique-import` est utilisée pa
 
 - situations publiques ;
 - personnages publics ;
-- repères et mots utiles ;
-- quiz publics.
+- repères et mots utiles.
 
 Commandes associées :
 
@@ -88,9 +87,6 @@ npm run reference:generate-public
 npm run check:public-reperes
 npm run check:public-useful-words
 
-npm run quiz:generate-public
-npm run check:public-character-quiz
-npm run check:public-situation-quiz
 ```
 
 Sans le corpus externe, ces commandes peuvent échouer avec un message demandant de définir `MOSAIQUE_IMPORT_DIR` ou de placer `mosaique-import` à côté du dépôt.

@@ -39,7 +39,6 @@ export default function SituationsGalleryPage() {
         <p className="public-situation-results" role="status" aria-live="polite">{results.length} {results.length > 1 ? "résultats" : "résultat"}</p>
       </section>
       {results.length > 0 ? <PublicSituationGrid situations={results} /> : <section className="public-situations-empty"><h2>Aucune situation ne correspond à ces filtres.</h2><button type="button" onClick={reset}>Réinitialiser les filtres</button></section>}
-      <aside className="public-situations-quiz"><h2>Tester votre compréhension des situations</h2><p><a href="#/situations/quiz" className="app-text-link">Quiz Situations</a></p></aside>
     </main>
   );
 }

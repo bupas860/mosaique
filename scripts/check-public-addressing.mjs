@@ -28,15 +28,7 @@ const reperes = JSON.parse(await read(root, "src/data/public/publicReperes.gener
 assertAddressing(reperes.flatMap((repere) => [repere.publicTitle, repere.introduction, repere.inBrief, repere.continueText, ...repere.primaryBlocks.flatMap((block) => block.text ? [block.text] : block.items ?? []), ...repere.sections.flatMap(({ title, blocks }) => [title, ...blocks.flatMap((block) => block.text ? [block.text] : block.items ?? [])])]), "Repères");
 assertAddressing(reperes.map(({ continueText }) => continueText), "Renvois Repères", true);
 
-const characterQuiz = JSON.parse(await read(root, "src/data/public/publicCharacterQuiz.generated.json")).quiz;
-assertAddressing([characterQuiz.introduction], "Quiz Personnages");
-assertAddressing(characterQuiz.questions.map(({ instruction }) => instruction), "Consignes Quiz Personnages", true);
-const situationQuiz = JSON.parse(await read(root, "src/data/public/publicSituationQuiz.generated.json")).quiz;
-assertAddressing(situationQuiz.questions.map(({ instruction }) => instruction).filter(Boolean), "Quiz Situations", true);
-
 const uiFiles = [
-  "src/features/quiz/CharacterQuizApp.tsx",
-  "src/features/quiz/SituationQuizApp.tsx",
   "src/pages/public/PublicHomePage.tsx",
   "src/pages/HomePage.tsx",
   "src/pages/ModeSelectionPage.tsx",
