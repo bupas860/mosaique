@@ -16,7 +16,7 @@ const repereContinueLinks = data.reperes.flatMap(({ continueLinks }) => continue
 if (repereWordLinks.length !== 15 || repereContinueLinks.length !== 10) fail(`25 liens éditoriaux Repères attendus (15 mots + 10 continuations), ${repereWordLinks.length + repereContinueLinks.length} trouvés`);
 if (repereWordLinks.some(({ id, target }) => !target.startsWith(`#/mots-utiles/${id.toLowerCase()}?from=r`))) fail("destination Mot utile d’un Repère invalide");
 const publicRepereSourceLinks = data.reperes.flatMap(({ sections }) => sections.flatMap(({ blocks }) => blocks.flatMap(({ text = "", items = [] }) => [text, ...items]))).flatMap((text) => [...text.matchAll(/\[[^\]]+\]\((https?:\/\/[^)]+)\)/g)]);
-if (publicRepereSourceLinks.length !== 7) fail(`sept liens de sources publiques Repères attendus, ${publicRepereSourceLinks.length} trouvés`);
+if (publicRepereSourceLinks.length !== 8) fail(`huit liens de sources publiques Repères attendus, ${publicRepereSourceLinks.length} trouvés`);
 if (data.words.length !== 25 || new Set(data.words.map(({ id }) => id)).size !== 25) fail("25 mots uniques attendus");
 if (data.words.filter(({ isJourneyWord }) => isJourneyWord).map(({ id }) => id).join() !== JOURNEY_IDS.join()) fail("répartition 15 Mots et parcours / 10 autres invalide");
 for (const word of data.words) for (const field of ["label", "inBrief", "example", "notConfuse", "remember", "datedNote"]) if (!word[field]) fail(`${word.id} : champ ${field} absent`);
@@ -53,5 +53,5 @@ const serialized = `${JSON.stringify(data.reperes)}${JSON.stringify(data.words)}
 for (const forbidden of ["module Comprendre", "registre complet", "feedbacksByCharacter", "gamePoints", "décisions par personnage", "note de validation"]) if (serialized.includes(forbidden)) fail(`champ ou contenu interne détecté : ${forbidden}`);
 
 console.log("Corpus public conforme : 5 Repères compactés, 25 Mots utiles (15 + 10) et 198 liens différés activés (183 Situations + 15 Mots et parcours).");
-console.log("Liens Repères contrôlés séparément : 25 liens éditoriaux internes (15 mots + 10 continuations), 7 sources publiques ; 11 renvois Mots utiles vers Repères et aucun renvoi entre Mots utiles.");
+console.log("Liens Repères contrôlés séparément : 25 liens éditoriaux internes (15 mots + 10 continuations), 8 sources publiques ; 11 renvois Mots utiles vers Repères et aucun renvoi entre Mots utiles.");
 console.log("Artefacts reproductibles, corpus unique et chargements différés : conformes.");

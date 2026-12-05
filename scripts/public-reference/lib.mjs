@@ -18,12 +18,13 @@ function documentsRoot() {
 }
 
 function sourcePaths() {
-  const docs = documentsRoot();
+  const canonical = path.join(ROOT, "docs/editorial-v2/public-reference");
+  const docs = existsSync(canonical) ? canonical : path.join(documentsRoot(), "public-lyceen/conception");
   return {
-    reperes: path.join(docs, "public-lyceen/conception/090_Mosaique_Public_lyceen_Pages_Reperes_et_microcontenus_Jouer_V3.md"),
-    reperesPresentation: path.join(docs, "public-lyceen/conception/090_Mosaique_Public_lyceen_Pages_Reperes_et_microcontenus_Jouer_V5.md"),
-    words: path.join(docs, "public-lyceen/conception/091_Mosaique_Public_lyceen_Les_mots_utiles_V2.md"),
-    register: path.join(docs, "public-lyceen/conception/092_Mosaique_Public_lyceen_Registre_sources_renvois_et_tracabilite_V2.md"),
+    reperes: path.join(docs, "090_Mosaique_Public_lyceen_Pages_Reperes_et_microcontenus_Jouer_V3.md"),
+    reperesPresentation: path.join(docs, "090_Mosaique_Public_lyceen_Pages_Reperes_et_microcontenus_Jouer_V5.md"),
+    words: path.join(docs, "091_Mosaique_Public_lyceen_Les_mots_utiles_V2.md"),
+    register: path.join(docs, "092_Mosaique_Public_lyceen_Registre_sources_renvois_et_tracabilite_V2.md"),
   };
 }
 

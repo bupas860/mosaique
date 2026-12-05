@@ -173,3 +173,7 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - 13 propositions V03/V15 intégrées ; V15/P08 réservée à A05 (caractéristiques sexuées/données médicales non explicitement comprises dans la rumeur). 204/261 candidats V/I intégrés, 57 réservés en huit groupes ; registre 47. Ne pas confondre ces 57 clés avec tous les arbitrages transversaux.
 - 533 décisions, 61 scènes, règles inchangées ; 440 parties runtime, build, parité UI/moteur, navigation, Éléa, contrats UI et 13 essais Chromium ciblés réussis ; deux captures examinées. 266 cas réussis sur six versions successives, non rejoués intégralement sur le dernier commit.
 - Suite hors arbitrage : Repères et Mots utiles, puis fiches Situations. Aucun quiz, aucune publication ni validation externe.
+
+## Consolidation — lot 7, ressources publiques, 5 décembre
+- 35 fragments dans cinq Repères et 14 Mots utiles ; 30 entrées relues, onze conservées. Durée Découverte, autodétermination, confidentialité, discriminations directes/indirectes, classification OMS et protection distinguées. Sources éditoriales versionnées, archive d'import intacte.
+- Reproductibilité, navigation, Éléa, UI, 440 parties runtime, parité, build, 68 essais navigateur réussis. 533 décisions et 61 scènes inchangées. 57 candidats V/I réservés. Aucun quiz ni publication, aucune validation scientifique externe. Registre central 50–52. Suite : fiches Situations.

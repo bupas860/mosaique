@@ -121,3 +121,7 @@ La branche `prep-forge` sert aux travaux de préparation avant migration :
 - vérification de la compatibilité GitLab Pages.
 
 La branche `main` reste la source du déploiement GitHub Pages tant que la migration n’est pas validée.
+
+### Sources éditoriales des Repères et Mots utiles
+
+Depuis le 5 décembre 2026, les sources canoniques 090 V3/V5, 091 et le registre 092 sont versionnées dans `docs/editorial-v2/public-reference/`. `npm run reference:generate-public` régénère leurs trois artefacts sans dépendre de l’import externe. Le dossier historique reste utilisé pour les autres corpus ; ne pas remplacer les sources versionnées par les anciennes copies.

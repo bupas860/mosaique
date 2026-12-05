@@ -41,6 +41,8 @@ Chantier prioritaire de la prochaine version. La ressource est un support de sé
 
 **05/12/2026 — consolidation, lot 6 :** 13 propositions V03/V15 intégrées. V15/P08 réservée à A05 : portée de la rumeur. Total : 224 rétroactions modifiées depuis le début de la consolidation scientifique, 204/261 candidats V/I intégrés, 57 réservés en huit groupes. 533 décisions et 61 scènes inchangées, 440 parties runtime, build et 13 essais Chromium ciblés réussis. Suite : harmoniser les ressources publiques hors arbitrages. Aucun quiz réintroduit.
 
+**05/12/2026 — lot 7, ressources publiques :** cinq Repères et 25 Mots utiles relus ; 35 fragments dans 19 entrées corrigés. Sources versionnées dans docs/editorial-v2/public-reference ; 198 liens différés, 25 liens internes Repères, 11 renvois préservés, 68 essais navigateur réussis. 533 décisions inchangées. Prochaine priorité : 61 fiches Situations.
+
 - [ ] Recentrer la page d’accueil sur les personnels éducatifs, distinguer préparation, exploration et accès à la simulation ; expliciter les usages scolaires accompagnés.
 - [ ] Finaliser, rendre accessible depuis l’application et expérimenter le [guide pédagogique](docs/GUIDE_PEDAGOGIQUE.md) (première version de travail rédigée).
 - [ ] Mettre en évidence la comparaison d’une même situation entre personnages et vérifier les explications de leurs parcours dans une séance configurée.

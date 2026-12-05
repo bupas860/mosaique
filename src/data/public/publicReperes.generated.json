@@ -21,7 +21,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Une situation apparaît. Vous lisez la scène et vous décidez si le personnage avance ou reste sur place. La question porte uniquement sur cette scène : augmente-t-elle sa marge de manœuvre, ou crée-t-elle un obstacle ?"
+              "text": "Une situation apparaît. Vous lisez la scène et vous décidez si le personnage avance ou reste sur place. La question porte sur l’obstacle étudié dans cette scène. Avancer ne veut pas dire que le personnage ne rencontre aucune autre difficulté."
             }
           ]
         },
@@ -38,7 +38,7 @@
             },
             {
               "type": "paragraph",
-              "text": "À la fin, le **bilan** compare les effets prévus par le jeu et les réponses données. Il vous aide à repérer les situations qui méritent d’être relues. Il ne mesure ni votre valeur, ni votre sensibilité, ni vos opinions."
+              "text": "À la fin, le **bilan** compare les interprétations proposées par l’activité et les réponses données. Il permet de relire une même situation pour plusieurs personnages et d’en discuter : quels éléments du récit expliquent les différences ? Qu’est-ce qui pourrait aider ? Il ne mesure ni votre valeur, ni votre sensibilité, ni vos opinions."
             }
           ]
         },
@@ -115,7 +115,7 @@
       "primaryBlocks": [
         {
           "type": "paragraph",
-          "text": "Choisissez d’abord un mode, puis un personnage fictif. Une partie comporte 10 situations."
+          "text": "Choisissez d’abord un mode, puis un personnage fictif. En partie libre, le mode Découverte comporte huit situations ; les autres modes en proposent dix. Une séance préparée par un enseignant peut être plus courte."
         },
         {
           "type": "paragraph",
@@ -123,7 +123,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Le bilan compare votre lecture avec l’interprétation proposée dans l’activité. Il n’attribue aucune note."
+          "text": "Après chaque choix, une rétroaction explique l’interprétation proposée. À la fin, le bilan permet de comparer les personnages et de discuter de leurs possibilités d’agir. Il n’attribue aucune note."
         },
         {
           "type": "callout",
@@ -137,7 +137,7 @@
       "routeSegment": "r2",
       "title": "D’où vient l’idée du jeu ?",
       "introduction": "Mosaïque s’inspire d’une famille d’activités souvent appelée « marche des privilèges ».",
-      "inBrief": "Une marche des privilèges rend visibles des possibilités inégalement réparties. Mosaïque reprend cette question, mais utilise des personnages fictifs et des situations précises. Il évite ainsi de demander aux joueurs de dévoiler leur propre histoire.",
+      "inBrief": "Une marche des privilèges rend visibles des possibilités inégalement réparties. Mosaïque reprend cette question, mais utilise des personnages fictifs et des situations précises. Aucun récit autobiographique n’est demandé ; cela ne supprime pas tous les risques de projection ou de confidence spontanée.",
       "sections": [
         {
           "title": "Une activité qui rend les écarts visibles",
@@ -161,7 +161,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Une activité marquante ne garantit donc pas, à elle seule, une compréhension complète."
+              "text": "Une activité marquante ne garantit donc pas, à elle seule, une compréhension complète. Les recherches sur les marches des privilèges et la fiction éclairent des choix pédagogiques, mais ne démontrent pas l’efficacité propre de Mosaïque. La discussion des interprétations et des moyens d’agir est une étape essentielle de l’activité."
             }
           ]
         },
@@ -179,7 +179,7 @@
             {
               "type": "callout",
               "label": "À retenir",
-              "text": "Mosaïque conserve la question des possibilités inégalement réparties.\nIl remplace le dévoilement personnel et la position globale par des personnages fictifs et des décisions situées."
+              "text": "Mosaïque conserve la question des possibilités inégalement réparties.\nIl propose des personnages fictifs et des décisions situées, sans demander de dévoilement personnel. La position finale n’est pas une mesure globale des privilèges."
             }
           ]
         },
@@ -310,7 +310,7 @@
             {
               "type": "callout",
               "label": "À retenir",
-              "text": "Un droit doit être commun ; un privilège facilite son exercice pour certaines personnes.\nObserver le pouvoir, c’est aussi demander qui peut fixer, appliquer ou modifier la règle."
+              "text": "Le respect de la dignité et la protection contre les discriminations sont dus à chacun ; un avantage situé peut faciliter l’exercice d’un droit pour certaines personnes.\nObserver le pouvoir, c’est aussi demander qui peut fixer, appliquer ou modifier la règle."
             }
           ]
         },
@@ -362,7 +362,7 @@
       "primaryBlocks": [
         {
           "type": "paragraph",
-          "text": "Un droit doit être garanti à toutes et tous. Ici, un privilège désigne un avantage relatif dans un contexte donné."
+          "text": "Les droits sont reconnus par des règles juridiques et leurs conditions d’exercice peuvent varier. Ici, un privilège désigne un avantage relatif dans un contexte donné, par exemple la facilité à exercer un droit."
         },
         {
           "type": "paragraph",
@@ -413,7 +413,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Dans la vie courante, ce mot est parfois utilisé pour toute injustice. En droit français, une discrimination répond à des conditions précises : un traitement défavorable, lié à un critère interdit par la loi, dans un domaine prévu par la loi."
+              "text": "Dans la vie courante, ce mot est parfois utilisé pour toute injustice. En droit français, une discrimination peut notamment être directe ou indirecte. Une règle apparemment neutre peut désavantager certaines personnes en raison d’un critère protégé, sauf si elle répond aux conditions légales de justification. La qualification dépend des faits, des critères et du domaine concernés."
             },
             {
               "type": "paragraph",
@@ -449,12 +449,13 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Sources juridiques vérifiées le **1er août 2026** :"
+              "text": "Repères juridiques : sources à vérifier selon la situation et à la date d’utilisation. Les définitions ont fait l’objet d’un rapprochement documentaire le 5 décembre 2026 :"
             },
             {
               "type": "list",
               "items": [
                 "Légifrance, [Code pénal, article 225-1](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045391831).",
+                "Légifrance, [Loi du 27 mai 2008, articles 1 et 2](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000018877783/).",
                 "Défenseur des droits, [*Comment savoir si je suis victime de discrimination ?*](https://www.defenseurdesdroits.fr/comment-savoir-si-je-suis-victime-de-discrimination-141)."
               ]
             },
@@ -552,7 +553,7 @@
           "blocks": [
             {
               "type": "paragraph",
-              "text": "Une protection n’est ni une faveur ni une solution unique. Elle doit réduire un risque ou un obstacle tout en augmentant la marge de manœuvre de la personne."
+              "text": "Une protection n’est ni une faveur ni une solution unique. Elle vise à réduire un risque ou un obstacle et à ouvrir des possibilités d’action. Il faut distinguer le geste de soutien, l’obstacle effectivement levé et le sentiment de sécurité de la personne."
             },
             {
               "type": "paragraph",
@@ -579,7 +580,7 @@
             {
               "type": "callout",
               "label": "À retenir",
-              "text": "Une intention positive doit être confrontée aux effets de l’action.\nUne protection utile informe, écoute et augmente les choix possibles."
+              "text": "Une intention positive doit être confrontée aux effets de l’action.\nUne protection utile informe, écoute et cherche à ouvrir des choix. Son effet réel reste à vérifier."
             }
           ]
         },
@@ -645,7 +646,7 @@
         {
           "type": "callout",
           "label": "À retenir",
-          "text": "Une aide protège lorsqu’elle augmente les possibilités sans imposer ni exposer."
+          "text": "Une aide peut protéger en ouvrant des possibilités, sans exposer inutilement la personne ni décider à sa place."
         }
       ]
     }
