@@ -94,7 +94,7 @@ export const publicSituations = [
     "role": "obstacle",
     "illustrationFile": "v01.webp",
     "altText": "Dans la cour du lycée, plusieurs élèves restent volontairement immobiles en riant, tandis qu’un camarade intervient calmement et qu’un autre minimise sa remarque.",
-    "canonicalText": "Dans la cour, plusieurs élèves lancent un jeu : « Si tu bouges, tu es gay. » Les élèves rient et essaient de rester immobiles. Lorsqu’une personne fait remarquer que le jeu est homophobe, on lui répond : « Mais c’est juste un jeu. »",
+    "canonicalText": "[Prénom] assiste à la scène. Dans la cour, plusieurs élèves lancent un jeu : « Si tu bouges, tu es gay. » Les élèves rient et essaient de rester immobiles. Lorsqu’une personne fait remarquer que le jeu est homophobe, on lui répond : « Mais c’est juste un jeu. »",
     "observe": [
       "Une règle est énoncée devant le groupe. Elle associe le fait d’être gay au résultat à éviter. Une personne nomme le problème, puis sa remarque est minimisée au nom du jeu."
     ],
@@ -148,7 +148,7 @@ export const publicSituations = [
     "role": "obstacle",
     "illustrationFile": "v02.webp",
     "altText": "Au bord d’un terrain de football, un groupe de joueurs reprend un chant collectif tandis qu’un élève proteste calmement et qu’un autre minimise son objection.",
-    "canonicalText": "Pendant un match organisé au lycée, des joueurs ou des supporters reprennent des insultes comme « enculé » ou « sale pédé ». Lorsqu’une personne proteste, quelqu’un répond : « Dans le foot, c’est comme ça. C’est du folklore. Il ne faut pas tout prendre au sérieux. »",
+    "canonicalText": "[Prénom] assiste au match. Pendant un match organisé au lycée, des joueurs ou des supporters reprennent des insultes comme « enculé » ou « sale pédé ». Lorsqu’une personne proteste, quelqu’un répond : « Dans le foot, c’est comme ça. C’est du folklore. Il ne faut pas tout prendre au sérieux. »",
     "observe": [
       "Plusieurs personnes reprennent des insultes pendant le match. Une personne proteste. Une autre présente cette pratique collective comme une tradition qui ne devrait pas être prise au sérieux."
     ],
@@ -203,7 +203,7 @@ export const publicSituations = [
     "role": "obstacle",
     "illustrationFile": "v03.webp",
     "altText": "Dans le hall du lycée, une adulte conseille à un élève portant une tenue inhabituelle au regard des normes de genre de mettre une veste ou de se changer.",
-    "canonicalText": "À l’entrée du lycée, un adulte fait une remarque à un élève qui porte du vernis, une jupe ou une tenue jugée inhabituelle pour son genre. Il lui conseille de se changer afin d’éviter les réactions et de « ne pas provoquer inutilement ».",
+    "canonicalText": "[Prénom] assiste à la scène. À l’entrée du lycée, un adulte fait une remarque à un élève qui porte du vernis, une jupe ou une tenue jugée inhabituelle pour son genre. Il lui conseille de se changer afin d’éviter les réactions et de « ne pas provoquer inutilement ».",
     "observe": [
       "Un adulte commente la tenue d’un élève. Il lui conseille de modifier son apparence pour prévenir les réactions d’autres personnes. La remarque s’adresse à la personne susceptible d’être visée, pas à celles qui pourraient réagir de manière hostile."
     ],
@@ -800,7 +800,7 @@ export const publicSituations = [
     "role": "obstacle",
     "illustrationFile": "v14.webp",
     "altText": "Dans la cour, trois élèves observent un groupe éloigné et comparent sur une tablette des icônes de vêtements, de parole, d’amis et d’activités.",
-    "canonicalText": "Des élèves observent les vêtements, la voix, les amis ou les activités d’un camarade afin de déterminer s’il est gay, lesbienne ou trans. Ils présentent cela comme un jeu d’observation sans conséquence.",
+    "canonicalText": "[Prénom] observe la scène. Des élèves observent les vêtements, la voix, les amis ou les activités d’un camarade afin de déterminer s’il est gay, lesbienne ou trans. Ils présentent cela comme un jeu d’observation sans conséquence.",
     "observe": [
       "Des élèves observent plusieurs caractéristiques d’un camarade. Ils les comparent pour lui attribuer une orientation ou une identité. Ils décrivent cette enquête comme un jeu sans conséquence."
     ],
@@ -908,7 +908,7 @@ export const publicSituations = [
     "role": "obstacle",
     "illustrationFile": "v16.webp",
     "altText": "Dans un couloir du lycée, un élève en interpelle agressivement un autre en le pointant du doigt, tandis que les témoins proches poursuivent leur chemin.",
-    "canonicalText": "Dans un couloir ou dans la cour, un élève est directement traité de « pédé », de « gouine » ou de « travelo ». Les témoins ne réagissent pas.",
+    "canonicalText": "[Prénom] est témoin de la scène. Dans un couloir ou dans la cour, un élève est directement traité de « pédé », de « gouine » ou de « travelo ». Les témoins ne réagissent pas.",
     "observe": [
       "Une insulte est adressée directement à un élève dans un espace commun. Des témoins sont présents et ne réagissent pas. La scène ne précise pas l’orientation ou l’identité réelle de la personne visée."
     ],

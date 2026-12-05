@@ -207,3 +207,6 @@ V04 : refus conditionnel à une différence entre le prénom utilisé au lycée 
 
 ## 5 décembre — A07 validé par le responsable
 V08 : scène de climat explicitement observée ; orientation non hétérosexuelle et présomption d'attirance individuelle, sans présumer le genre de l'interlocuteur. Neuf rétroactions adaptées, neuf déplacements conservés. Fiche publique et mécanisme alignés. Les 533 décisions et les règles de sélection restent identiques. 440 parties runtime, sélection, contrôles publics et build réussis. Registres 78–79. A08–A15 réservés.
+
+## 5 décembre — A08 validé par le responsable
+Trois critères cumulatifs pour les obstacles indirects : exposition effective, pertinence du mécanisme, ancrage biographique. Guides alignés, six rétroactions réservées reformulées, exposition explicite dans V01/V02/V03/V14/V16 et fiches publiques alignées. Aucun déplacement modifié ; 533 décisions, statistiques et règles identiques. 440 parties runtime, sélection, contrôles publics, build et six essais Chromium réussis. L'application systématique des critères aux autres rétroactions reste à vérifier en recette générale. Registres 80–81. A09–A15 réservés.

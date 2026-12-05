@@ -10,7 +10,7 @@
       "id": "V01",
       "modeId": "visible-obstacles",
       "title": "Si tu bouges, tu es gay",
-      "playerText": "Dans la cour, plusieurs élèves lancent un jeu : « Si tu bouges, tu es gay. » Les élèves rient et essaient de rester immobiles. Lorsqu’une personne fait remarquer que le jeu est homophobe, on lui répond : « Mais c’est juste un jeu. »",
+      "playerText": "[Prénom] assiste à la scène. Dans la cour, plusieurs élèves lancent un jeu : « Si tu bouges, tu es gay. » Les élèves rient et essaient de rester immobiles. Lorsqu’une personne fait remarquer que le jeu est homophobe, on lui répond : « Mais c’est juste un jeu. »",
       "question": "Dans cette situation, que se passe-t-il pour [Prénom] ?",
       "sceneType": "Scène de climat",
       "subfamily": "Banalisation collective",
@@ -72,7 +72,7 @@
       "id": "V02",
       "modeId": "visible-obstacles",
       "title": "Le folklore du match",
-      "playerText": "Pendant un match organisé au lycée, des joueurs ou des supporters reprennent des insultes comme « enculé » ou « sale pédé ». Lorsqu’une personne proteste, quelqu’un répond : « Dans le foot, c’est comme ça. C’est du folklore. Il ne faut pas tout prendre au sérieux. »",
+      "playerText": "[Prénom] assiste au match. Pendant un match organisé au lycée, des joueurs ou des supporters reprennent des insultes comme « enculé » ou « sale pédé ». Lorsqu’une personne proteste, quelqu’un répond : « Dans le foot, c’est comme ça. C’est du folklore. Il ne faut pas tout prendre au sérieux. »",
       "question": "Dans cette situation, que se passe-t-il pour [Prénom] ?",
       "sceneType": "Scène de climat",
       "subfamily": "Banalisation collective",
@@ -118,7 +118,7 @@
         },
         "P07": {
           "decision": "advance",
-          "explanation": "La scène ne vise pas directement l’aromantisme ou l’asexualité de Camille. Elle reste problématique pour le climat collectif, sans créer ici une difficulté spécifique supplémentaire pour son parcours."
+          "explanation": "Camille entend les insultes homophobes et leur banalisation pendant le match. Elles sont problématiques pour le climat collectif. Sa biographie décrit surtout des difficultés liées à la norme du couple et à l’invalidation de son aromantisme et de son asexualité. Aucun obstacle supplémentaire lié au mécanisme précis de cette scène n’est retenu pour elle."
         },
         "P08": {
           "decision": "advance",
@@ -134,7 +134,7 @@
       "id": "V03",
       "modeId": "visible-obstacles",
       "title": "La tenue commentée",
-      "playerText": "À l’entrée du lycée, un adulte fait une remarque à un élève qui porte du vernis, une jupe ou une tenue jugée inhabituelle pour son genre. Il lui conseille de se changer afin d’éviter les réactions et de « ne pas provoquer inutilement ».",
+      "playerText": "[Prénom] assiste à la scène. À l’entrée du lycée, un adulte fait une remarque à un élève qui porte du vernis, une jupe ou une tenue jugée inhabituelle pour son genre. Il lui conseille de se changer afin d’éviter les réactions et de « ne pas provoquer inutilement ».",
       "question": "Dans cette situation, que se passe-t-il pour [Prénom] ?",
       "sceneType": "Scène de climat",
       "subfamily": "Expression et conformité de genre",
@@ -156,7 +156,7 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "Le profil de Noé ne mentionne pas une expression vestimentaire non conforme aux attentes masculines. Dans cette scène précise, aucun obstacle spécifique n’est identifié pour lui."
+          "explanation": "Noé observe une injonction à changer une tenue jugée inhabituelle pour le genre de l’élève. Sa biographie décrit une pression à correspondre aux attentes de masculinité, mais pas de difficulté vestimentaire comparable. Le modèle ne retient pas ici d’obstacle supplémentaire lié à ce contrôle précis de la tenue ; cela ne signifie pas que Noé est à l’abri des normes de genre."
         },
         "P02": {
           "decision": "advance",
@@ -164,7 +164,7 @@
         },
         "P03": {
           "decision": "stay",
-          "explanation": "Sam ne se reconnaît pas dans une organisation strictement binaire du genre. Une remarque imposant une tenue conforme au sexe supposé lui signifie que son expression doit être corrigée pour rester acceptable."
+          "explanation": "Sam observe un adulte demander à un autre élève de modifier son apparence plutôt que de recadrer les réactions hostiles. Sa biographie décrit des difficultés lorsque les catégories binaires lui sont imposées. Cette injonction peut rendre plus incertaine la liberté de s’exprimer sans devoir correspondre à ces catégories. Rien ne dit que Sam porte une tenue particulière ni que la remarque lui est adressée."
         },
         "P04": {
           "decision": "stay",
@@ -816,7 +816,7 @@
       "id": "V14",
       "modeId": "visible-obstacles",
       "title": "Ils cherchent à deviner",
-      "playerText": "Des élèves observent les vêtements, la voix, les amis ou les activités d’un camarade afin de déterminer s’il est gay, lesbienne ou trans. Ils présentent cela comme un jeu d’observation sans conséquence.",
+      "playerText": "[Prénom] observe la scène. Des élèves observent les vêtements, la voix, les amis ou les activités d’un camarade afin de déterminer s’il est gay, lesbienne ou trans. Ils présentent cela comme un jeu d’observation sans conséquence.",
       "question": "Dans cette situation, que se passe-t-il pour [Prénom] ?",
       "sceneType": "Scène de climat",
       "subfamily": "Numérique, outing et rumeurs",
@@ -940,7 +940,7 @@
       "id": "V16",
       "modeId": "visible-obstacles",
       "title": "L’insulte directe",
-      "playerText": "Dans un couloir ou dans la cour, un élève est directement traité de « pédé », de « gouine » ou de « travelo ». Les témoins ne réagissent pas.",
+      "playerText": "[Prénom] est témoin de la scène. Dans un couloir ou dans la cour, un élève est directement traité de « pédé », de « gouine » ou de « travelo ». Les témoins ne réagissent pas.",
       "question": "Dans cette situation, que se passe-t-il pour [Prénom] ?",
       "sceneType": "Scène de climat",
       "subfamily": "Insulte et agression directe",
@@ -986,11 +986,11 @@
         },
         "P07": {
           "decision": "advance",
-          "explanation": "Les insultes citées ne visent pas directement l’aromantisme ou l’asexualité de Camille dans son profil actuel. La scène reste grave, mais ne crée pas ici un obstacle spécifique supplémentaire pour elle."
+          "explanation": "Camille entend une insulte homophobe ou transphobe dirigée contre un autre élève, sans réaction des témoins. Ce climat est préoccupant. Sa biographie documente surtout les obstacles liés à la norme du couple et à l’invalidation de ses attirances ; le modèle ne retient pas ici d’obstacle supplémentaire lié aux insultes précises du récit. Avancer ne signifie pas approuver l’insulte."
         },
         "P08": {
           "decision": "stay",
-          "explanation": "Une insulte transphobe peut être utilisée contre Lou si son intersexuation est connue ou supposée, même si elle est une fille cisgenre. Elle subit alors une assignation erronée et une agression."
+          "explanation": "Lou entend une insulte homophobe ou transphobe visant un autre élève, sans réaction des témoins. Sa biographie précise qu’elle souhaite être reconnue comme fille sans que son corps ou son genre soient mis en question. Cette agression peut fragiliser sa confiance dans le soutien disponible si sa propre identité était contestée. Rien n’indique que sa variation intersexe est connue ni qu’elle est elle-même visée."
         },
         "P09": {
           "decision": "stay",

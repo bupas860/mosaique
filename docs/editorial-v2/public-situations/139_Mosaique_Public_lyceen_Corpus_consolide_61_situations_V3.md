@@ -73,7 +73,7 @@ Des élèves participent à un jeu d’immobilité qui utilise le fait d’être
 
 ### La situation présentée dans le jeu
 
-> Dans la cour, plusieurs élèves lancent un jeu : « Si tu bouges, tu es gay. » Les élèves rient et essaient de rester immobiles. Lorsqu’une personne fait remarquer que le jeu est homophobe, on lui répond : « Mais c’est juste un jeu. »
+> [Prénom] assiste à la scène. Dans la cour, plusieurs élèves lancent un jeu : « Si tu bouges, tu es gay. » Les élèves rient et essaient de rester immobiles. Lorsqu’une personne fait remarquer que le jeu est homophobe, on lui répond : « Mais c’est juste un jeu. »
 
 ### Ce qu’il faut observer
 
@@ -127,7 +127,7 @@ Découvrez [V10 — Le soutien d’un camarade](#v10--le-soutien-dun-camarade), 
 
 ### La situation présentée dans le jeu
 
-> Pendant un match organisé au lycée, des joueurs ou des supporters reprennent des insultes comme « enculé » ou « sale pédé ». Lorsqu’une personne proteste, quelqu’un répond : « Dans le foot, c’est comme ça. C’est du folklore. Il ne faut pas tout prendre au sérieux. »
+> [Prénom] assiste au match. Pendant un match organisé au lycée, des joueurs ou des supporters reprennent des insultes comme « enculé » ou « sale pédé ». Lorsqu’une personne proteste, quelqu’un répond : « Dans le foot, c’est comme ça. C’est du folklore. Il ne faut pas tout prendre au sérieux. »
 
 ### Ce qu’il faut observer
 
@@ -183,7 +183,7 @@ Découvrez [V03 — La tenue commentée](#v03--la-tenue-commentée), où un cons
 
 ### La situation présentée dans le jeu
 
-> À l’entrée du lycée, un adulte fait une remarque à un élève qui porte du vernis, une jupe ou une tenue jugée inhabituelle pour son genre. Il lui conseille de se changer afin d’éviter les réactions et de « ne pas provoquer inutilement ».
+> [Prénom] assiste à la scène. À l’entrée du lycée, un adulte fait une remarque à un élève qui porte du vernis, une jupe ou une tenue jugée inhabituelle pour son genre. Il lui conseille de se changer afin d’éviter les réactions et de « ne pas provoquer inutilement ».
 
 ### Ce qu’il faut observer
 
@@ -783,7 +783,7 @@ Découvrez [V14 — Ils cherchent à deviner](#v14--ils-cherchent-à-deviner), o
 
 ### La situation présentée dans le jeu
 
-> Des élèves observent les vêtements, la voix, les amis ou les activités d’un camarade afin de déterminer s’il est gay, lesbienne ou trans. Ils présentent cela comme un jeu d’observation sans conséquence.
+> [Prénom] observe la scène. Des élèves observent les vêtements, la voix, les amis ou les activités d’un camarade afin de déterminer s’il est gay, lesbienne ou trans. Ils présentent cela comme un jeu d’observation sans conséquence.
 
 ### Ce qu’il faut observer
 
@@ -891,7 +891,7 @@ Découvrez [V16 — L’insulte directe](#v16--linsulte-directe), où une agress
 
 ### La situation présentée dans le jeu
 
-> Dans un couloir ou dans la cour, un élève est directement traité de « pédé », de « gouine » ou de « travelo ». Les témoins ne réagissent pas.
+> [Prénom] est témoin de la scène. Dans un couloir ou dans la cour, un élève est directement traité de « pédé », de « gouine » ou de « travelo ». Les témoins ne réagissent pas.
 
 ### Ce qu’il faut observer
 

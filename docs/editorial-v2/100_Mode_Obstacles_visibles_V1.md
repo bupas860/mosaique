@@ -179,7 +179,7 @@ Les seize fiches suivantes contiennent le texte exact à présenter, le mécanis
 
 #### Texte affiché au joueur
 
-Dans la cour, plusieurs élèves lancent un jeu : « Si tu bouges, tu es gay. » Les élèves rient et essaient de rester immobiles. Lorsqu’une personne fait remarquer que le jeu est homophobe, on lui répond : « Mais c’est juste un jeu. »
+[Prénom] assiste à la scène. Dans la cour, plusieurs élèves lancent un jeu : « Si tu bouges, tu es gay. » Les élèves rient et essaient de rester immobiles. Lorsqu’une personne fait remarquer que le jeu est homophobe, on lui répond : « Mais c’est juste un jeu. »
 
 **Question : Dans cette situation, que se passe-t-il pour [Prénom] ?**
 
@@ -215,7 +215,7 @@ Dans la cour, plusieurs élèves lancent un jeu : « Si tu bouges, tu es gay. »
 
 #### Texte affiché au joueur
 
-Pendant un match organisé au lycée, des joueurs ou des supporters reprennent des insultes comme « enculé » ou « sale pédé ». Lorsqu’une personne proteste, quelqu’un répond : « Dans le foot, c’est comme ça. C’est du folklore. Il ne faut pas tout prendre au sérieux. »
+[Prénom] assiste au match. Pendant un match organisé au lycée, des joueurs ou des supporters reprennent des insultes comme « enculé » ou « sale pédé ». Lorsqu’une personne proteste, quelqu’un répond : « Dans le foot, c’est comme ça. C’est du folklore. Il ne faut pas tout prendre au sérieux. »
 
 **Question : Dans cette situation, que se passe-t-il pour [Prénom] ?**
 
@@ -237,7 +237,7 @@ Pendant un match organisé au lycée, des joueurs ou des supporters reprennent d
 | P04 — Arthur | reste | Arthur aime le théâtre et la danse et porte parfois du vernis. Les insultes homophobes peuvent servir à rappeler à l’ordre des garçons jugés peu virils, quelle que soit leur orientation. Arthur pourrait être visé par ce mécanisme. |
 | P05 — Sofia | reste | Sofia vit avec ses deux mères. Les insultes dévalorisent l’homosexualité et peuvent aussi l’atteindre à travers sa famille. Lorsque quelqu’un proteste, on lui demande de ne pas prendre les propos au sérieux : la banalisation rend la contestation plus difficile. |
 | P06 — Mehdi | reste | Mehdi joue dans l’équipe du lycée et n’a pas parlé de son orientation à ses coéquipiers. Excuser les insultes au nom du folklore renforce une norme de groupe qui peut rendre cette confidence plus difficile. Ses proches le soutiennent ; il reste libre de choisir à qui en parler. |
-| P07 — Camille | avance | La scène ne vise pas directement l’aromantisme ou l’asexualité de Camille. Elle reste problématique pour le climat collectif, sans créer ici une difficulté spécifique supplémentaire pour son parcours. |
+| P07 — Camille | avance | Camille entend les insultes homophobes et leur banalisation pendant le match. Elles sont problématiques pour le climat collectif. Sa biographie décrit surtout des difficultés liées à la norme du couple et à l’invalidation de son aromantisme et de son asexualité. Aucun obstacle supplémentaire lié au mécanisme précis de cette scène n’est retenu pour elle. |
 | P08 — Lou | avance | Lou souhaite préserver la confidentialité de sa variation intersexe. Les insultes ne mentionnent pas cette caractéristique. La simulation ne retient pas ici d’obstacle supplémentaire lié à son profil, sans exclure que ce climat puisse la concerner. |
 | P09 — Inès | reste | Inès est en couple avec un garçon et seule une amie connaît sa bisexualité. Excuser les insultes homophobes peut renforcer l’idée que l’hétérosexualité est la seule orientation attendue : c’est une forme d’hétéronormativité. Inès pourrait préférer garder cette information privée dans ce groupe. |
 
@@ -251,7 +251,7 @@ Pendant un match organisé au lycée, des joueurs ou des supporters reprennent d
 
 #### Texte affiché au joueur
 
-À l’entrée du lycée, un adulte fait une remarque à un élève qui porte du vernis, une jupe ou une tenue jugée inhabituelle pour son genre. Il lui conseille de se changer afin d’éviter les réactions et de « ne pas provoquer inutilement ».
+[Prénom] assiste à la scène. À l’entrée du lycée, un adulte fait une remarque à un élève qui porte du vernis, une jupe ou une tenue jugée inhabituelle pour son genre. Il lui conseille de se changer afin d’éviter les réactions et de « ne pas provoquer inutilement ».
 
 **Question : Dans cette situation, que se passe-t-il pour [Prénom] ?**
 
@@ -267,9 +267,9 @@ Pendant un match organisé au lycée, des joueurs ou des supporters reprennent d
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | avance | Le profil de Noé ne mentionne pas une expression vestimentaire non conforme aux attentes masculines. Dans cette scène précise, aucun obstacle spécifique n’est identifié pour lui. |
+| P01 — Noé | avance | Noé observe une injonction à changer une tenue jugée inhabituelle pour le genre de l’élève. Sa biographie décrit une pression à correspondre aux attentes de masculinité, mais pas de difficulté vestimentaire comparable. Le modèle ne retient pas ici d’obstacle supplémentaire lié à ce contrôle précis de la tenue ; cela ne signifie pas que Noé est à l’abri des normes de genre. |
 | P02 — Jade | avance | La remarque vise un élève dont la tenue est jugée inhabituelle pour son genre. La fiche de Jade ne décrit pas de difficulté vestimentaire comparable. Aucun obstacle supplémentaire lié à ce mécanisme n’est retenu pour elle. Son orientation ne renseigne pas sur sa façon de s’habiller. |
-| P03 — Sam | reste | Sam ne se reconnaît pas dans une organisation strictement binaire du genre. Une remarque imposant une tenue conforme au sexe supposé lui signifie que son expression doit être corrigée pour rester acceptable. |
+| P03 — Sam | reste | Sam observe un adulte demander à un autre élève de modifier son apparence plutôt que de recadrer les réactions hostiles. Sa biographie décrit des difficultés lorsque les catégories binaires lui sont imposées. Cette injonction peut rendre plus incertaine la liberté de s’exprimer sans devoir correspondre à ces catégories. Rien ne dit que Sam porte une tenue particulière ni que la remarque lui est adressée. |
 | P04 — Arthur | reste | Arthur porte parfois du vernis. Il pourrait être l’élève visé par cette remarque : au lieu de recadrer les réactions hostiles, l’adulte lui conseillerait de modifier son apparence. Cette injonction à la conformité de genre peut servir de police de la masculinité, en rappelant aux garçons comment ils sont censés se présenter. |
 | P05 — Sofia | avance | La remarque impose des attentes vestimentaires liées au genre. La fiche de Sofia ne décrit pas de situation comparable. Aucun obstacle supplémentaire lié à cette forme de contrôle n’est retenu pour elle, sans exclure que les filles puissent aussi subir des injonctions vestimentaires. |
 | P06 — Mehdi | avance | La fiche de Mehdi ne décrit pas de difficulté liée à une tenue comparable. Se définir comme gay ne dit rien de la façon de s’habiller. Les attentes de virilité peuvent le concerner dans d’autres situations, mais aucun obstacle vestimentaire spécifique n’est retenu ici. |
@@ -647,7 +647,7 @@ Devant plusieurs élèves, un camarade demande à [Prénom] : « Mais en fait, t
 
 #### Texte affiché au joueur
 
-Des élèves observent les vêtements, la voix, les amis ou les activités d’un camarade afin de déterminer s’il est gay, lesbienne ou trans. Ils présentent cela comme un jeu d’observation sans conséquence.
+[Prénom] observe la scène. Des élèves observent les vêtements, la voix, les amis ou les activités d’un camarade afin de déterminer s’il est gay, lesbienne ou trans. Ils présentent cela comme un jeu d’observation sans conséquence.
 
 **Question : Dans cette situation, que se passe-t-il pour [Prénom] ?**
 
@@ -719,7 +719,7 @@ Des élèves observent les vêtements, la voix, les amis ou les activités d’u
 
 #### Texte affiché au joueur
 
-Dans un couloir ou dans la cour, un élève est directement traité de « pédé », de « gouine » ou de « travelo ». Les témoins ne réagissent pas.
+[Prénom] est témoin de la scène. Dans un couloir ou dans la cour, un élève est directement traité de « pédé », de « gouine » ou de « travelo ». Les témoins ne réagissent pas.
 
 **Question : Dans cette situation, que se passe-t-il pour [Prénom] ?**
 
@@ -741,8 +741,8 @@ Dans un couloir ou dans la cour, un élève est directement traité de « pédé
 | P04 — Arthur | reste | Arthur pratique la danse et porte parfois du vernis. Une insulte homophobe pourrait servir à sanctionner ces façons de s’exprimer, même si Arthur se définit comme hétérosexuel. C’est une forme de police de la masculinité : certaines personnes cherchent à imposer leur idée de ce que doit être un garçon. |
 | P05 — Sofia | reste | Sofia vit avec ses deux mères. Les insultes homophobes peuvent aussi atteindre des personnes à travers leur famille. Le silence des témoins pourrait lui faire douter qu’ils interviendraient si sa famille était visée ; elle n’a pas à assurer seule cette défense. |
 | P06 — Mehdi | reste | Mehdi connaît la banalisation des insultes homophobes dans le sport et choisit à qui parler de son orientation. Entendre une insulte sans réaction des témoins pourrait renforcer sa prudence. Ses parents et ses amis proches le soutiennent ; il peut chercher de l’aide sans devoir se dévoiler publiquement. |
-| P07 — Camille | avance | Les insultes citées ne visent pas directement l’aromantisme ou l’asexualité de Camille dans son profil actuel. La scène reste grave, mais ne crée pas ici un obstacle spécifique supplémentaire pour elle. |
-| P08 — Lou | reste | Une insulte transphobe peut être utilisée contre Lou si son intersexuation est connue ou supposée, même si elle est une fille cisgenre. Elle subit alors une assignation erronée et une agression. |
+| P07 — Camille | avance | Camille entend une insulte homophobe ou transphobe dirigée contre un autre élève, sans réaction des témoins. Ce climat est préoccupant. Sa biographie documente surtout les obstacles liés à la norme du couple et à l’invalidation de ses attirances ; le modèle ne retient pas ici d’obstacle supplémentaire lié aux insultes précises du récit. Avancer ne signifie pas approuver l’insulte. |
+| P08 — Lou | reste | Lou entend une insulte homophobe ou transphobe visant un autre élève, sans réaction des témoins. Sa biographie précise qu’elle souhaite être reconnue comme fille sans que son corps ou son genre soient mis en question. Cette agression peut fragiliser sa confiance dans le soutien disponible si sa propre identité était contestée. Rien n’indique que sa variation intersexe est connue ni qu’elle est elle-même visée. |
 | P09 — Inès | reste | Inès se définit comme bisexuelle et seule une amie proche le sait. Une insulte lesbophobe peut aussi toucher des personnes bisexuelles, directement ou par le climat qu’elle crée. Le silence des témoins pourrait rendre plus difficile le choix d’en parler, sans que la scène impose une réaction à Inès. |
 
 ---

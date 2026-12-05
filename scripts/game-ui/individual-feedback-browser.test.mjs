@@ -105,6 +105,11 @@ for(const cid of Object.keys(scenes.V08.feedbacksByCharacter)){
  assert.equal(scenes.V08.feedbacksByCharacter[cid].decision,["P02","P03","P06","P09"].includes(cid)?"stay":"advance");
  cases.push(["discovery","V08",cid,cid==="P02"?"P01":"P02",cases.length%2===0?390:1440]);
 }
+// A08 : six rétroactions ancrées dans les biographies, décisions inchangées.
+for(const [sid,cid,decision] of [["V02","P07","advance"],["V03","P01","advance"],["V03","P03","stay"],["V16","P07","advance"],["V16","P08","stay"],["I16","P03","advance"]]){
+ assert.equal(scenes[sid].feedbacksByCharacter[cid].decision,decision);
+ cases.push([sid.startsWith("V")?"discovery":"invisible-effects",sid,cid,cid==="P01"?"P03":"P01",cases.length%2===0?390:1440]);
+}
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
  const start=Number(process.env.FEEDBACK_CASE_START || 0);

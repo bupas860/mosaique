@@ -93,7 +93,7 @@
     "situationId": "V02",
     "characterId": "P07",
     "decision": "advance",
-    "explanation": "La scène ne vise pas directement l’aromantisme ou l’asexualité de Camille. Elle reste problématique pour le climat collectif, sans créer ici une difficulté spécifique supplémentaire pour son parcours."
+    "explanation": "Camille entend les insultes homophobes et leur banalisation pendant le match. Elles sont problématiques pour le climat collectif. Sa biographie décrit surtout des difficultés liées à la norme du couple et à l’invalidation de son aromantisme et de son asexualité. Aucun obstacle supplémentaire lié au mécanisme précis de cette scène n’est retenu pour elle."
   },
   {
     "situationId": "V02",
@@ -111,7 +111,7 @@
     "situationId": "V03",
     "characterId": "P01",
     "decision": "advance",
-    "explanation": "Le profil de Noé ne mentionne pas une expression vestimentaire non conforme aux attentes masculines. Dans cette scène précise, aucun obstacle spécifique n’est identifié pour lui."
+    "explanation": "Noé observe une injonction à changer une tenue jugée inhabituelle pour le genre de l’élève. Sa biographie décrit une pression à correspondre aux attentes de masculinité, mais pas de difficulté vestimentaire comparable. Le modèle ne retient pas ici d’obstacle supplémentaire lié à ce contrôle précis de la tenue ; cela ne signifie pas que Noé est à l’abri des normes de genre."
   },
   {
     "situationId": "V03",
@@ -123,7 +123,7 @@
     "situationId": "V03",
     "characterId": "P03",
     "decision": "stay",
-    "explanation": "Sam ne se reconnaît pas dans une organisation strictement binaire du genre. Une remarque imposant une tenue conforme au sexe supposé lui signifie que son expression doit être corrigée pour rester acceptable."
+    "explanation": "Sam observe un adulte demander à un autre élève de modifier son apparence plutôt que de recadrer les réactions hostiles. Sa biographie décrit des difficultés lorsque les catégories binaires lui sont imposées. Cette injonction peut rendre plus incertaine la liberté de s’exprimer sans devoir correspondre à ces catégories. Rien ne dit que Sam porte une tenue particulière ni que la remarque lui est adressée."
   },
   {
     "situationId": "V03",
@@ -849,13 +849,13 @@
     "situationId": "V16",
     "characterId": "P07",
     "decision": "advance",
-    "explanation": "Les insultes citées ne visent pas directement l’aromantisme ou l’asexualité de Camille dans son profil actuel. La scène reste grave, mais ne crée pas ici un obstacle spécifique supplémentaire pour elle."
+    "explanation": "Camille entend une insulte homophobe ou transphobe dirigée contre un autre élève, sans réaction des témoins. Ce climat est préoccupant. Sa biographie documente surtout les obstacles liés à la norme du couple et à l’invalidation de ses attirances ; le modèle ne retient pas ici d’obstacle supplémentaire lié aux insultes précises du récit. Avancer ne signifie pas approuver l’insulte."
   },
   {
     "situationId": "V16",
     "characterId": "P08",
     "decision": "stay",
-    "explanation": "Une insulte transphobe peut être utilisée contre Lou si son intersexuation est connue ou supposée, même si elle est une fille cisgenre. Elle subit alors une assignation erronée et une agression."
+    "explanation": "Lou entend une insulte homophobe ou transphobe visant un autre élève, sans réaction des témoins. Sa biographie précise qu’elle souhaite être reconnue comme fille sans que son corps ou son genre soient mis en question. Cette agression peut fragiliser sa confiance dans le soutien disponible si sa propre identité était contestée. Rien n’indique que sa variation intersexe est connue ni qu’elle est elle-même visée."
   },
   {
     "situationId": "V16",

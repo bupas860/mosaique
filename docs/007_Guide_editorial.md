@@ -61,6 +61,10 @@ Les situations constituent l'unité pédagogique fondamentale du projet.
 
 ---
 
+## Écrire les effets de climat (A08, validé le 5 décembre 2026)
+
+Pour retenir un obstacle indirect, trois critères doivent être réunis : le personnage est effectivement exposé à la situation ; le mécanisme social observé concerne un aspect de son parcours ; un lien suffisamment précis est établi par sa biographie. L’appartenance à une minorité, seule, ne suffit pas. Distinguer une agression directement subie d’un effet possible du climat, sans inventer de réaction intérieure ni de divulgation. Si le lien n’est pas suffisamment établi, avancer signifie seulement que cet obstacle précis n’est pas retenu.
+
 # Nous racontons le quotidien
 
 Les situations ne doivent pas être exceptionnelles.

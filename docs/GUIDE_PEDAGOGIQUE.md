@@ -24,6 +24,10 @@ Le jeu ne mesure ni la valeur des personnes ni la gravité de leurs vécus. Les 
 
 Le débrief distingue ce qui concerne plusieurs personnages, ce qui dépend de leur contexte et ce qui pourrait aider. La position cumulée ne classe pas les personnes selon leurs privilèges.
 
+### Effets indirects et climat scolaire (A08, validé le 5 décembre 2026)
+
+Pour retenir un obstacle indirect, trois critères doivent être réunis : le personnage est effectivement exposé à la situation ; le mécanisme social observé concerne un aspect de son parcours ; un lien suffisamment précis est établi par sa biographie. L’appartenance à une minorité, seule, ne suffit pas. Distinguer une agression directement subie d’un effet possible du climat, sans inventer de réaction intérieure ni de divulgation. Si le lien n’est pas suffisamment établi, avancer signifie seulement que cet obstacle précis n’est pas retenu.
+
 ## Préparer la séance
 
 Dans l’espace « Préparer une séance », choisir un ensemble commun de situations adaptées à l’âge et aux objectifs du groupe, puis plusieurs personnages contrastés. Lire les fiches et les explications avant la séance. Vérifier la lisibilité et éviter les situations qui ne seraient pas adaptées au contexte. Prévoir au moins une situation protectrice. Pour une première séance, six situations constituent un maximum indicatif ; réduire à trois ou quatre si le groupe a besoin de davantage de temps d’échange. Distribuer le lien ou le QR code après le cadrage. Prévoir une modalité sans équipement individuel : projection et travail en petits groupes.
