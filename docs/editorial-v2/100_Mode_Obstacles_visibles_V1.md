@@ -195,7 +195,7 @@ Dans la cour, plusieurs élèves lancent un jeu : « Si tu bouges, tu es gay. »
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | Dans ce jeu, être gay est présenté comme une punition. Noé est hétérosexuel, mais il sait que certains garçons jugent les autres selon leur façon d’être un garçon. Il pourrait craindre d’être pris pour cible. |
+| P01 — Noé | reste | Noé se définit comme hétérosexuel. Pourtant, il peut lui aussi être confronté à une forme de « police de la masculinité » : certains garçons surveillent ou critiquent les comportements des autres lorsqu’ils ne correspondent pas à ce qu’ils attendent d’un garçon. Dans ce jeu, être gay est présenté comme une punition. Noé pourrait craindre d’être jugé ou pris pour cible. |
 | P02 — Jade | reste | Jade choisit à qui parler de sa relation avec une fille. Puisque le jeu fait de l’homosexualité un motif de moquerie, elle pourrait hésiter davantage à en parler. |
 | P03 — Sam | reste | Les amis de Sam respectent son identité non binaire. Mais dans cette cour, le jeu utilise une identité LGBT+ pour se moquer. Sam pourrait craindre que d’autres identités soient également tournées en ridicule. |
 | P04 — Arthur | reste | Arthur aime le théâtre et la danse et porte parfois du vernis. Certains élèves peuvent le supposer gay à cause de ces goûts. Le jeu risque de renforcer cette pression à se comporter comme ils attendent d’un garçon. |

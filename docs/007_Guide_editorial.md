@@ -225,7 +225,8 @@ Le jeu et le débrief sont complémentaires.
 
 Une rétroaction relie un élément précis de la situation au contexte du personnage. Elle explique la décision proposée par la simulation, sans prétendre prédire la réaction d'une personne réelle.
 
-- Privilégier des phrases courtes et un vocabulaire courant. Expliquer un terme spécialisé lorsqu'il est nécessaire plutôt que supprimer la notion.
+- Privilégier des phrases courtes et un vocabulaire courant. Expliquer un terme spécialisé lorsqu'il est nécessaire plutôt que supprimer la notion. Conserver les concepts pédagogiquement utiles (par exemple « police de la masculinité »), en les définissant simplement dans leur contexte. La simplification ne doit pas appauvrir l’analyse.
+- Respecter l’autodétermination : lorsqu’une orientation sexuelle ou une identité de genre est exprimée par le personnage, privilégier les formulations « se définit comme », « s’identifie comme », ou un autre verbe adapté au contexte, sans présenter cette identification comme immuable ni suggérer qu’elle serait incertaine par principe. Ne pas déduire une identité d’une apparence, d’un comportement ou d’une relation. Ne pas attribuer une auto-identification que la fiche n’établit pas ; ne pas imposer de formule mécanique ni généraliser une évolution possible à toutes les personnes.
 - Distinguer ce que le récit indique, ce que le profil établit, ce qu'un mécanisme social documenté permet de comprendre et ce qui reste une hypothèse.
 - Ne pas attribuer automatiquement un sentiment, une intention ou une réaction à une identité. Préserver les ressources, les solidarités et les choix du personnage.
 - Une absence d'obstacle retenu dans une scène ne signifie ni absence de discrimination dans la société ni approbation du comportement décrit. Lorsque la décision isole un mécanisme précis, expliciter cette limite.
