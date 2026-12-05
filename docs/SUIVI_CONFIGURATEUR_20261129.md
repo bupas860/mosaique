@@ -210,3 +210,6 @@ V08 : scène de climat explicitement observée ; orientation non hétérosexuell
 
 ## 5 décembre — A08 validé par le responsable
 Trois critères cumulatifs pour les obstacles indirects : exposition effective, pertinence du mécanisme, ancrage biographique. Guides alignés, six rétroactions réservées reformulées, exposition explicite dans V01/V02/V03/V14/V16 et fiches publiques alignées. Aucun déplacement modifié ; 533 décisions, statistiques et règles identiques. 440 parties runtime, sélection, contrôles publics, build et six essais Chromium réussis. L'application systématique des critères aux autres rétroactions reste à vérifier en recette générale. Registres 80–81. A09–A15 réservés.
+
+## 5 décembre — A09 validé par le responsable
+Inès reste en N04 et N11, avance en N05 et I13. Pouvoir se conformer à une norme ne signifie pas nécessairement ne pas subir ses effets. Deux récits précisés (N04/N05), neuf rétroactions, guides et fiches publiques alignés. Deux décisions modifiées, 531 autres préservées, règles inchangées. Référence combinatoire historique Découverte/P09 recalculée (32790736). Sélection, 440 parties runtime, contrôles publics, build réussis. Registres 82–83. A10–A15 réservés.

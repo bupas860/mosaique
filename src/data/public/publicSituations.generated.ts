@@ -1124,7 +1124,7 @@ export const publicSituations = [
     "role": "obstacle",
     "illustrationFile": "n04.webp",
     "altText": "Dans un cours de langue, une enseignante présente un exercice de dialogue dont la projection associe un garçon à une fille et une fille à un garçon.",
-    "canonicalText": "En cours de langue vivante, les élèves préparent un dialogue sur les relations amoureuses.\nLes garçons doivent présenter leur petite amie idéale. Les filles doivent présenter leur petit ami idéal.",
+    "canonicalText": "En cours de langue vivante, les élèves préparent un dialogue dans lequel chacun doit parler de sa propre relation idéale, et non jouer un personnage fictif.\nLes garçons doivent présenter leur petite amie idéale. Les filles doivent présenter leur petit ami idéal.",
     "observe": [
       "La consigne répartit d’abord les élèves entre filles et garçons. Elle attribue ensuite à chaque groupe un partenaire de l’autre genre. L’exercice demande une réponse personnelle sur les relations amoureuses."
     ],
@@ -1133,7 +1133,7 @@ export const publicSituations = [
     ],
     "whyItMatters": [
       "Certains élèves peuvent répondre sans modifier la consigne. D’autres doivent inventer une attirance, accepter une catégorie qui ne leur correspond pas, reformuler l’exercice ou donner une information personnelle devant la classe. Leur marge de manœuvre se réduit parce que la participation attendue et le dévoilement possible sont liés.",
-      "La scène ne permet pas de connaître l’orientation ou l’identité des élèves visibles. Elle ne signifie pas non plus que toute personne répondant à la consigne approuve son cadre."
+      "Même lorsqu’une réponse est compatible avec la vie actuelle d’un élève bisexuel, la consigne peut invisibiliser d’autres possibilités d’attirance. La scène ne permet pas de connaître l’orientation ou l’identité des élèves visibles. Elle ne signifie pas non plus que toute personne répondant à la consigne approuve son cadre."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
     "protectiveContent": [
@@ -1178,7 +1178,7 @@ export const publicSituations = [
     "role": "obstacle",
     "illustrationFile": "n05.webp",
     "altText": "Un élève présente son avenir devant la classe à partir d’un canevas projeté composé d’un couple, d’un logement, d’enfants et d’une organisation familiale.",
-    "canonicalText": "Dans une présentation orale consacrée à l’avenir, les élèves doivent imaginer leur vie dans dix ans.\nLa consigne demande de présenter devant la classe :\n• leur conjoint ou leur conjointe ;\n• leur logement ;\n• leurs enfants ;\n• la manière dont ils organiseront leur vie familiale.",
+    "canonicalText": "Dans une présentation orale consacrée à l’avenir, les élèves doivent imaginer leur propre vie dans dix ans, et non celle d’un personnage fictif.\nLa consigne demande de présenter devant la classe :\n• leur conjoint ou leur conjointe ;\n• leur logement ;\n• leurs enfants ;\n• la manière dont ils organiseront leur vie familiale.",
     "observe": [
       "Le canevas fixe quatre éléments à présenter. Il prévoit un conjoint ou une conjointe, des enfants, un logement et une organisation familiale. La réponse doit être exposée devant la classe et porter sur l’avenir personnel de l’élève."
     ],
@@ -1511,7 +1511,7 @@ export const publicSituations = [
     ],
     "whyItMatters": [
       "Pour obtenir un échange adapté, certains élèves doivent corriger la supposition et donner une information personnelle. S’ils ne le font pas, la suite de l’entretien peut reposer sur une situation inexacte et devenir incomplète. La même difficulté peut concerner une personne qui n’a pas de relation amoureuse ou sexuelle.",
-      "Une personne bisexuelle actuellement en couple avec quelqu’un de l’autre genre peut répondre honnêtement à la question immédiate sans que celle-ci permette de connaître toute son orientation."
+      "Une personne bisexuelle actuellement en couple avec quelqu’un de l’autre genre peut répondre honnêtement à la question immédiate. Pourtant, construire ensuite les conseils sur une présomption d’hétérosexualité peut rendre invisibles des expériences ou des besoins pertinents. Un entretien adapté ne nécessite pas automatiquement de connaître son orientation."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
     "protectiveContent": [

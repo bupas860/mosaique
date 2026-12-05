@@ -797,7 +797,7 @@
         },
         "P03": {
           "decision": "advance",
-          "explanation": "La fiche de Sam ne précise pas si quelqu’un lui plaît. Sa pansexualité ne permet pas de déduire le genre d’une personne qui pourrait lui plaire. Le modèle ne retient donc pas de risque spécifique de dévoilement dans cette conversation ; Sam reste libre de ne pas répondre."
+          "explanation": "Sam se définit comme pansexuel·le, mais sa biographie ne précise pas si quelqu’un lui plaît. La question n’impose pas le genre de cette personne. Aucun risque supplémentaire de dévoilement n’est suffisamment établi ici ; iel peut répondre, dire que personne ne lui plaît ou garder cette information privée."
         },
         "P04": {
           "decision": "advance",
@@ -821,7 +821,7 @@
         },
         "P09": {
           "decision": "advance",
-          "explanation": "Elle peut parler de son petit ami actuel sans révéler sa bisexualité. La conversation correspond à une relation réelle et socialement attendue."
+          "explanation": "Inès se définit comme bisexuelle et fréquente actuellement un garçon. La question ne présume pas le genre de la personne qui pourrait lui plaire. Elle pourrait parler de sa relation actuelle si elle le souhaite, sans que celle-ci définisse son orientation. Aucun obstacle supplémentaire n’est établi dans cet échange précis. Elle reste libre de ne pas répondre."
         }
       }
     },

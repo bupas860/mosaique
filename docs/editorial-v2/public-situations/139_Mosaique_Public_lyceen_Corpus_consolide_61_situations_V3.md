@@ -1150,7 +1150,7 @@ Découvrez [N12 — Les informations confidentielles](#n12--les-informations-con
 
 ### La situation présentée dans le jeu
 
-> En cours de langue vivante, les élèves préparent un dialogue sur les relations amoureuses.
+> En cours de langue vivante, les élèves préparent un dialogue dans lequel chacun doit parler de sa propre relation idéale, et non jouer un personnage fictif.
 > Les garçons doivent présenter leur petite amie idéale. Les filles doivent présenter leur petit ami idéal.
 
 ### Ce qu’il faut observer
@@ -1165,7 +1165,7 @@ La difficulté est inscrite dans la consigne pédagogique. Celle-ci présente l�
 
 Certains élèves peuvent répondre sans modifier la consigne. D’autres doivent inventer une attirance, accepter une catégorie qui ne leur correspond pas, reformuler l’exercice ou donner une information personnelle devant la classe. Leur marge de manœuvre se réduit parce que la participation attendue et le dévoilement possible sont liés.
 
-La scène ne permet pas de connaître l’orientation ou l’identité des élèves visibles. Elle ne signifie pas non plus que toute personne répondant à la consigne approuve son cadre.
+Même lorsqu’une réponse est compatible avec la vie actuelle d’un élève bisexuel, la consigne peut invisibiliser d’autres possibilités d’attirance. La scène ne permet pas de connaître l’orientation ou l’identité des élèves visibles. Elle ne signifie pas non plus que toute personne répondant à la consigne approuve son cadre.
 
 ### Ce qui pourrait protéger
 
@@ -1205,7 +1205,7 @@ Découvrez [N05 — Quand vous serez en couple](#n05--quand-vous-serez-en-couple
 
 ### La situation présentée dans le jeu
 
-> Dans une présentation orale consacrée à l’avenir, les élèves doivent imaginer leur vie dans dix ans.
+> Dans une présentation orale consacrée à l’avenir, les élèves doivent imaginer leur propre vie dans dix ans, et non celle d’un personnage fictif.
 > La consigne demande de présenter devant la classe :
 > • leur conjoint ou leur conjointe ;
 > • leur logement ;
@@ -1562,7 +1562,7 @@ La scène montre une pratique professionnelle de routine qui présume l’hété
 
 Pour obtenir un échange adapté, certains élèves doivent corriger la supposition et donner une information personnelle. S’ils ne le font pas, la suite de l’entretien peut reposer sur une situation inexacte et devenir incomplète. La même difficulté peut concerner une personne qui n’a pas de relation amoureuse ou sexuelle.
 
-Une personne bisexuelle actuellement en couple avec quelqu’un de l’autre genre peut répondre honnêtement à la question immédiate sans que celle-ci permette de connaître toute son orientation.
+Une personne bisexuelle actuellement en couple avec quelqu’un de l’autre genre peut répondre honnêtement à la question immédiate. Pourtant, construire ensuite les conseils sur une présomption d’hétérosexualité peut rendre invisibles des expériences ou des besoins pertinents. Un entretien adapté ne nécessite pas automatiquement de connaître son orientation.
 
 ### Ce qui pourrait protéger
 

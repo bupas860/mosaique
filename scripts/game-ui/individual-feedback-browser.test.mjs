@@ -110,6 +110,11 @@ for(const [sid,cid,decision] of [["V02","P07","advance"],["V03","P01","advance"]
  assert.equal(scenes[sid].feedbacksByCharacter[cid].decision,decision);
  cases.push([sid.startsWith("V")?"discovery":"invisible-effects",sid,cid,cid==="P01"?"P03":"P01",cases.length%2===0?390:1440]);
 }
+// A09 : conformité apparente et invisibilisation de la bisexualité.
+for(const [sid,cid,decision] of [["N04","P01","advance"],["N04","P09","stay"],["N05","P03","advance"],["N05","P07","stay"],["N05","P09","advance"],["N11","P07","stay"],["N11","P09","stay"],["I13","P03","advance"],["I13","P09","advance"]]){
+ assert.equal(scenes[sid].feedbacksByCharacter[cid].decision,decision);
+ cases.push([sid.startsWith("N")?"ordinary-norms":"invisible-effects",sid,cid,cid==="P01"?"P09":"P01",cases.length%2===0?390:1440]);
+}
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
  const start=Number(process.env.FEEDBACK_CASE_START || 0);

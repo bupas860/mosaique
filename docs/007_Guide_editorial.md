@@ -65,6 +65,10 @@ Les situations constituent l'unité pédagogique fondamentale du projet.
 
 Pour retenir un obstacle indirect, trois critères doivent être réunis : le personnage est effectivement exposé à la situation ; le mécanisme social observé concerne un aspect de son parcours ; un lien suffisamment précis est établi par sa biographie. L’appartenance à une minorité, seule, ne suffit pas. Distinguer une agression directement subie d’un effet possible du climat, sans inventer de réaction intérieure ni de divulgation. Si le lien n’est pas suffisamment établi, avancer signifie seulement que cet obstacle précis n’est pas retenu.
 
+## Écrire les consignes et les questions intimes (A09, validé le 5 décembre 2026)
+
+Pouvoir se conformer à une norme ne signifie pas nécessairement ne pas subir ses effets. Distinguer une fiction libre d’une demande de récit personnel, une consigne contraignante d’une question ouverte, et la possibilité de répondre du respect de toute l’expérience du personnage. Ne pas déduire un projet amoureux ou parental de son orientation ni réduire sa bisexualité à son couple actuel. Toute personne peut choisir de ne pas répondre à une question intime.
+
 # Nous racontons le quotidien
 
 Les situations ne doivent pas être exceptionnelles.

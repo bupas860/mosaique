@@ -28,6 +28,10 @@ Le débrief distingue ce qui concerne plusieurs personnages, ce qui dépend de l
 
 Pour retenir un obstacle indirect, trois critères doivent être réunis : le personnage est effectivement exposé à la situation ; le mécanisme social observé concerne un aspect de son parcours ; un lien suffisamment précis est établi par sa biographie. L’appartenance à une minorité, seule, ne suffit pas. Distinguer une agression directement subie d’un effet possible du climat, sans inventer de réaction intérieure ni de divulgation. Si le lien n’est pas suffisamment établi, avancer signifie seulement que cet obstacle précis n’est pas retenu.
 
+### Normes implicites et consignes (A09, validé le 5 décembre 2026)
+
+Pouvoir se conformer à une norme ne signifie pas nécessairement ne pas subir ses effets. Distinguer une fiction libre d’une demande de récit personnel, une consigne contraignante d’une question ouverte, et la possibilité de répondre du respect de toute l’expérience du personnage. Ne pas déduire un projet amoureux ou parental de son orientation ni réduire sa bisexualité à son couple actuel. Toute personne peut choisir de ne pas répondre à une question intime.
+
 ## Préparer la séance
 
 Dans l’espace « Préparer une séance », choisir un ensemble commun de situations adaptées à l’âge et aux objectifs du groupe, puis plusieurs personnages contrastés. Lire les fiches et les explications avant la séance. Vérifier la lisibilité et éviter les situations qui ne seraient pas adaptées au contexte. Prévoir au moins une situation protectrice. Pour une première séance, six situations constituent un maximum indicatif ; réduire à trois ou quatre si le groupe a besoin de davantage de temps d’échange. Distribuer le lien ou le QR code après le cadrage. Prévoir une modalité sans équipement individuel : projection et travail en petits groupes.

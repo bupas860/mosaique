@@ -199,7 +199,7 @@
       "id": "N04",
       "modeId": "ordinary-norms",
       "title": "Le dialogue en langue vivante",
-      "playerText": "En cours de langue vivante, les élèves préparent un dialogue sur les relations amoureuses.\nLes garçons doivent présenter leur petite amie idéale. Les filles doivent présenter leur petit ami idéal.",
+      "playerText": "En cours de langue vivante, les élèves préparent un dialogue dans lequel chacun doit parler de sa propre relation idéale, et non jouer un personnage fictif.\nLes garçons doivent présenter leur petite amie idéale. Les filles doivent présenter leur petit ami idéal.",
       "question": "Dans cette situation, que se passe-t-il pour [Prénom] ?",
       "sceneType": "Norme ordinaire",
       "subfamily": "Présomption d’hétérosexualité",
@@ -217,12 +217,12 @@
         "P06": "stay",
         "P07": "stay",
         "P08": "advance",
-        "P09": "advance"
+        "P09": "stay"
       },
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "Noé se définit comme hétérosexuel. La consigne permet d’imaginer une petite amie sans contredire l’orientation indiquée dans sa fiche. Cela ne signifie pas qu’il souhaite parler de sa vie affective en classe."
+          "explanation": "Noé se définit comme hétérosexuel. La consigne personnelle lui permet d’imaginer une petite amie sans contredire son orientation. Cela ne signifie ni qu’il a une partenaire ni qu’il souhaite parler de sa vie affective devant la classe."
         },
         "P02": {
           "decision": "stay",
@@ -253,8 +253,8 @@
           "explanation": "Le profil de Lou ne précise pas son orientation. Sa variation intersexe ne permet pas de la déduire. Le modèle ne retient donc pas d’obstacle particulier lié à l’attirance attendue ; une consigne ouverte lui conviendrait aussi."
         },
         "P09": {
-          "decision": "advance",
-          "explanation": "Inès se définit comme bisexuelle et fréquente actuellement un garçon. Elle pourrait répondre à la consigne sans révéler son orientation, mais celle-ci écarte les autres possibilités d’attirance. Le modèle distingue ici l’obstacle à répondre de l’effacement d’une partie de son expérience."
+          "decision": "stay",
+          "explanation": "Inès se définit comme bisexuelle et fréquente actuellement un garçon. Elle pourrait répondre à la consigne sans difficulté apparente. Cependant, celle-ci suppose que les filles sont nécessairement attirées par les garçons et invisibilise les autres possibilités d’attirance. Sa relation actuelle ne définit pas son orientation sexuelle."
         }
       }
     },
@@ -262,7 +262,7 @@
       "id": "N05",
       "modeId": "ordinary-norms",
       "title": "Quand vous serez en couple",
-      "playerText": "Dans une présentation orale consacrée à l’avenir, les élèves doivent imaginer leur vie dans dix ans.\nLa consigne demande de présenter devant la classe :\n• leur conjoint ou leur conjointe ;\n• leur logement ;\n• leurs enfants ;\n• la manière dont ils organiseront leur vie familiale.",
+      "playerText": "Dans une présentation orale consacrée à l’avenir, les élèves doivent imaginer leur propre vie dans dix ans, et non celle d’un personnage fictif.\nLa consigne demande de présenter devant la classe :\n• leur conjoint ou leur conjointe ;\n• leur logement ;\n• leurs enfants ;\n• la manière dont ils organiseront leur vie familiale.",
       "question": "Dans cette situation, que se passe-t-il pour [Prénom] ?",
       "sceneType": "Norme ordinaire",
       "subfamily": "Norme conjugale et parentale",
@@ -293,7 +293,7 @@
         },
         "P03": {
           "decision": "advance",
-          "explanation": "La consigne permet d’imaginer un conjoint ou une conjointe, sans demander à Sam de se classer comme fille ou garçon. Sa fiche ne précise pas ses projets de couple ou de parentalité. Le modèle ne retient pas d’obstacle particulier, sans présumer ces projets."
+          "explanation": "Sam se définit comme une personne non binaire. La consigne n’impose pas le genre du futur partenaire, mais présente le couple et la parentalité comme universels. Sa biographie ne précise pas ses projets dans ces domaines. Aucun obstacle supplémentaire n’est établi ici ; iel devrait pouvoir imaginer un autre avenir."
         },
         "P04": {
           "decision": "advance",
@@ -309,7 +309,7 @@
         },
         "P07": {
           "decision": "stay",
-          "explanation": "Camille ne souhaite pas former de couple et accorde beaucoup d’importance à ses amitiés. La consigne présente le couple et les enfants comme un avenir attendu. Cette norme conjugale laisse peu de place à ses souhaits, sans qu’on puisse en déduire son désir ou non de parentalité."
+          "explanation": "Camille se définit comme aromantique et asexuelle et ne souhaite pas former de couple. La consigne présente le couple comme une étape obligatoire de l’avenir : c’est une forme d’amatonormativité, l’idée qu’une relation amoureuse devrait occuper une place centrale dans toute vie. Elle laisse peu de place à ses amitiés et à ses souhaits, sans que l’on puisse déduire son projet parental de son orientation."
         },
         "P08": {
           "decision": "advance",
@@ -317,7 +317,7 @@
         },
         "P09": {
           "decision": "advance",
-          "explanation": "Inès fréquente actuellement un garçon. Imaginer un conjoint masculin serait compatible avec cette relation, mais ne dit rien de ses projets à long terme. La simulation ne retient pas ici de dévoilement imposé ; la consigne reste restrictive."
+          "explanation": "Inès se définit comme bisexuelle et fréquente actuellement un garçon. La consigne n’impose pas le genre d’un futur partenaire. Sa relation actuelle ne permet pas de déduire ses projets de couple ou de parentalité. Aucun obstacle supplémentaire lié à ce modèle d’avenir n’est établi ici ; elle devrait rester libre d’imaginer une vie différente."
         }
       }
     },
@@ -658,7 +658,7 @@
         "P06": "stay",
         "P07": "stay",
         "P08": "advance",
-        "P09": "advance"
+        "P09": "stay"
       },
       "feedbacksByCharacter": {
         "P01": {
@@ -687,15 +687,15 @@
         },
         "P07": {
           "decision": "stay",
-          "explanation": "Camille ne souhaite pas former de couple. La question pourrait appeler un simple « non », mais si les conseils présument ensuite une attirance ou une vie de couple, ils risquent de ne pas correspondre à sa situation. Le modèle retient cette hypothèse, non une obligation de se définir."
+          "explanation": "Camille se définit comme aromantique et asexuelle et ne souhaite pas former de couple. Elle pourrait répondre « non » à la première question, mais les conseils suivants sont construits sur une présomption de relation hétérosexuelle. Ils pourraient être inadaptés à sa situation. Un entretien ouvert devrait lui permettre de partager uniquement les informations utiles, sans devoir expliquer son orientation."
         },
         "P08": {
           "decision": "advance",
           "explanation": "La variation intersexe de Lou ne permet pas de déduire son orientation ou sa vie affective. Sa fiche ne précise pas de décalage avec la question ; le modèle ne retient pas d’obstacle supplémentaire, sans présumer ses réponses."
         },
         "P09": {
-          "decision": "advance",
-          "explanation": "Inès fréquente actuellement un garçon. Elle pourrait répondre à la question immédiate sans dévoiler sa bisexualité. Cela ne signifie pas que les conseils couvriraient toutes ses expériences ou que le professionnel devrait connaître son orientation."
+          "decision": "stay",
+          "explanation": "Inès se définit comme bisexuelle et fréquente actuellement un garçon. Elle peut répondre à la première question sans révéler son orientation. Pourtant, la suite de l’entretien repose sur une présomption d’hétérosexualité : cette façon de construire les questions peut invisibiliser d’autres expériences ou besoins pertinents. Des questions ouvertes sur sa situation permettraient de proposer des conseils adaptés, sans exiger qu’elle révèle son orientation."
         }
       }
     },

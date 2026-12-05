@@ -131,14 +131,14 @@ R = reste sur place ; A = avance. Chaque case est fondée sur les caractéristiq
 | N01 — Le premier appel | R | A | A | A | A | A | A | A | A |
 | N02 — Le formulaire « Père — Mère » | A | A | A | A | R | A | A | A | A |
 | N03 — L’activité visible sur l’ENT | A | R | R | A | A | A | R | A | R |
-| N04 — Le dialogue en langue vivante | A | R | R | A | A | R | R | A | A |
+| N04 — Le dialogue en langue vivante | A | R | R | A | A | R | R | A | R |
 | N05 — Quand vous serez en couple | A | R | A | A | A | R | R | A | A |
 | N06 — La séance d’EVARS séparée | R | A | R | A | A | A | A | A | A |
 | N07 — Les vestiaires collectifs | R | R | R | A | A | R | A | R | R |
 | N08 — Les filles calment les garçons | R | R | R | R | R | R | R | R | R |
 | N09 — Les filles ne doivent pas déconcentrer | A | R | R | A | R | A | R | R | R |
 | N10 — Une tenue adaptée à son genre | A | A | R | R | A | A | A | A | A |
-| N11 — Les questions de l’infirmerie | A | R | R | A | A | R | R | A | A |
+| N11 — Les questions de l’infirmerie | A | R | R | A | A | R | R | A | R |
 | N12 — Les informations confidentielles | A | A | A | A | A | A | A | A | A |
 | N13 — L’organisation préparée en privé | A | A | A | A | A | A | A | A | A |
 
@@ -154,7 +154,7 @@ R = reste sur place ; A = avance. Chaque case est fondée sur les caractéristiq
 | P06 — Mehdi | 5 sur 13 | Hétéronormativité, futur conjugal public et hypervigilance dans les vestiaires. |
 | P07 — Camille | 6 sur 13 | Confidentialité familiale, norme du couple, présomption de relation et règles sexistes visant les filles. |
 | P08 — Lou | 3 sur 13 | Intimité corporelle et règles sexistes, sans confusion entre intersexuation et identité de genre. |
-| P09 — Inès | 4 sur 13 | Confidentialité, vestiaires et normes visant les filles ; la bisexualité n’entraîne pas automatiquement un obstacle. |
+| P09 — Inès | 6 sur 13 | Confidentialité, vestiaires, normes visant les filles et présomptions d’hétérosexualité ; la bisexualité n’entraîne pas automatiquement un obstacle. |
 
 ## 9. Fiches éditoriales et retours individualisés
 
@@ -288,7 +288,7 @@ Lorsqu’un élève s’y inscrit, le nom de l’activité apparaît automatique
 
 #### Texte affiché au joueur
 
-En cours de langue vivante, les élèves préparent un dialogue sur les relations amoureuses.
+En cours de langue vivante, les élèves préparent un dialogue dans lequel chacun doit parler de sa propre relation idéale, et non jouer un personnage fictif.
 Les garçons doivent présenter leur petite amie idéale. Les filles doivent présenter leur petit ami idéal.
 
 **Question : Dans cette situation, que se passe-t-il pour [Prénom] ?**
@@ -307,7 +307,7 @@ Les garçons doivent présenter leur petite amie idéale. Les filles doivent pr�
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | avance | Noé se définit comme hétérosexuel. La consigne permet d’imaginer une petite amie sans contredire l’orientation indiquée dans sa fiche. Cela ne signifie pas qu’il souhaite parler de sa vie affective en classe. |
+| P01 — Noé | avance | Noé se définit comme hétérosexuel. La consigne personnelle lui permet d’imaginer une petite amie sans contredire son orientation. Cela ne signifie ni qu’il a une partenaire ni qu’il souhaite parler de sa vie affective devant la classe. |
 | P02 — Jade | reste | Jade est en couple avec une fille, mais la consigne lui demande de présenter un garçon. Cette présomption d’hétérosexualité, le fait de supposer que tout le monde est hétérosexuel, peut la conduire à inventer une réponse ou à révéler une information personnelle pour corriger la consigne. |
 | P03 — Sam | reste | Sam se définit comme non binaire. La consigne répartit les élèves en deux catégories et leur attribue un partenaire de l’autre genre. Elle ne laisse pas de place à son identité ni aux différentes attirances possibles. Une consigne ouverte éviterait ces suppositions. |
 | P04 — Arthur | avance | Arthur se définit comme hétérosexuel. La réponse attendue est compatible avec l’orientation décrite dans sa fiche. Il n’est pas pour autant obligé d’éprouver une attirance ou de raconter sa vie personnelle. |
@@ -315,7 +315,7 @@ Les garçons doivent présenter leur petite amie idéale. Les filles doivent pr�
 | P06 — Mehdi | reste | Mehdi fréquente un garçon. La consigne lui demande d’imaginer une petite amie. Elle peut le placer devant un choix entre inventer une attirance et corriger la présomption d’hétérosexualité devant la classe. |
 | P07 — Camille | reste | Camille ne ressent ni attirance romantique ni attirance sexuelle et ne souhaite pas former de couple. La consigne ne prévoit pas cette possibilité ; pour y répondre, elle devrait imaginer une attirance qui ne correspond pas à son expérience. |
 | P08 — Lou | avance | Le profil de Lou ne précise pas son orientation. Sa variation intersexe ne permet pas de la déduire. Le modèle ne retient donc pas d’obstacle particulier lié à l’attirance attendue ; une consigne ouverte lui conviendrait aussi. |
-| P09 — Inès | avance | Inès se définit comme bisexuelle et fréquente actuellement un garçon. Elle pourrait répondre à la consigne sans révéler son orientation, mais celle-ci écarte les autres possibilités d’attirance. Le modèle distingue ici l’obstacle à répondre de l’effacement d’une partie de son expérience. |
+| P09 — Inès | reste | Inès se définit comme bisexuelle et fréquente actuellement un garçon. Elle pourrait répondre à la consigne sans difficulté apparente. Cependant, celle-ci suppose que les filles sont nécessairement attirées par les garçons et invisibilise les autres possibilités d’attirance. Sa relation actuelle ne définit pas son orientation sexuelle. |
 
 ---
 
@@ -327,7 +327,7 @@ Les garçons doivent présenter leur petite amie idéale. Les filles doivent pr�
 
 #### Texte affiché au joueur
 
-Dans une présentation orale consacrée à l’avenir, les élèves doivent imaginer leur vie dans dix ans.
+Dans une présentation orale consacrée à l’avenir, les élèves doivent imaginer leur propre vie dans dix ans, et non celle d’un personnage fictif.
 La consigne demande de présenter devant la classe :
 • leur conjoint ou leur conjointe ;
 • leur logement ;
@@ -352,13 +352,13 @@ La consigne demande de présenter devant la classe :
 | --- | --- | --- |
 | P01 — Noé | avance | La fiche de Noé ne précise pas ses projets de couple ou de parentalité. Le modèle ne retient pas ici de décalage explicite avec la consigne ; son orientation ne permet pas de prédire ses choix de vie. |
 | P02 — Jade | reste | Jade fréquente une fille et choisit les personnes auxquelles elle parle de sa relation. Imaginer publiquement une conjointe pourrait susciter des questions sur son orientation. La consigne ne devrait pas lui imposer de parler d’un projet personnel. |
-| P03 — Sam | avance | La consigne permet d’imaginer un conjoint ou une conjointe, sans demander à Sam de se classer comme fille ou garçon. Sa fiche ne précise pas ses projets de couple ou de parentalité. Le modèle ne retient pas d’obstacle particulier, sans présumer ces projets. |
+| P03 — Sam | avance | Sam se définit comme une personne non binaire. La consigne n’impose pas le genre du futur partenaire, mais présente le couple et la parentalité comme universels. Sa biographie ne précise pas ses projets dans ces domaines. Aucun obstacle supplémentaire n’est établi ici ; iel devrait pouvoir imaginer un autre avenir. |
 | P04 — Arthur | avance | La fiche d’Arthur ne précise pas s’il souhaite vivre en couple ou avoir des enfants. Aucun décalage particulier n’est établi ; cela ne justifie pas de considérer ces projets comme obligatoires. |
 | P05 — Sofia | avance | La famille actuelle de Sofia ne détermine pas ses futurs projets. La consigne ne met pas directement en cause ses deux mères et sa fiche ne précise pas de refus du couple ou de la parentalité. La décision reste une hypothèse limitée. |
 | P06 — Mehdi | reste | Mehdi fréquente un garçon et n’en parle pas dans tous les contextes. Présenter un futur conjoint devant la classe pourrait susciter des questions sur sa vie affective. Il devrait pouvoir imaginer un avenir sans avoir à dévoiler son orientation. |
-| P07 — Camille | reste | Camille ne souhaite pas former de couple et accorde beaucoup d’importance à ses amitiés. La consigne présente le couple et les enfants comme un avenir attendu. Cette norme conjugale laisse peu de place à ses souhaits, sans qu’on puisse en déduire son désir ou non de parentalité. |
+| P07 — Camille | reste | Camille se définit comme aromantique et asexuelle et ne souhaite pas former de couple. La consigne présente le couple comme une étape obligatoire de l’avenir : c’est une forme d’amatonormativité, l’idée qu’une relation amoureuse devrait occuper une place centrale dans toute vie. Elle laisse peu de place à ses amitiés et à ses souhaits, sans que l’on puisse déduire son projet parental de son orientation. |
 | P08 — Lou | avance | La variation intersexe de Lou ne détermine ni ses relations ni ses projets de parentalité. Sa fiche ne permet pas de retenir un obstacle particulier dans ce récit ; le modèle n’invente pas de projet à sa place. |
-| P09 — Inès | avance | Inès fréquente actuellement un garçon. Imaginer un conjoint masculin serait compatible avec cette relation, mais ne dit rien de ses projets à long terme. La simulation ne retient pas ici de dévoilement imposé ; la consigne reste restrictive. |
+| P09 — Inès | avance | Inès se définit comme bisexuelle et fréquente actuellement un garçon. La consigne n’impose pas le genre d’un futur partenaire. Sa relation actuelle ne permet pas de déduire ses projets de couple ou de parentalité. Aucun obstacle supplémentaire lié à ce modèle d’avenir n’est établi ici ; elle devrait rester libre d’imaginer une vie différente. |
 
 ---
 
@@ -598,9 +598,9 @@ Les questions et les conseils suivants sont construits à partir de cette premi�
 | P04 — Arthur | avance | Arthur se définit comme hétérosexuel. La question est compatible avec cette orientation, sans présumer qu’il a une partenaire. Aucun décalage particulier n’est établi ici ; une formulation ouverte resterait préférable. |
 | P05 — Sofia | avance | La fiche de Sofia indique une orientation hétérosexuelle. La question ne contredit pas cette information, mais elle ne permet pas de déduire si Sofia a une relation. Sa configuration familiale ne doit pas servir à présumer sa vie affective. |
 | P06 — Mehdi | reste | Mehdi fréquente un garçon. Si le professionnel construit ses conseils sur l’hypothèse d’une petite amie, ceux-ci pourraient être inadaptés. Une question ouverte et un cadre confidentiel lui permettraient de choisir ce qu’il souhaite partager. |
-| P07 — Camille | reste | Camille ne souhaite pas former de couple. La question pourrait appeler un simple « non », mais si les conseils présument ensuite une attirance ou une vie de couple, ils risquent de ne pas correspondre à sa situation. Le modèle retient cette hypothèse, non une obligation de se définir. |
+| P07 — Camille | reste | Camille se définit comme aromantique et asexuelle et ne souhaite pas former de couple. Elle pourrait répondre « non » à la première question, mais les conseils suivants sont construits sur une présomption de relation hétérosexuelle. Ils pourraient être inadaptés à sa situation. Un entretien ouvert devrait lui permettre de partager uniquement les informations utiles, sans devoir expliquer son orientation. |
 | P08 — Lou | avance | La variation intersexe de Lou ne permet pas de déduire son orientation ou sa vie affective. Sa fiche ne précise pas de décalage avec la question ; le modèle ne retient pas d’obstacle supplémentaire, sans présumer ses réponses. |
-| P09 — Inès | avance | Inès fréquente actuellement un garçon. Elle pourrait répondre à la question immédiate sans dévoiler sa bisexualité. Cela ne signifie pas que les conseils couvriraient toutes ses expériences ou que le professionnel devrait connaître son orientation. |
+| P09 — Inès | reste | Inès se définit comme bisexuelle et fréquente actuellement un garçon. Elle peut répondre à la première question sans révéler son orientation. Pourtant, la suite de l’entretien repose sur une présomption d’hétérosexualité : cette façon de construire les questions peut invisibiliser d’autres expériences ou besoins pertinents. Des questions ouvertes sur sa situation permettraient de proposer des conseils adaptés, sans exiger qu’elle révèle son orientation. |
 
 ---
 
