@@ -118,7 +118,7 @@ Contrôles finaux avant validation du tirage :
 | V10 | Le soutien d’un camarade | Scène protectrice fixe | Protection par les pairs | Intervention protectrice d’un pair : interruption de la rumeur, respect de la vie privée et absence de mise en spectacle. |
 | V11 | Le badge arc-en-ciel | Scène directe | Visibilité et discrétion | Injonction à la discrétion et assimilation de toute visibilité ou solidarité LGBT à du militantisme excessif. |
 | V12 | Mais tu es un garçon ou une fille ? | Scène directe | Reconnaissance et curiosité intrusive | Question intrusive, assignation publique et obligation de se définir pour satisfaire la curiosité d’autrui. |
-| V13 | La confidence transmise à la famille | Scène de climat | Numérique, outing et rumeurs | Outing institutionnel et perte de contrôle sur une information personnelle, malgré une intention d’aide. |
+| V13 | La confidence transmise à la famille | Scène directe | Numérique, outing et rumeurs | Transmission contraire à une demande de confidentialité, perte de maîtrise de l’information et rupture de confiance ; outing si l’information vraie était inconnue des destinataires. |
 | V14 | Ils cherchent à deviner | Scène de climat | Numérique, outing et rumeurs | Surveillance de la conformité, assignation identitaire et recours aux stéréotypes pour deviner une orientation ou une identité. |
 | V15 | La rumeur | Scène de climat | Numérique, outing et rumeurs | Diffusion d’informations intimes, atteinte à la réputation et dilution de la responsabilité dans la chaîne de transmission. |
 | V16 | L’insulte directe | Scène de climat | Insulte et agression directe | Agression verbale directe fondée sur une orientation, une identité, une expression de genre ou une appartenance supposée. |
@@ -148,7 +148,7 @@ R = reste sur place ; A = avance. La matrice est une interprétation pédagogiqu
 | V10 — Le soutien d’un camarade | A | A | A | A | A | A | A | A | A |
 | V11 — Le badge arc-en-ciel | R | R | R | R | R | R | R | R | R |
 | V12 — Mais tu es un garçon ou une fille ? | R | R | R | R | R | R | R | R | R |
-| V13 — La confidence transmise à la famille | A | R | R | A | A | A | R | A | R |
+| V13 — La confidence transmise à la famille | R | R | R | R | R | R | R | R | R |
 | V14 — Ils cherchent à deviner | R | R | R | R | A | R | A | A | R |
 | V15 — La rumeur | R | R | R | R | A | R | A | R | R |
 | V16 — L’insulte directe | R | R | R | R | R | R | A | R | R |
@@ -157,14 +157,14 @@ R = reste sur place ; A = avance. La matrice est une interprétation pédagogiqu
 
 | Personnage | Reste sur place | Lecture |
 | --- | --- | --- |
-| P01 — Noé | 9 sur 16 | Exposition intermédiaire |
+| P01 — Noé | 10 sur 16 | Exposition intermédiaire |
 | P02 — Jade | 10 sur 16 | Exposition intermédiaire |
 | P03 — Sam | 12 sur 16 | Exposition forte dans ce mode |
-| P04 — Arthur | 9 sur 16 | Exposition intermédiaire |
-| P05 — Sofia | 6 sur 16 | Exposition ciblée |
-| P06 — Mehdi | 9 sur 16 | Exposition intermédiaire |
+| P04 — Arthur | 10 sur 16 | Exposition intermédiaire |
+| P05 — Sofia | 7 sur 16 | Exposition ciblée |
+| P06 — Mehdi | 10 sur 16 | Exposition intermédiaire |
 | P07 — Camille | 5 sur 16 | Exposition ciblée |
-| P08 — Lou | 5 sur 16 | Exposition ciblée |
+| P08 — Lou | 6 sur 16 | Exposition ciblée |
 | P09 — Inès | 11 sur 16 | Exposition forte dans ce mode |
 
 ## 10. Fiches éditoriales et retours individualisés
@@ -605,13 +605,13 @@ Devant plusieurs élèves, un camarade demande à [Prénom] : « Mais en fait, t
 
 ### V13 — La confidence transmise à la famille
 
-- Type de scène : Scène de climat
+- Type de scène : Scène directe
 - Sous-famille : Numérique, outing et rumeurs
 - Situation obligatoire : non
 
 #### Texte affiché au joueur
 
-Un élève confie à un adulte une information sur son orientation ou son identité et demande qu’elle reste confidentielle. Pensant agir pour son bien, l’adulte téléphone à sa famille sans demander son accord.
+[Prénom] confie à un adulte une information personnelle concernant son orientation sexuelle ou son identité de genre et lui demande de ne pas en parler à sa famille. Pensant bien faire, l’adulte transmet cette information à sa famille malgré cette demande.
 
 **Question : Dans cette situation, que se passe-t-il pour [Prénom] ?**
 
@@ -619,23 +619,23 @@ Un élève confie à un adulte une information sur son orientation ou son identi
 
 #### Référence pédagogique
 
-**Mécanisme :** Outing institutionnel et perte de contrôle sur une information personnelle, malgré une intention d’aide.
+**Mécanisme :** Transmission contraire à une demande de confidentialité, perte de maîtrise de l’information et rupture de confiance ; outing si l’information vraie était inconnue des destinataires.
 
-**Point de vigilance :** La carte se situe hors d’une situation de danger immédiat ou de protection de l’enfance exigeant une transmission. Le feedback doit distinguer accompagnement et divulgation automatique.
+**Point de vigilance :** Le récit ne décrit ni danger immédiat ni nécessité de transmission au titre de la protection. Ne pas en déduire une obligation générale de secret absolu ; distinguer accompagnement, partage nécessaire et divulgation automatique.
 
 #### Retours individualisés
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | avance | La famille de Noé connaît déjà et soutient sa transition. Dans son profil actuel, l’appel ne révèle pas une information nouvelle, même si la manière d’agir de l’adulte reste discutable. |
-| P02 — Jade | reste | Jade n’a pas parlé de son orientation à sa famille. La transmission lui retire le choix du moment, des mots et des conditions de son coming out. |
-| P03 — Sam | reste | La famille de Sam ne connaît pas sa non-binarité. L’appel peut provoquer un outing et exposer Sam à des réactions qu’iel n’a pas pu préparer. |
-| P04 — Arthur | avance | Arthur ne détient pas, dans son profil, une information LGBTI confidentielle à révéler à sa famille. Il n’est pas directement concerné. |
-| P05 — Sofia | avance | La structure familiale de Sofia est déjà connue de ses responsables légaux. La carte ne révèle pas une information personnelle comparable. |
-| P06 — Mehdi | avance | La famille de Mehdi connaît et soutient son orientation. L’appel ne produit donc pas, dans son parcours, un outing familial. |
-| P07 — Camille | reste | Camille n’a pas souhaité parler à sa famille de son aromantisme et de son asexualité. La transmission lui retire le contrôle de cette information et peut déclencher une remise en cause de son expérience. |
-| P08 — Lou | avance | La famille de Lou connaît son intersexuation. L’appel ne révèle pas une information nouvelle dans ce cadre précis, même si la confidentialité reste une exigence professionnelle. |
-| P09 — Inès | reste | Seule une amie connaît la bisexualité d’Inès. La transmission à sa famille constitue un outing et peut aussi affecter sa relation actuelle. |
+| P01 — Noé | reste | La famille de Noé connaît et soutient sa transition. Si l’information transmise porte sur celle-ci, elle ne constitue pas un nouveau dévoilement. Mais l’adulte ne respecte pas sa demande de confidentialité. Noé perd la maîtrise de cet échange, ce qui peut fragiliser sa confiance. |
+| P02 — Jade | reste | Jade n’a pas parlé de son orientation à sa famille. Si c’est cette information que l’adulte transmet, il s’agit d’un outing : un dévoilement non choisi. Même si la confidence porte sur autre chose, la transmission contraire à sa demande porte atteinte à sa liberté de choisir à qui en parler. |
+| P03 — Sam | reste | La famille de Sam ne connaît pas sa non-binarité. Si la confidence concerne celle-ci, sa transmission constitue un outing. Iel perd la maîtrise du moment et des conditions de cet échange. La demande de confidentialité mérite d’être prise en compte, indépendamment de la réaction de sa famille. |
+| P04 — Arthur | reste | Arthur se définit comme cisgenre et hétérosexuel. Il peut aussi confier une information personnelle sur son identité ou son orientation et demander qu’elle reste privée. La transmission malgré sa demande constitue un obstacle en elle-même, sans supposer un outing. |
+| P05 — Sofia | reste | Sofia se définit comme cisgenre et hétérosexuelle. Rien n’indique que la confidence porte sur ses deux mères. L’adulte transmet une information qui la concerne malgré sa demande de confidentialité. Elle ne maîtrise plus les conditions de cet échange avec sa famille. |
+| P06 — Mehdi | reste | La famille de Mehdi connaît et soutient son orientation. Si l’information concerne celle-ci, l’adulte ne révèle pas nécessairement quelque chose de nouveau. Il ne respecte toutefois pas sa demande de confidentialité, ce qui peut fragiliser sa confiance. |
+| P07 — Camille | reste | Camille se définit comme aromantique et asexuelle ; sa famille n’en est pas informée. Si la confidence porte sur ces attirances, sa transmission constitue un dévoilement non choisi. Camille perd la maîtrise de l’information et de la manière dont elle souhaite en parler. |
+| P08 — Lou | reste | Lou se définit comme une fille et souhaite garder sa variation intersexe privée. Le récit porte ici sur une confidence concernant son orientation ou son identité de genre, non sur ses données médicales. La transmission malgré sa demande constitue une atteinte à la confidentialité, sans supposer un dévoilement de son intersexuation. |
+| P09 — Inès | reste | Seule une amie proche connaît la bisexualité d’Inès. Si cette confidence concerne sa bisexualité, la transmission à sa famille constitue un outing. Dans tous les cas, l’adulte ne respecte pas sa demande et lui retire le choix des conditions de l’échange. |
 
 ---
 

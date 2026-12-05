@@ -727,11 +727,11 @@ Découvrez [V13 — La confidence transmise à la famille](#v13--la-confidence-t
 
 ### La situation présentée dans le jeu
 
-> Un élève confie à un adulte une information sur son orientation ou son identité et demande qu’elle reste confidentielle. Pensant agir pour son bien, l’adulte téléphone à sa famille sans demander son accord.
+> [Prénom] confie à un adulte une information personnelle concernant son orientation sexuelle ou son identité de genre et lui demande de ne pas en parler à sa famille. Pensant bien faire, l’adulte transmet cette information à sa famille malgré cette demande.
 
 ### Ce qu’il faut observer
 
-L’élève confie une information et demande qu’elle ne soit pas transmise. L’adulte décide pourtant d’appeler la famille sans demander son accord. La scène précise une intention d’aide, mais montre une diffusion contraire à la demande exprimée.
+Le personnage confie une information et demande qu’elle ne soit pas transmise à sa famille. L’adulte la communique pourtant. La scène précise une intention d’aide, mais montre une transmission contraire à la demande exprimée.
 
 ### La focale principale de Mosaïque
 
@@ -743,7 +743,7 @@ Cette focale ne résume pas toutes les lectures possibles de la scène.
 
 L’élève ne choisit plus le moment, les mots ni la préparation de l’échange avec sa famille. Une intention bienveillante ne permet pas de connaître à l’avance les effets de cet appel et ne transforme pas automatiquement la divulgation en accompagnement.
 
-Le récit ne mentionne ni danger immédiat ni obligation de transmission. Elle ne promet donc pas un secret absolu dans toutes les circonstances : elle analyse la décision automatique représentée ici.
+Le récit ne mentionne ni danger immédiat ni nécessité de transmission au titre de la protection. Il ne permet donc pas de conclure à un secret absolu dans toutes les circonstances : il présente une transmission contraire à la demande exprimée.
 
 ### Ce qui pourrait protéger
 

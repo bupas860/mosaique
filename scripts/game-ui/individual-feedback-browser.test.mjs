@@ -82,6 +82,11 @@ for(const cid of Object.keys(scenes.V12.feedbacksByCharacter)){
  assert.equal(scenes.V12.feedbacksByCharacter[cid].decision,"stay");
  cases.push(["discovery","V12",cid,cid==="P01"?"P02":"P01",cases.length%2===0?390:1440]);
 }
+// A03 : la confidence de V13 est directement celle du personnage.
+for(const cid of Object.keys(scenes.V13.feedbacksByCharacter)){
+ assert.equal(scenes.V13.feedbacksByCharacter[cid].decision,"stay");
+ cases.push(["discovery","V13",cid,cid==="P01"?"P02":"P01",cases.length%2===0?390:1440]);
+}
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
  const start=Number(process.env.FEEDBACK_CASE_START || 0);

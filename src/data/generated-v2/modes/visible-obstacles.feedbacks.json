@@ -650,56 +650,56 @@
   {
     "situationId": "V13",
     "characterId": "P01",
-    "decision": "advance",
-    "explanation": "La famille de Noé connaît déjà et soutient sa transition. Dans son profil actuel, l’appel ne révèle pas une information nouvelle, même si la manière d’agir de l’adulte reste discutable."
+    "decision": "stay",
+    "explanation": "La famille de Noé connaît et soutient sa transition. Si l’information transmise porte sur celle-ci, elle ne constitue pas un nouveau dévoilement. Mais l’adulte ne respecte pas sa demande de confidentialité. Noé perd la maîtrise de cet échange, ce qui peut fragiliser sa confiance."
   },
   {
     "situationId": "V13",
     "characterId": "P02",
     "decision": "stay",
-    "explanation": "Jade n’a pas parlé de son orientation à sa famille. La transmission lui retire le choix du moment, des mots et des conditions de son coming out."
+    "explanation": "Jade n’a pas parlé de son orientation à sa famille. Si c’est cette information que l’adulte transmet, il s’agit d’un outing : un dévoilement non choisi. Même si la confidence porte sur autre chose, la transmission contraire à sa demande porte atteinte à sa liberté de choisir à qui en parler."
   },
   {
     "situationId": "V13",
     "characterId": "P03",
     "decision": "stay",
-    "explanation": "La famille de Sam ne connaît pas sa non-binarité. L’appel peut provoquer un outing et exposer Sam à des réactions qu’iel n’a pas pu préparer."
+    "explanation": "La famille de Sam ne connaît pas sa non-binarité. Si la confidence concerne celle-ci, sa transmission constitue un outing. Iel perd la maîtrise du moment et des conditions de cet échange. La demande de confidentialité mérite d’être prise en compte, indépendamment de la réaction de sa famille."
   },
   {
     "situationId": "V13",
     "characterId": "P04",
-    "decision": "advance",
-    "explanation": "Arthur ne détient pas, dans son profil, une information LGBTI confidentielle à révéler à sa famille. Il n’est pas directement concerné."
+    "decision": "stay",
+    "explanation": "Arthur se définit comme cisgenre et hétérosexuel. Il peut aussi confier une information personnelle sur son identité ou son orientation et demander qu’elle reste privée. La transmission malgré sa demande constitue un obstacle en elle-même, sans supposer un outing."
   },
   {
     "situationId": "V13",
     "characterId": "P05",
-    "decision": "advance",
-    "explanation": "La structure familiale de Sofia est déjà connue de ses responsables légaux. La carte ne révèle pas une information personnelle comparable."
+    "decision": "stay",
+    "explanation": "Sofia se définit comme cisgenre et hétérosexuelle. Rien n’indique que la confidence porte sur ses deux mères. L’adulte transmet une information qui la concerne malgré sa demande de confidentialité. Elle ne maîtrise plus les conditions de cet échange avec sa famille."
   },
   {
     "situationId": "V13",
     "characterId": "P06",
-    "decision": "advance",
-    "explanation": "La famille de Mehdi connaît et soutient son orientation. L’appel ne produit donc pas, dans son parcours, un outing familial."
+    "decision": "stay",
+    "explanation": "La famille de Mehdi connaît et soutient son orientation. Si l’information concerne celle-ci, l’adulte ne révèle pas nécessairement quelque chose de nouveau. Il ne respecte toutefois pas sa demande de confidentialité, ce qui peut fragiliser sa confiance."
   },
   {
     "situationId": "V13",
     "characterId": "P07",
     "decision": "stay",
-    "explanation": "Camille n’a pas souhaité parler à sa famille de son aromantisme et de son asexualité. La transmission lui retire le contrôle de cette information et peut déclencher une remise en cause de son expérience."
+    "explanation": "Camille se définit comme aromantique et asexuelle ; sa famille n’en est pas informée. Si la confidence porte sur ces attirances, sa transmission constitue un dévoilement non choisi. Camille perd la maîtrise de l’information et de la manière dont elle souhaite en parler."
   },
   {
     "situationId": "V13",
     "characterId": "P08",
-    "decision": "advance",
-    "explanation": "La famille de Lou connaît son intersexuation. L’appel ne révèle pas une information nouvelle dans ce cadre précis, même si la confidentialité reste une exigence professionnelle."
+    "decision": "stay",
+    "explanation": "Lou se définit comme une fille et souhaite garder sa variation intersexe privée. Le récit porte ici sur une confidence concernant son orientation ou son identité de genre, non sur ses données médicales. La transmission malgré sa demande constitue une atteinte à la confidentialité, sans supposer un dévoilement de son intersexuation."
   },
   {
     "situationId": "V13",
     "characterId": "P09",
     "decision": "stay",
-    "explanation": "Seule une amie connaît la bisexualité d’Inès. La transmission à sa famille constitue un outing et peut aussi affecter sa relation actuelle."
+    "explanation": "Seule une amie proche connaît la bisexualité d’Inès. Si cette confidence concerne sa bisexualité, la transmission à sa famille constitue un outing. Dans tous les cas, l’adulte ne respecte pas sa demande et lui retire le choix des conditions de l’échange."
   },
   {
     "situationId": "V14",

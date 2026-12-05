@@ -745,9 +745,9 @@ export const publicSituations = [
     "role": "obstacle",
     "illustrationFile": "v13.webp",
     "altText": "Dans un bureau du lycée, un adulte montre un téléphone associé à la famille tandis qu’un élève lève une main pour interrompre l’appel envisagé.",
-    "canonicalText": "Un élève confie à un adulte une information sur son orientation ou son identité et demande qu’elle reste confidentielle. Pensant agir pour son bien, l’adulte téléphone à sa famille sans demander son accord.",
+    "canonicalText": "[Prénom] confie à un adulte une information personnelle concernant son orientation sexuelle ou son identité de genre et lui demande de ne pas en parler à sa famille. Pensant bien faire, l’adulte transmet cette information à sa famille malgré cette demande.",
     "observe": [
-      "L’élève confie une information et demande qu’elle ne soit pas transmise. L’adulte décide pourtant d’appeler la famille sans demander son accord. La scène précise une intention d’aide, mais montre une diffusion contraire à la demande exprimée."
+      "Le personnage confie une information et demande qu’elle ne soit pas transmise à sa famille. L’adulte la communique pourtant. La scène précise une intention d’aide, mais montre une transmission contraire à la demande exprimée."
     ],
     "focalAnalysis": [
       "La décision de transmettre est directement observable. Le mécanisme principal est une transmission contraire à la demande de confidentialité. Si la famille ignorait l’information, il peut aussi s’agir d’un outing. Même déjà connue, l’information peut être retransmise d’une manière qui fragilise la confiance.",
@@ -755,7 +755,7 @@ export const publicSituations = [
     ],
     "whyItMatters": [
       "L’élève ne choisit plus le moment, les mots ni la préparation de l’échange avec sa famille. Une intention bienveillante ne permet pas de connaître à l’avance les effets de cet appel et ne transforme pas automatiquement la divulgation en accompagnement.",
-      "Le récit ne mentionne ni danger immédiat ni obligation de transmission. Elle ne promet donc pas un secret absolu dans toutes les circonstances : elle analyse la décision automatique représentée ici."
+      "Le récit ne mentionne ni danger immédiat ni nécessité de transmission au titre de la protection. Il ne permet donc pas de conclure à un secret absolu dans toutes les circonstances : il présente une transmission contraire à la demande exprimée."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
     "protectiveContent": [

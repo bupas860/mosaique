@@ -147,12 +147,12 @@
     "id": "V13",
     "modeId": "visible-obstacles",
     "title": "La confidence transmise à la famille",
-    "sceneType": "climate",
+    "sceneType": "direct",
     "subfamily": "Numérique, outing et rumeurs",
-    "text": "Un élève confie à un adulte une information sur son orientation ou son identité et demande qu’elle reste confidentielle. Pensant agir pour son bien, l’adulte téléphone à sa famille sans demander son accord.",
+    "text": "[Prénom] confie à un adulte une information personnelle concernant son orientation sexuelle ou son identité de genre et lui demande de ne pas en parler à sa famille. Pensant bien faire, l’adulte transmet cette information à sa famille malgré cette demande.",
     "question": "Dans cette situation, que se passe-t-il pour [Prénom] ?",
-    "mechanism": "Outing institutionnel et perte de contrôle sur une information personnelle, malgré une intention d’aide.",
-    "caution": "La carte se situe hors d’une situation de danger immédiat ou de protection de l’enfance exigeant une transmission. Le feedback doit distinguer accompagnement et divulgation automatique.",
+    "mechanism": "Transmission contraire à une demande de confidentialité, perte de maîtrise de l’information et rupture de confiance ; outing si l’information vraie était inconnue des destinataires.",
+    "caution": "Le récit ne décrit ni danger immédiat ni nécessité de transmission au titre de la protection. Ne pas en déduire une obligation générale de secret absolu ; distinguer accompagnement, partage nécessaire et divulgation automatique.",
     "mandatory": false
   },
   {

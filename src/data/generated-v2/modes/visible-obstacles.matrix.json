@@ -132,14 +132,14 @@
     "P09": "stay"
   },
   "V13": {
-    "P01": "advance",
+    "P01": "stay",
     "P02": "stay",
     "P03": "stay",
-    "P04": "advance",
-    "P05": "advance",
-    "P06": "advance",
+    "P04": "stay",
+    "P05": "stay",
+    "P06": "stay",
     "P07": "stay",
-    "P08": "advance",
+    "P08": "stay",
     "P09": "stay"
   },
   "V14": {

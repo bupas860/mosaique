@@ -159,6 +159,7 @@ assert(new Set(visibleObstaclesRuntimeBank.characters.map(({ accentColor }) => a
 assert(getPlayableVisibleObstacleSituation("V01").id === "V01" && getPlayableVisibleObstacleSituation("V16").id === "V16", "bornes V absentes");
 assert(getVisibleObstacleMovement("V01", "P01") === "stay" && getVisibleObstacleMovement("V01", "P07") === "advance", "matrice visible modifiée");
 for (const id of generalIds) assert(getPlayableVisibleObstacleFeedback("V12", id).decision === "stay", "A02 : intrusion V12 commune à tous");
+for (const id of generalIds) assert(getPlayableVisibleObstacleFeedback("V13", id).decision === "stay", "A03 : rupture de confidentialité V13 commune à tous");
 assert(movementDecisionToStep("advance") === 1 && movementDecisionToStep("stay") === 0, "conversion de mouvement invalide");
 for (const seed of [0, 1, 7, 42, 2026]) {
   const legacy = createVisibleObstaclesGameSet(createSeededRuntimeRandom(seed));
