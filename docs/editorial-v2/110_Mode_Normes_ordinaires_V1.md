@@ -130,7 +130,7 @@ R = reste sur place ; A = avance. Chaque case est fondée sur les caractéristiq
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | N01 — Le premier appel | R | A | A | A | A | A | A | A | A |
 | N02 — Le formulaire « Père — Mère » | A | A | A | A | R | A | A | A | A |
-| N03 — L’activité visible sur l’ENT | A | R | R | A | A | A | A | A | R |
+| N03 — L’activité visible sur l’ENT | A | R | R | A | A | A | R | A | R |
 | N04 — Le dialogue en langue vivante | A | R | R | A | A | R | R | A | A |
 | N05 — Quand vous serez en couple | A | R | A | A | A | R | R | A | A |
 | N06 — La séance d’EVARS séparée | R | A | R | A | A | A | A | A | A |
@@ -152,7 +152,7 @@ R = reste sur place ; A = avance. Chaque case est fondée sur les caractéristiq
 | P04 — Arthur | 2 sur 13 | Profil relativement privilégié ; concerné par les stéréotypes de comportement et d’apparence masculine. |
 | P05 — Sofia | 3 sur 13 | Formulaire familial et normes sexistes appliquées aux filles. |
 | P06 — Mehdi | 5 sur 13 | Hétéronormativité, futur conjugal public et hypervigilance dans les vestiaires. |
-| P07 — Camille | 5 sur 13 | Norme du couple, présomption de relation et règles sexistes visant les filles. |
+| P07 — Camille | 6 sur 13 | Confidentialité familiale, norme du couple, présomption de relation et règles sexistes visant les filles. |
 | P08 — Lou | 3 sur 13 | Intimité corporelle et règles sexistes, sans confusion entre intersexuation et identité de genre. |
 | P09 — Inès | 4 sur 13 | Confidentialité, vestiaires et normes visant les filles ; la bisexualité n’entraîne pas automatiquement un obstacle. |
 
@@ -274,7 +274,7 @@ Lorsqu’un élève s’y inscrit, le nom de l’activité apparaît automatique
 | P04 — Arthur | avance | Arthur pourrait participer à ce groupe comme allié. L’inscription ne renseigne pas sur son orientation. Sa fiche ne précise pas d’information dont cet affichage risquerait de provoquer le dévoilement familial. |
 | P05 — Sofia | avance | Sofia vit avec deux mères ; sa participation peut avoir de nombreuses raisons. Sa fiche n’établit pas ici de risque de dévoilement d’une information personnelle à sa famille. Cela ne dispense pas de protéger la confidentialité de l’activité. |
 | P06 — Mehdi | avance | Les parents de Mehdi connaissent son orientation et le soutiennent. Le risque de dévoilement familial ciblé par la carte n’est pas établi. L’établissement devrait néanmoins éviter de rendre publique sa participation auprès d’autres personnes. |
-| P07 — Camille | avance | La fiche de Camille ne précise pas ce que sa famille connaît de son aromantisme ou de son asexualité. Le modèle ne retient pas de risque familial particulier sur cette base ; ce n’est pas une garantie de confidentialité. |
+| P07 — Camille | reste | Camille se définit comme aromantique et asexuelle. Sa famille n’en est pas informée. L’affichage de sa participation sur l’ENT pourrait susciter des questions auxquelles elle ne souhaite pas répondre. Son inscription ne révèle pas son orientation, mais elle pourrait compromettre sa liberté de choisir le moment et les personnes à qui en parler. |
 | P08 — Lou | avance | La famille de Lou connaît sa variation intersexe. Le nom du groupe ne révèle pas cette caractéristique à lui seul. Aucun risque supplémentaire de dévoilement familial n’est établi dans ce récit. |
 | P09 — Inès | reste | Une seule amie proche connaît la bisexualité d’Inès. La visibilité du groupe sur l’ENT pourrait susciter des questions dans sa famille et lui faire perdre la maîtrise du moment où elle souhaite en parler. |
 

@@ -195,3 +195,6 @@ V12 : intrusion directe commune aux neuf personnages. Cinq décisions avance →
 
 ## 5 décembre — A03 validé par le responsable
 V13 devient une scène directe : la confidence du personnage est transmise à sa famille malgré sa demande. Neuf restent, cinq décisions modifiées. Distinction outing (information vraie jusque-là inconnue), confidentialité et confiance ; aucune généralisation juridique ni présomption de transmission médicale pour Lou. Seule V13 modifiée, fiche publique et compatibilité synchronisées. 1150 lots communs valides, de quatre à huit situations différenciées et deux protections fixes par lot. Règles inchangées ; références numériques de sélection actualisées. 440 parties runtime, sélection, contrats UI, build, neuf essais individuels réussis. Registres 68–70. A04–A15 réservés.
+
+## 5 décembre — A04 validé par le responsable
+N03/P07 : avance → reste ; la famille de Camille ne connaît pas son aromantisme et son asexualité. L'affichage sur l'ENT peut susciter des questions, sans révéler en lui-même une orientation. Une décision et une rétroaction modifiées, 532 autres préservées, récits et règles inchangés. Référence combinatoire historique Découverte/P07 recalculée (3963928). 440 parties runtime, sélection, contrôles publics et build réussis. Registres 71–72. A05–A15 réservés.

@@ -87,6 +87,9 @@ for(const cid of Object.keys(scenes.V13.feedbacksByCharacter)){
  assert.equal(scenes.V13.feedbacksByCharacter[cid].decision,"stay");
  cases.push(["discovery","V13",cid,cid==="P01"?"P02":"P01",cases.length%2===0?390:1440]);
 }
+// A04 : cohérence de la confidentialité familiale de Camille.
+assert.equal(scenes.N03.feedbacksByCharacter.P07.decision,"stay");
+cases.push(["ordinary-norms","N03","P07","P04",390]);
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
  const start=Number(process.env.FEEDBACK_CASE_START || 0);

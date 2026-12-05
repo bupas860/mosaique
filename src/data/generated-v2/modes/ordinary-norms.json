@@ -152,7 +152,7 @@
         "P04": "advance",
         "P05": "advance",
         "P06": "advance",
-        "P07": "advance",
+        "P07": "stay",
         "P08": "advance",
         "P09": "stay"
       },
@@ -182,8 +182,8 @@
           "explanation": "Les parents de Mehdi connaissent son orientation et le soutiennent. Le risque de dévoilement familial ciblé par la carte n’est pas établi. L’établissement devrait néanmoins éviter de rendre publique sa participation auprès d’autres personnes."
         },
         "P07": {
-          "decision": "advance",
-          "explanation": "La fiche de Camille ne précise pas ce que sa famille connaît de son aromantisme ou de son asexualité. Le modèle ne retient pas de risque familial particulier sur cette base ; ce n’est pas une garantie de confidentialité."
+          "decision": "stay",
+          "explanation": "Camille se définit comme aromantique et asexuelle. Sa famille n’en est pas informée. L’affichage de sa participation sur l’ENT pourrait susciter des questions auxquelles elle ne souhaite pas répondre. Son inscription ne révèle pas son orientation, mais elle pourrait compromettre sa liberté de choisir le moment et les personnes à qui en parler."
         },
         "P08": {
           "decision": "advance",
