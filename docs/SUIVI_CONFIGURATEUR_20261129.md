@@ -153,3 +153,8 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - Les deux anciennes routes redirigent vers les galeries correspondantes, y compris en contexte Éléa. Aucun changement de moteur, 533 décisions et 61 situations inchangées. Manifeste, tests, README et documentation de développement alignés.
 - Contrôles : 440 parties runtime, parité UI/moteur, navigation, Éléa, frontières de données et de bundle (12 chunks, aucun quiz), contrats, contenus publics, build, 12 essais Playwright (320/390/1440, public/Éléa, rechargement), smoke dist Chrome réussis. Lint 6 avertissements préexistants, 0 erreur. La recette sur Vite dev échoue au démarrage : erreur React $RefreshSig$ is not defined observée aussi sur accueil; ne pas considérer la recette source complète comme réussie.
 - Reste la consolidation éditoriale des 226 propositions V/I, dont 56 dépendantes d'arbitrages. Aucune publication Forge.
+
+## Consolidation — troisième lot texte seul, 5 décembre
+- 43 propositions V09/V10/V11/V14/V16 intégrées, dont 25 adaptations. Distinction intervention protectrice / effet éventuel, confidentialité / circulation, stéréotype / autodétermination. V16/P07 et P08 bloquées par A08.
+- 533 décisions, 61 scènes, règles inchangées ; 440 parties runtime, parité UI/moteur, navigation, Éléa, contrats UI, build, 43 essais Chromium ciblés réussis ; trois captures examinées. 140 cas passés sur les trois versions successives, pas de réexécution intégrale sur le dernier commit.
+- 78/261 candidats V/I intégrés ; 183 restants (110 à relire, 17 à adapter, 56 bloqués). Priorité effets invisibles. Quiz publics supprimés, aucune réintroduction. Registres centraux 32–35. Aucune publication ou validation externe.

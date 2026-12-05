@@ -528,39 +528,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "Le recadrage évite que Noé ait à se défendre lui-même et limite le risque que la remarque s’installe comme une norme. Le contact discret préserve sa confidentialité."
+          "explanation": "L’adulte interrompt la remarque et rappelle le cadre à toute la classe. Noé n’a pas à expliquer sa transition pour que l’adulte intervienne. Un échange discret peut lui offrir un soutien supplémentaire, s’il est concerné et souhaite en parler ; ce geste ne garantit pas à lui seul la confidentialité."
         },
         "P02": {
           "decision": "advance",
-          "explanation": "Jade bénéficie d’un cadre clair sans être désignée devant la classe. L’adulte montre que la protection ne dépend pas d’un coming out préalable."
+          "explanation": "Le recadrage s’adresse à toute la classe. Jade n’a pas besoin de parler de sa relation avec une fille pour que l’adulte intervienne. Si elle est concernée, un échange discret peut lui permettre d’exprimer ses besoins sans devoir s’expliquer devant le groupe."
         },
         "P03": {
           "decision": "advance",
-          "explanation": "L’intervention reconnaît la portée de la remarque sans demander à Sam d’expliquer son identité. La prise de contact discrète permet de vérifier ses besoins sans l’exposer."
+          "explanation": "Les amis de Sam respectent son identité. Ici, l’adulte interrompt une remarque discriminatoire sans demander à la personne concernée de s’expliquer devant les autres. Si Sam est concerné·e, un contact discret peut offrir un appui supplémentaire."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Arthur voit que les remarques homophobes utilisées pour contrôler la masculinité ne sont pas tolérées. Il n’a pas à prouver son orientation ni à modifier son expression."
+          "explanation": "Le recadrage peut aussi protéger Arthur des remarques homophobes utilisées comme police de la masculinité : elles cherchent à imposer une manière attendue d’être un garçon. Arthur n’a pas à prouver son orientation ni à renoncer au vernis ou à la danse pour être respecté."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "Le recadrage protège aussi les élèves dont la famille peut être visée. Sofia n’a pas à justifier la légitimité de ses deux mères."
+          "explanation": "L’adulte rappelle que les remarques discriminatoires ne sont pas acceptables. Ce cadre peut aussi protéger Sofia lorsque des propos homophobes atteignent sa famille. Elle n’a pas à défendre seule la légitimité de ses deux mères."
         },
         "P06": {
           "decision": "advance",
-          "explanation": "L’adulte retire aux insultes leur statut de plaisanterie acceptable. Mehdi peut se sentir davantage en sécurité sans que son orientation soit révélée."
+          "explanation": "L’adulte refuse de laisser passer une remarque homophobe ou transphobe comme une plaisanterie. Pour Mehdi, qui connaît la banalisation des insultes dans le sport, ce recadrage peut constituer un appui. Il n’a pas à dévoiler son orientation pour être protégé."
         },
         "P07": {
           "decision": "advance",
-          "explanation": "Le cadre posé montre que les identités et orientations minoritaires ne doivent pas être utilisées pour rabaisser. Camille bénéficie d’un climat plus protecteur."
+          "explanation": "L’adulte interrompt les propos discriminatoires et rappelle le cadre à toute la classe. La remarque ne porte pas nécessairement sur l’aromantisme ou l’asexualité de Camille, mais l’intervention peut contribuer à un climat où sa parole sera respectée. Elle n’a pas à se définir publiquement pour bénéficier de ce cadre."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "Le recadrage limite la banalisation des remarques visant les corps, le sexe ou le genre. Lou n’est pas sommée de rendre son histoire personnelle publique."
+          "explanation": "L’adulte recadre une remarque homophobe ou transphobe sans désigner publiquement une personne. Lou peut bénéficier d’un cadre respectueux sans parler de sa variation intersexe. Ce recadrage ne vise pas explicitement les discriminations liées aux caractéristiques sexuées et ne garantit pas à lui seul leur disparition."
         },
         "P09": {
           "decision": "advance",
-          "explanation": "L’intervention affirme que les clichés et insultes visant les orientations plurisexuelles ne sont pas des opinions anodines. Inès peut rester discrète sans être laissée seule face au climat."
+          "explanation": "Le recadrage de propos homophobes ou transphobes peut contribuer à un climat plus respectueux pour Inès. Elle n’a pas à parler de sa bisexualité pour que l’adulte intervienne. Cette protection ne garantit pas la disparition de tous les clichés."
         }
       }
     },
@@ -590,39 +590,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "Le camarade protège la vie privée de Noé sans confirmer ni démentir sa transidentité. Il interrompt la discussion avant qu’elle ne devienne une rumeur."
+          "explanation": "Le camarade coupe court aux commentaires sur une personne absente. S’ils concernaient Noé, ce geste pourrait limiter la circulation d’informations sur sa transition. Il n’est pas nécessaire de confirmer ou de démentir une supposition pour respecter sa vie privée."
         },
         "P02": {
           "decision": "advance",
-          "explanation": "Jade n’est pas obligée de répondre à des suppositions sur son orientation. Un pair prend en charge l’arrêt de l’intrusion sans parler à sa place."
+          "explanation": "Jade choisit à qui parler de son orientation et de sa relation. Le camarade interrompt les commentaires sans demander à la personne absente de s’expliquer. Ce geste peut protéger Jade sans parler à sa place."
         },
         "P03": {
           "decision": "advance",
-          "explanation": "Le soutien empêche que la non-binarité de Sam devienne un sujet de curiosité collective. Il respecte son droit de choisir les personnes auxquelles iel en parle."
+          "explanation": "Les amis de Sam respectent déjà son identité. En interrompant cet échange sans demander d’explication, un camarade peut contribuer à protéger la vie privée de Sam. Iel reste libre de choisir à qui parler de sa non-binarité, même si d’autres commentaires peuvent survenir."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Le camarade met fin aux suppositions construites à partir des goûts ou de l’expression d’Arthur. Arthur n’a pas à prouver qu’il est hétérosexuel."
+          "explanation": "Les goûts d’Arthur peuvent susciter des suppositions sur son orientation. Le camarade montre qu’il est possible d’arrêter ce type de discussion sans chercher à vérifier ces suppositions. Arthur n’a pas à prouver son orientation."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "Les commentaires sur ses deux mères ou sur sa famille sont arrêtés sans que Sofia doive venir la défendre. Sa famille n’est pas transformée en sujet de discussion."
+          "explanation": "Le camarade interrompt les commentaires sur la famille ou l’identité d’une personne. Ce geste peut aussi protéger Sofia et ses deux mères, sans transformer sa famille en sujet de débat ni lui demander de venir la défendre."
         },
         "P06": {
           "decision": "advance",
-          "explanation": "Le soutien limite le risque qu’une supposition atteigne son équipe ou se transforme en outing. Mehdi conserve le contrôle de son dévoilement."
+          "explanation": "Mehdi n’a pas parlé de son orientation à ses coéquipiers. Interrompre les commentaires sans confirmer leur contenu peut limiter le risque qu’une information parvienne à son équipe. Il s’agit d’un soutien à son autodétermination, sans garantie de maîtrise de toute circulation de l’information."
         },
         "P07": {
           "decision": "advance",
-          "explanation": "Les commentaires sur son absence de couple ou sur sa sexualité sont interrompus. Camille n’a pas à se justifier ni à accepter des questions intrusives."
+          "explanation": "Camille accorde beaucoup d’importance à ses amitiés et ne souhaite pas former de couple. Le geste du camarade peut aussi arrêter des commentaires sur sa vie affective sans exiger d’elle qu’elle explique ce qu’elle ressent."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "Le camarade protège les informations corporelles ou médicales concernant Lou. Il refuse que sa curiosité devienne un droit sur son intimité."
+          "explanation": "Lou souhaite préserver la confidentialité de sa variation intersexe. Le camarade interrompt les commentaires sur la vie privée d’une personne absente. Si ces commentaires concernaient Lou, ce geste pourrait limiter leur diffusion sans confirmer ni démentir de supposition sur ses caractéristiques sexuées."
         },
         "P09": {
           "decision": "advance",
-          "explanation": "Le soutien empêche que sa bisexualité réelle ou supposée devienne une rumeur. Inès conserve le choix d’en parler ou non."
+          "explanation": "Une seule amie connaît la bisexualité d’Inès. Interrompre les commentaires sans les confirmer ni les démentir peut limiter le risque d’outing, c’est-à-dire de dévoilement non choisi d’une information vraie. Même une supposition erronée peut porter atteinte à sa vie privée. Inès reste libre de choisir à qui en parler."
         }
       }
     },
@@ -652,39 +652,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "stay",
-          "explanation": "Le retrait demandé signifie à Noé que toute visibilité LGBT doit rester discrète. Même si le badge ne révèle pas nécessairement sa transidentité, il ne peut pas exprimer librement son appartenance ou son soutien."
+          "explanation": "Noé porte un badge arc-en-ciel, mais la scène ne précise pas pourquoi. Il peut s’agir d’un signe de soutien ou d’appartenance, sans révéler sa transidentité. La demande de retrait limite ici l’expression de cette solidarité ; elle ne permet pas de conclure à une interdiction générale ni de trancher la qualification juridique."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Jade peut porter le badge comme expression de son orientation ou comme soutien. La demande lui indique que la visibilité lesbienne est acceptable seulement si elle reste invisible."
+          "explanation": "Jade porte un badge qui peut exprimer un soutien ou une appartenance. Il ne révèle pas nécessairement son orientation. La demande de retrait au motif qu’il serait militant pourrait lui signifier que cette visibilité est mal accueillie."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "Pour Sam, le badge peut être un signe de reconnaissance ou de sécurité. Son interdiction renforce l’idée que les identités LGBTI+ constituent une revendication déplacée."
+          "explanation": "Le badge de Sam peut être un signe de soutien ou de reconnaissance. L’adulte le qualifie de militant ou communautariste et demande son retrait. Cette demande pourrait donner à Sam le sentiment que les signes de solidarité avec les personnes LGBTI+ sont mal accueillis."
         },
         "P04": {
           "decision": "stay",
-          "explanation": "Arthur peut porter ce badge comme allié. Le lui interdire limite aussi la possibilité, pour les élèves non LGBT, de rendre leur soutien visible."
+          "explanation": "Arthur peut porter un badge arc-en-ciel pour soutenir d’autres personnes, sans que cela renseigne sur son orientation. La demande de retrait limite ici la possibilité de rendre cette solidarité visible. Elle peut toucher des élèves LGBTI+ comme leurs alliés."
         },
         "P05": {
           "decision": "stay",
-          "explanation": "Le badge peut représenter la famille de Sofia ou son soutien à ses deux mères. La demande de retrait traite cette réalité familiale comme une prise de position excessive."
+          "explanation": "Sofia vit avec ses deux mères. Son badge peut exprimer un soutien à sa famille, mais ce motif n’est pas précisé. La demande de retrait vise ce symbole, jugé militant ou communautariste par l’adulte. Sofia pourrait y lire un rejet de signes de solidarité avec les familles comme la sienne."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "Mehdi peut souhaiter rendre visible son orientation ou simplement identifier un espace de soutien. L’accusation de communautarisme lui impose la discrétion."
+          "explanation": "Mehdi porte un badge arc-en-ciel sans que cela révèle nécessairement son orientation à ses coéquipiers. L’adulte demande son retrait parce qu’il le juge militant ou communautariste. Cette injonction à la discrétion limite ici une forme de soutien visible, quel que soit le motif personnel du port du badge."
         },
         "P07": {
           "decision": "stay",
-          "explanation": "Le symbole peut inclure les personnes aromantiques et asexuelles dans un espace LGBTI+ plus large. Son retrait signifie que cette appartenance ne doit pas être visible."
+          "explanation": "Camille se définit comme aromantique et asexuelle. Un badge arc-en-ciel peut exprimer une solidarité plus large, sans indiquer son orientation. La demande de retrait limite cette forme de soutien visible, quel que soit le motif pour lequel elle le porte."
         },
         "P08": {
           "decision": "stay",
-          "explanation": "Lou peut porter le badge en tant que personne intersexe ou alliée. L’interdiction transforme un signe de soutien en comportement suspect."
+          "explanation": "Lou porte un badge arc-en-ciel, qui ne révèle pas ses caractéristiques sexuées. Il peut être un signe de solidarité, sans qu’elle ait à expliquer son histoire personnelle. La demande de retrait vise ce signe et limite sa visibilité."
         },
         "P09": {
           "decision": "stay",
-          "explanation": "Le badge peut permettre à Inès d’exprimer une appartenance qu’elle garde habituellement privée. La demande de retrait renforce l’invisibilité de sa bisexualité."
+          "explanation": "Inès choisit à qui parler de sa bisexualité. Porter un badge arc-en-ciel peut exprimer un soutien sans dévoiler cette information. La demande de retrait limite cette forme de visibilité, sans que le motif personnel du badge soit connu."
         }
       }
     },
@@ -838,39 +838,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "stay",
-          "explanation": "La voix, le corps ou les comportements de Noé peuvent être examinés pour tenter de deviner sa transidentité. Cette surveillance crée une forte vigilance sur sa manière d’être."
+          "explanation": "Les élèves cherchent à déduire une identité à partir de la voix, des vêtements, des amis ou des activités. Ces éléments ne permettent pas de connaître le genre d’une personne. Cette surveillance de la conformité, c’est-à-dire la recherche de signes censés révéler qui correspond aux normes, pourrait attirer l’attention sur la transition de Noé, qu’il souhaite garder privée."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Les élèves peuvent interpréter les vêtements ou les amitiés de Jade pour lui assigner une orientation. Elle perd le contrôle du moment où elle souhaite en parler."
+          "explanation": "Jade choisit à qui parler de sa relation avec une fille. Des élèves pourraient interpréter ses vêtements ou ses amitiés comme de prétendus indices d’orientation. Cette surveillance pourrait fragiliser son choix de confidentialité, sans qu’un dévoilement soit établi."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "L’expression de genre de Sam risque d’être transformée en indice à analyser. Iel devient un objet de curiosité plutôt qu’une personne dont la parole suffit."
+          "explanation": "Les élèves utilisent la voix, les vêtements ou les activités pour attribuer une identité à quelqu’un. Sam pourrait être confronté·e à cette assignation identitaire, c’est-à-dire à une identité définie par les autres. Iel choisit les mots qui décrivent son genre ; rien ne permet de le déduire de son apparence."
         },
         "P04": {
           "decision": "stay",
-          "explanation": "Le théâtre, la danse ou le vernis d’Arthur peuvent être utilisés comme preuves supposées de son homosexualité. Même fausse, l’assignation l’oblige à se positionner."
+          "explanation": "Arthur pratique la danse et le théâtre et porte parfois du vernis. Les élèves pourraient utiliser ces goûts comme de prétendus indices d’homosexualité. Arthur se définit comme hétérosexuel, mais quelle que soit son orientation, il n’a pas à répondre à ce jeu de suppositions."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "L’orientation et l’identité de Sofia ne sont pas particulièrement mises en doute à partir de son profil. Sa famille pourrait faire l’objet de commentaires, mais ce n’est pas le mécanisme central de cette carte."
+          "explanation": "Sofia vit avec ses deux mères. La fiche ne décrit pas de difficulté particulière de surveillance de sa propre orientation ou identité à partir de ses activités. La simulation ne retient pas cet obstacle spécifique ; sa famille ne permet pas de déduire son orientation."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "Les coéquipiers de Mehdi peuvent chercher des signes pour confirmer une supposition. Cette surveillance rend plus difficile le contrôle de son coming out."
+          "explanation": "Mehdi n’a pas parlé de son orientation à son équipe. Si des élèves cherchent à deviner celle-ci à partir de ses comportements, il pourrait craindre que des suppositions arrivent jusqu’à ses coéquipiers. Ses goûts et ses amitiés ne constituent pas des preuves ; ce sont les stéréotypes qui nourrissent ce jeu."
         },
         "P07": {
           "decision": "advance",
-          "explanation": "L’absence de couple pourrait susciter des suppositions, mais le profil de Camille ne la place pas directement dans la scène décrite, centrée sur les stéréotypes gays, lesbiens ou trans."
+          "explanation": "La scène vise la recherche de signes supposés d’homosexualité ou de transidentité. La fiche de Camille ne décrit pas de surveillance particulière de ce type. La simulation ne retient pas cet obstacle, même si son absence de couple pourrait aussi donner lieu à des suppositions injustifiées."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "L’intersexuation de Lou n’est pas visible et ne peut pas être déduite de ses goûts ou de ses fréquentations. Elle n’est pas directement freinée par cette scène."
+          "explanation": "Lou souhaite préserver la confidentialité de sa variation intersexe. Les vêtements, la voix ou les fréquentations ne permettent pas de déduire ses caractéristiques sexuées. La simulation ne retient pas d’obstacle spécifique supplémentaire ici, sans exclure qu’elle puisse être visée par une supposition erronée."
         },
         "P09": {
           "decision": "stay",
-          "explanation": "La relation actuelle d’Inès avec un garçon peut conduire à nier sa bisexualité, tandis que d’autres signes peuvent être utilisés pour la soupçonner. Dans les deux cas, son orientation est définie par les autres."
+          "explanation": "Inès est en couple avec un garçon et se définit comme bisexuelle. Sa relation ne permet pas de conclure qu’elle est hétérosexuelle ; d’autres indices ne permettent pas non plus de déterminer son orientation. Ce jeu pourrait renforcer les suppositions auxquelles elle est déjà confrontée."
         }
       }
     },
@@ -962,27 +962,27 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "stay",
-          "explanation": "Une insulte homophobe ou transphobe peut viser Noé pour contester son genre ou sa masculinité. L’absence de réaction des témoins renforce son isolement."
+          "explanation": "Un élève est directement insulté en raison d’une orientation ou d’une identité réelle ou supposée. Noé n’est pas nécessairement la personne visée. Cette agression peut néanmoins lui rappeler la pression liée aux normes de genre et de masculinité ; le silence des témoins peut rendre plus incertaine la recherche de soutien."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Le terme « gouine » peut la viser directement ou lui rappeler qu’une révélation de son orientation l’exposerait. Le silence du groupe rend l’espace moins sûr."
+          "explanation": "Jade choisit à qui parler de son orientation et de sa relation. Une insulte lesbophobe, comme celle citée dans le récit, pourrait renforcer sa crainte de moqueries si elle en parle. Le silence des témoins peut renforcer ce risque perçu, sans effacer le soutien de ses proches."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "Sam peut être visé·e par une insulte transphobe ou homophobe liée à son expression de genre. L’absence de soutien banalise l’agression."
+          "explanation": "Sam se définit comme non binaire. Les insultes visant une orientation ou un genre réel ou supposé peuvent servir à sanctionner les personnes qui ne correspondent pas aux attentes d’autrui. Face au silence des témoins, Sam pourrait se demander si iel bénéficierait d’un soutien en cas d’agression."
         },
         "P04": {
           "decision": "stay",
-          "explanation": "Arthur peut être insulté à partir de son vernis, de la danse ou du théâtre, même s’il est hétérosexuel. L’insulte sert à sanctionner une masculinité jugée insuffisante."
+          "explanation": "Arthur pratique la danse et porte parfois du vernis. Une insulte homophobe pourrait servir à sanctionner ces façons de s’exprimer, même si Arthur se définit comme hétérosexuel. C’est une forme de police de la masculinité : certaines personnes cherchent à imposer leur idée de ce que doit être un garçon."
         },
         "P05": {
           "decision": "stay",
-          "explanation": "Une insulte homophobe peut viser Sofia à travers ses deux mères ou être utilisée pour dévaloriser sa famille. Le silence des témoins lui indique qu’elle devra se défendre seule."
+          "explanation": "Sofia vit avec ses deux mères. Les insultes homophobes peuvent aussi atteindre des personnes à travers leur famille. Le silence des témoins pourrait lui faire douter qu’ils interviendraient si sa famille était visée ; elle n’a pas à assurer seule cette défense."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "Mehdi peut être directement visé en raison de son orientation réelle ou supposée. Le fait que personne ne réagisse augmente le risque de répétition."
+          "explanation": "Mehdi connaît la banalisation des insultes homophobes dans le sport et choisit à qui parler de son orientation. Entendre une insulte sans réaction des témoins pourrait renforcer sa prudence. Ses parents et ses amis proches le soutiennent ; il peut chercher de l’aide sans devoir se dévoiler publiquement."
         },
         "P07": {
           "decision": "advance",
@@ -994,7 +994,7 @@
         },
         "P09": {
           "decision": "stay",
-          "explanation": "Inès peut être visée par une insulte lesbophobe en raison de sa bisexualité réelle ou supposée. La violence peut aussi s’accompagner de sexualisation ou de rumeurs."
+          "explanation": "Inès se définit comme bisexuelle et seule une amie proche le sait. Une insulte lesbophobe peut aussi toucher des personnes bisexuelles, directement ou par le climat qu’elle crée. Le silence des témoins pourrait rendre plus difficile le choix d’en parler, sans que la scène impose une réaction à Inès."
         }
       }
     }

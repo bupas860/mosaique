@@ -47,6 +47,13 @@ for(const key of ["V02/P01", "V02/P02", "V02/P03", "V02/P04", "V02/P05", "V02/P0
  const other=Object.keys(scene.feedbacksByCharacter).find(id=>id!==cid);
  cases.push(["discovery",sid,cid,other,cases.length%2===0?390:1440]);
 }
+// Lot de rapprochement V09/V10/V11/V14/V16, sans arbitrages.
+for(const key of ["V09/P01", "V09/P02", "V09/P03", "V09/P04", "V09/P05", "V09/P06", "V09/P07", "V09/P08", "V09/P09", "V10/P01", "V10/P02", "V10/P03", "V10/P04", "V10/P05", "V10/P06", "V10/P07", "V10/P08", "V10/P09", "V11/P01", "V11/P02", "V11/P03", "V11/P04", "V11/P05", "V11/P06", "V11/P07", "V11/P08", "V11/P09", "V14/P01", "V14/P02", "V14/P03", "V14/P04", "V14/P05", "V14/P06", "V14/P07", "V14/P08", "V14/P09", "V16/P01", "V16/P02", "V16/P03", "V16/P04", "V16/P05", "V16/P06", "V16/P09"]){
+ const [sid,cid]=key.split("/");
+ const scene=scenes[sid];
+ const other=Object.keys(scene.feedbacksByCharacter).find(id=>id!==cid);
+ cases.push(["discovery",sid,cid,other,cases.length%2===0?390:1440]);
+}
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
  const start=Number(process.env.FEEDBACK_CASE_START || 0);
