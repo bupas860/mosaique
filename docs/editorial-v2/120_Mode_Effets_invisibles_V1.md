@@ -585,15 +585,15 @@ Elles ne sont jamais présentes dans une histoire ordinaire portant sur un autre
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | avance | Il est hétérosexuel et rien dans son profil ne permet de conclure que sa future famille serait homoparentale. La carte ne crée pas pour lui un obstacle direct. |
-| P02 — Jade | reste | Toute relation durable entre femmes est présentée comme un problème de société avant d’être une vie de famille possible. Elle ne peut pas se projeter dans une famille ordinaire. |
-| P03 — Sam | reste | Sa pansexualité peut l’amener à construire une famille qui ne correspond pas au modèle hétérosexuel. Les supports lui indiquent que cette famille devra toujours se justifier. |
-| P04 — Arthur | avance | Le modèle familial hétérosexuel correspondant à son orientation est présenté comme ordinaire. La problématisation ne pèse pas directement sur son avenir. |
-| P05 — Sofia | reste | Sa propre famille n’apparaît que lorsqu’il faut l’expliquer, la défendre ou discuter de ses effets. Elle entend qu’elle n’est jamais simplement une famille comme les autres. |
-| P06 — Mehdi | reste | Une éventuelle famille avec un homme n’est montrée que comme une question juridique ou sociale. Il ne rencontre aucun modèle de vie familiale ordinaire auquel se projeter. |
-| P07 — Camille | avance | Elle ne souhaite pas former de couple et ne se projette pas dans une famille conjugale. La carte ne crée pas pour elle l’obstacle spécifique décrit. |
-| P08 — Lou | avance | Son intersexuation ne détermine ni son orientation ni son projet familial. Aucun obstacle direct n’est retenu dans cette représentation des familles homoparentales. |
-| P09 — Inès | reste | Si elle construit un jour une famille avec une femme, les supports lui indiquent que celle-ci sera toujours traitée comme une question à débattre plutôt que comme une réalité ordinaire. |
+| P01 — Noé | avance | Noé se définit comme hétérosexuel. Sa fiche ne précise pas son projet familial, et son orientation ne suffit pas à le prévoir. Le modèle ne retient pas ici de difficulté personnelle supplémentaire, sans que cela rende ces représentations satisfaisantes. |
+| P02 — Jade | reste | Jade est en couple avec une fille. Les supports ne montrent les familles avec deux mères que comme des sujets de débat. Cette problématisation, le fait de présenter systématiquement une famille comme un problème, pourrait limiter les exemples de vie ordinaire dans lesquels elle se reconnaît. |
+| P03 — Sam | reste | La fiche de Sam indique une orientation pansexuelle. Cela ne permet pas de prévoir son projet familial. Les supports pourraient néanmoins donner à Sam l’impression que certaines formes de famille doivent toujours être justifiées. |
+| P04 — Arthur | avance | La fiche d’Arthur ne décrit pas de projet familial précis. Le modèle ne retient pas pour lui de difficulté supplémentaire dans ce récit ; cela n’implique pas que sa future famille puisse être déduite de son orientation. |
+| P05 — Sofia | reste | Sofia vit avec ses deux mères. Or les supports ne présentent les familles comme la sienne que lorsqu’il faut les expliquer ou discuter de leurs difficultés. Elle pourrait ne pas y retrouver la vie ordinaire et protectrice qu’elle connaît chez elle. |
+| P06 — Mehdi | reste | Mehdi fréquente un garçon. Si un jour il envisage une famille avec un homme, ces supports ne lui proposent aucun exemple de vie familiale ordinaire. Cela pourrait limiter les représentations positives dont il dispose, sans préjuger de ses projets. |
+| P07 — Camille | avance | Camille ne souhaite pas former de couple dans sa fiche actuelle. Le modèle ne retient pas ici de difficulté supplémentaire liée à la représentation des couples avec enfants. Cela ne permet pas de déduire ses projets familiaux ni d’exclure d’autres formes de liens. |
+| P08 — Lou | avance | La variation intersexe de Lou ne détermine ni son orientation ni ses projets familiaux. Le récit ne fournit pas d’élément permettant de retenir pour elle un obstacle personnel supplémentaire dans cette simulation. |
+| P09 — Inès | reste | Inès est actuellement en couple avec un garçon et se reconnaît dans la bisexualité selon sa fiche. Si elle envisage un jour une famille avec une femme, elle pourrait manquer de représentations ordinaires de ces familles. Son orientation ne détermine pas ses futurs choix. |
 
 ---
 

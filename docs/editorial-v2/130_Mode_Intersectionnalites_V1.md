@@ -220,14 +220,14 @@ Plusieurs adultes supposent que celle-ci est son accompagnatrice. Ils lui adress
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | avance | Alex avance. Elle utilise un fauteuil, mais aucune relation avec une fille n’est indiquée dans son profil. Le jeu ne doit pas lui attribuer la situation affective nécessaire à cette intersection. |
-| XP02 — Maya | reste | Maya reste sur place. Sa petite amie est transformée en accompagnatrice et les adultes lui parlent à la place de Maya. Le validisme efface à la fois son autonomie et la réalité de leur couple. |
-| XP03 — Yanis | avance | Yanis avance. Il peut être concerné par l’invisibilisation d’une relation homosexuelle, mais il n’utilise pas de fauteuil et ne subit pas ici l’infantilisation qui structure la scène. |
-| XP04 — Charlie | avance | Charlie avance. Son profil ne comporte ni fauteuil ni relation lesbienne. Cette intersection ne produit donc pas d’effet spécifique pour iel. |
-| XP05 — Jade | avance | Jade avance. Elle est lesbienne, mais n’utilise pas de fauteuil. Sa relation ne serait pas rendue invisible par l’assimilation de sa partenaire à une accompagnatrice. |
-| XP06 — Sofia | avance | Sofia avance. La scène ne concerne ni sa situation familiale ni une relation affective qui lui serait attribuée. |
-| XP07 — Lou | avance | Lou avance. Son intersexuation et son aménagement médical ne correspondent pas à l’infantilisation liée au fauteuil décrite ici. |
-| XP08 — Noé | avance | Noé avance. Sa transidentité n’intervient pas dans cette confusion entre partenaire et accompagnatrice. |
+| XP01 — Alex | avance | Alex utilise un fauteuil. La situation pourrait aussi conduire des adultes à parler à sa place. Sa fiche ne précise pas qu’elle a une petite amie : la décision proposée isole ici le croisement entre validisme et effacement d’une relation entre filles. C’est une limite à discuter. |
+| XP02 — Maya | reste | Maya arrive avec sa petite amie, mais les adultes parlent à cette dernière à sa place. Le validisme, ici le fait de la traiter comme moins autonome en raison de son handicap, se combine ici avec l’invisibilisation de son couple : leur relation n’est pas reconnue. |
+| XP03 — Yanis | avance | Une relation entre garçons peut aussi être ignorée. La scène repose cependant sur le fait de confondre la partenaire d’une personne en fauteuil avec une accompagnatrice. Ce croisement précis n’est pas établi pour Yanis. |
+| XP04 — Charlie | avance | Les adultes pourraient sous-estimer l’autonomie de Charlie dans d’autres situations. Sa fiche ne décrit ni besoin de fauteuil ni relation correspondant à celle de ce récit. Le modèle ne retient pas ici cette combinaison. |
+| XP05 — Jade | avance | La fiche de Jade indique une relation avec une fille. Celle-ci pourrait être invisibilisée dans d’autres circonstances, mais le récit repose sur une confusion liée à l’usage du fauteuil, qui n’est pas indiqué dans sa fiche. |
+| XP06 — Sofia | avance | Cette scène concerne le couple d’une élève et non la reconnaissance des parents. Rien dans la fiche de Sofia ne permet de lui attribuer cette situation affective ou ce besoin d’accompagnement. |
+| XP07 — Lou | avance | Les adultes pourraient aussi sous-estimer l’autonomie de Lou dans un autre contexte médical. La scène étudiée repose cependant sur une relation amoureuse confondue avec un accompagnement lié au fauteuil ; ce croisement n’est pas établi pour elle. |
+| XP08 — Noé | avance | Ce récit ne porte pas sur le prénom ou les documents administratifs de Noé. Sa fiche ne précise pas de situation de couple ou de besoin d’accompagnement correspondant à cette scène. |
 
 ---
 
@@ -257,14 +257,14 @@ Lorsqu’un élève gay racisé parle de son orientation à un adulte du lycée,
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | avance | Alex avance. L’adulte ne projette pas ici de stéréotype culturel ou religieux sur sa famille. Sa transidentité et son handicap relèvent d’autres intersections. |
-| XP02 — Maya | avance | Maya avance. La scène ne repose pas sur son handicap ni sur sa relation lesbienne, mais sur une supposition racialisée concernant la famille d’un garçon gay. |
-| XP03 — Yanis | reste | Yanis reste sur place. Sa famille le soutient, mais l’adulte l’imagine hostile en raison de son origine et de sa religion. Le conseil efface donc sa réalité et peut l’isoler de ses soutiens effectifs. |
-| XP04 — Charlie | avance | Charlie avance. L’adulte ne disqualifie pas ici sa parole en raison de l’autisme et ne projette pas sur sa famille le stéréotype décrit. |
-| XP05 — Jade | avance | Jade avance dans cette carte précise. Elle est racisée et lesbienne, mais son profil ne comporte pas l’appartenance religieuse ou familiale à laquelle l’adulte attribue automatiquement une hostilité. |
-| XP06 — Sofia | avance | Sofia avance. La scène ne concerne pas la reconnaissance de ses deux mères ni la racialisation de l’une d’elles. |
-| XP07 — Lou | avance | Lou avance. Son histoire médicale et son intersexuation ne sont pas mobilisées par cette supposition culturelle sur la famille. |
-| XP08 — Noé | avance | Noé avance. L’adulte ne fonde pas ici son conseil sur la ruralité, l’internat ou sa transidentité. |
+| XP01 — Alex | avance | La fiche d’Alex indique que sa famille la soutient. Un conseil fondé sur un stéréotype familial pourrait également lui nuire, mais le récit étudie un préjugé culturel et religieux précis qui n’est pas établi dans son profil. |
+| XP02 — Maya | avance | Cette situation étudie un conseil fondé sur des suppositions concernant l’origine et la religion d’un élève. La fiche de Maya ne décrit pas cette combinaison ; cela n’exclut pas d’autres préjugés à son égard. |
+| XP03 — Yanis | reste | La famille de Yanis connaît son orientation et le soutient. L’adulte suppose pourtant une réaction hostile à partir de son origine et de sa religion. Ce stéréotype, une idée toute faite sur un groupe, peut l’éloigner de soutiens qui existent réellement. Il serait préférable de l’écouter. |
+| XP04 — Charlie | avance | Dans cette scène, l’adulte suppose une réaction familiale à partir de l’origine et de la religion. La fiche de Charlie ne permet pas de lui attribuer cette situation particulière ; sa parole pourrait être disqualifiée autrement. |
+| XP05 — Jade | avance | Jade pourrait également être confrontée à des stéréotypes raciaux sur sa famille. La simulation cible ici un conseil associant origine, pratique religieuse et orientation, combinaison qui n’est pas précisée dans sa fiche. Cette décision n’écarte pas d’autres lectures. |
+| XP06 — Sofia | avance | La reconnaissance des deux mères de Sofia peut soulever d’autres préjugés. Le récit étudie le conseil donné à un élève au sujet de sa propre orientation et de sa famille ; cette situation n’est pas établie pour Sofia. |
+| XP07 — Lou | avance | La scène ne porte pas sur l’histoire corporelle de Lou. Sa fiche ne fournit pas les éléments familiaux ou religieux sur lesquels repose ici le préjugé. |
+| XP08 — Noé | avance | La famille et l’internat sont des contextes importants pour Noé. Ce récit étudie toutefois un conseil fondé sur des suppositions liées à l’origine et à la religion ; cette combinaison n’est pas indiquée dans sa fiche. |
 
 ---
 
@@ -293,14 +293,14 @@ Lorsqu’une personne non binaire et autiste indique son prénom, son pronom et 
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | avance | Alex avance. Sa transidentité pourrait être remise en cause par d’autres préjugés, mais elle n’est pas autiste et son identité n’est pas expliquée ici par un diagnostic. |
-| XP02 — Maya | avance | Maya avance. Le validisme qu’elle peut rencontrer est lié à son fauteuil, pas à une disqualification de son identité de genre par l’autisme. |
-| XP03 — Yanis | avance | Yanis avance. Son orientation et sa religion ne sont pas concernées par cette remise en cause de l’autodétermination d’une personne non binaire autiste. |
-| XP04 — Charlie | reste | Charlie reste sur place. Son autisme est utilisé pour nier sa capacité à connaître et exprimer son genre. L’adulte remplace sa parole par une explication diagnostique. |
-| XP05 — Jade | avance | Jade avance. La scène ne met pas en jeu la racialisation, la lesbianité ou son expression de genre. |
-| XP06 — Sofia | avance | Sofia avance. Sa configuration familiale n’est pas concernée par la disqualification validiste décrite. |
-| XP07 — Lou | avance | Lou avance. Son histoire médicale ne doit pas conduire à confondre intersexuation et autisme ; cette intersection ne correspond pas à son profil. |
-| XP08 — Noé | avance | Noé avance. Il est trans, mais n’est pas autiste : l’adulte ne peut donc pas attribuer son identité au mécanisme diagnostique décrit dans cette carte. |
+| XP01 — Alex | avance | L’identité d’Alex pourrait être contestée à partir d’autres préjugés. Sa fiche ne mentionne pas d’autisme. Le récit isole ici l’utilisation de l’autisme pour mettre en doute l’autodétermination. |
+| XP02 — Maya | avance | Maya utilise un fauteuil et pourrait subir du validisme, c’est-à-dire des traitements inégaux liés au handicap. La scène cible une forme particulière de validisme : attribuer une identité de genre à l’autisme. Ce croisement n’est pas établi pour Maya. |
+| XP03 — Yanis | avance | La fiche de Yanis ne décrit pas une identité non binaire associée à un diagnostic d’autisme. Le mécanisme précis de cette scène n’est donc pas retenu pour lui. |
+| XP04 — Charlie | reste | Charlie exprime clairement son identité et utilise le pronom « iel ». L’adulte attribue cette parole à l’autisme au lieu de l’écouter. Cette disqualification validiste met en doute sa capacité à se définir : c’est une atteinte à son autodétermination. |
+| XP05 — Jade | avance | La fiche de Jade ne décrit pas le croisement étudié ici. Son expression de genre pourrait susciter d’autres préjugés, sans que cela autorise à lui attribuer un diagnostic. |
+| XP06 — Sofia | avance | Le récit porte sur la remise en question de l’identité de genre d’une personne à partir de son autisme. La situation familiale de Sofia n’est pas le mécanisme étudié. |
+| XP07 — Lou | avance | L’histoire médicale de Lou pourrait aussi être utilisée à tort pour contester sa parole. Toutefois, la fiche ne mentionne pas d’autisme ni la combinaison décrite par cette scène. |
+| XP08 — Noé | avance | Noé utilise un prénom d’usage et souhaite que sa vie privée soit respectée. Il pourrait être confronté à d’autres mises en doute de son identité. Sa fiche ne mentionne pas d’autisme : la décision isole ce mécanisme précis. |
 
 ---
 
@@ -330,14 +330,14 @@ Son intervention est immédiatement décrite comme agressive, provocatrice et in
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | avance | Alex avance. Elle peut subir transphobie et validisme, mais son profil ne comporte pas la racialisation et l’expression de genre masculine qui transforment ici la perception de la fermeté. |
-| XP02 — Maya | avance | Maya avance. Elle est lesbienne et handicapée, mais la scène porte sur la lecture racialisée et genrée de l’attitude d’une fille noire perçue comme masculine. |
-| XP03 — Yanis | avance | Yanis avance. Il peut subir des stéréotypes raciaux, mais il n’est pas une fille lesbienne dont la fermeté est sanctionnée à travers ces attentes de féminité. |
-| XP04 — Charlie | avance | Charlie avance. Iel peut être jugé·e à travers son genre ou son autisme, mais pas selon l’intersection précise décrite ici. |
-| XP05 — Jade | reste | Jade reste sur place. Sa réponse ferme est lue à travers des stéréotypes racistes, sexistes et lesbophobes. Elle risque d’être sanctionnée moins pour ses mots que pour la personne que les adultes imaginent voir. |
-| XP06 — Sofia | avance | Sofia avance. La racialisation de sa mère peut affecter sa famille, mais Sofia n’a pas le profil personnel décrit dans cette scène. |
-| XP07 — Lou | avance | Lou avance. Son intersexuation et sa confidentialité médicale ne sont pas mobilisées par cette interprétation de l’agressivité. |
-| XP08 — Noé | avance | Noé avance. La scène ne repose pas sur sa transidentité, sa ruralité ou sa dépendance à l’internat. |
+| XP01 — Alex | avance | Alex pourrait également être jugée sur son apparence ou sa façon de répondre. Le récit étudie toutefois la combinaison de stéréotypes visant une fille noire dont l’expression de genre est perçue comme masculine. Ce profil précis n’est pas celui décrit pour Alex. |
+| XP02 — Maya | avance | La fiche de Maya indique une relation avec une fille. Elle pourrait subir des attentes sexistes ou lesbophobes, mais le récit cible leur combinaison avec des stéréotypes racistes précis qui ne sont pas établis dans sa fiche. |
+| XP03 — Yanis | avance | Yanis pourrait lui aussi rencontrer des stéréotypes racistes. Le récit porte ici sur leur combinaison avec des attentes de féminité et des préjugés lesbophobes ; le modèle isole cette combinaison. |
+| XP04 — Charlie | avance | La parole de Charlie pourrait être jugée à partir de préjugés concernant son genre ou l’autisme. Le récit décrit une combinaison différente, que sa fiche ne permet pas de lui attribuer. |
+| XP05 — Jade | reste | Jade demande que les remarques cessent. Sa fermeté est qualifiée d’agressivité : des stéréotypes racistes, sexistes et lesbophobes peuvent se combiner dans ce jugement. C’est une lecture intersectionnelle : on examine comment ces préjugés agissent ensemble, sans réduire Jade à son apparence. |
+| XP06 — Sofia | avance | Sofia peut être touchée par le racisme visant sa mère. Cela ne permet pas de lui attribuer automatiquement le même vécu que Jade. La décision proposée concerne le profil décrit dans le récit. |
+| XP07 — Lou | avance | La fiche de Lou ne décrit pas le croisement de préjugés étudié ici. Cela ne signifie pas que sa parole ou sa fermeté seraient toujours accueillies sans jugement. |
+| XP08 — Noé | avance | Noé pourrait être jugé à partir d’attentes liées à la masculinité. Le récit porte toutefois sur un croisement différent de stéréotypes racistes, sexistes et lesbophobes. |
 
 ---
 
@@ -367,14 +367,14 @@ L’une est immédiatement accueillie comme sa mère. L’autre, qui est noire, 
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | avance | Alex avance. La scène ne concerne ni sa famille ni l’articulation entre homoparentalité et racialisation d’une mère. |
-| XP02 — Maya | avance | Maya avance. Son propre couple lesbien n’est pas ici confondu avec un lien d’aide ; la situation porte sur la reconnaissance des parents d’une élève. |
-| XP03 — Yanis | avance | Yanis avance. Les stéréotypes visant sa famille sont différents de la non-reconnaissance d’une mère noire dans un couple de femmes. |
-| XP04 — Charlie | avance | Charlie avance. Sa non-binarité et son autisme n’interviennent pas dans cette reconnaissance inégale des deux parents. |
-| XP05 — Jade | avance | Jade avance. Elle est noire et lesbienne, mais la carte concerne une enfant dont l’une des deux mères est racisée. Le jeu ne doit pas lui inventer cette configuration familiale. |
-| XP06 — Sofia | reste | Sofia reste sur place. L’une de ses mères est reconnue comme parent, tandis que l’autre est renvoyée à un rôle extérieur. Sa famille est donc reconnue de manière inégale à l’intersection de l’homoparentalité et de la racialisation. |
-| XP07 — Lou | avance | Lou avance. Son histoire corporelle et médicale ne sont pas concernées par la reconnaissance des responsables familiaux. |
-| XP08 — Noé | avance | Noé avance. La situation ne met pas en jeu son identité, son internat ou ses documents administratifs. |
+| XP01 — Alex | avance | La fiche d’Alex ne décrit pas une famille composée de deux mères dont l’une est noire. Le récit examine la reconnaissance inégale des parents dans cette configuration précise. |
+| XP02 — Maya | avance | La relation de Maya pourrait être mal reconnue dans d’autres scènes. Ici, il s’agit des adultes accueillis comme parents d’une élève, et non de sa propre relation amoureuse. |
+| XP03 — Yanis | avance | Yanis pourrait rencontrer des stéréotypes concernant sa famille. Le récit porte cependant sur la reconnaissance inégale de deux mères ; sa fiche ne décrit pas cette configuration. |
+| XP04 — Charlie | avance | La fiche de Charlie ne précise pas la configuration familiale décrite. Le mécanisme de cette scène n’est donc pas retenu pour iel. |
+| XP05 — Jade | avance | La fiche de Jade indique qu’elle est noire et qu’elle a une relation avec une fille. Ces informations ne permettent pas de déduire qu’elle vit avec deux mères. |
+| XP06 — Sofia | reste | Sofia vit avec deux mères. L’une est reconnue comme parent, l’autre non. La racialisation des rôles familiaux, c’est-à-dire le fait d’attribuer un rôle à quelqu’un à partir de sa couleur de peau ou d’une origine qu’on lui suppose, se combine ici avec la reconnaissance inégale d’une famille homoparentale. |
+| XP07 — Lou | avance | Le récit concerne la reconnaissance de deux parents dans un cadre scolaire. Il ne mobilise pas l’histoire médicale de Lou et sa fiche ne décrit pas cette famille. |
+| XP08 — Noé | avance | Cette scène concerne l’accueil des deux mères d’une élève. Les difficultés de Noé liées à ses documents ou à l’internat ne constituent pas le mécanisme étudié ici. |
 
 ---
 
@@ -404,14 +404,14 @@ Le document mentionne la variation intersexe de l’élève, alors que cette inf
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | avance | Alex avance dans cette carte précise. Elle peut avoir besoin d’aménagements, mais le document ne révèle pas ici une variation intersexe qui lui serait attribuée. |
-| XP02 — Maya | avance | Maya avance. Son handicap peut donner lieu à des dossiers médicaux, mais la scène repose sur la circulation inutile d’une information d’intersexuation absente de son profil. |
-| XP03 — Yanis | avance | Yanis avance. Son orientation, son origine et sa religion ne sont pas révélées par ce document médical. |
-| XP04 — Charlie | avance | Charlie avance. Son autisme peut être connu de certains professionnels, mais la carte décrit une information intersexe transmise sans nécessité. |
-| XP05 — Jade | avance | Jade avance. La scène ne concerne ni sa racialisation, ni sa lesbianité, ni son expression de genre. |
-| XP06 — Sofia | avance | Sofia avance. La composition de sa famille n’apparaît pas dans le document médical décrit. |
-| XP07 — Lou | reste | Lou reste sur place. Son intersexuation devient une information scolaire partagée alors qu’elle n’est pas nécessaire à l’aménagement. Elle perd le contrôle d’une donnée intime à cause de la procédure médicale. |
-| XP08 — Noé | avance | Noé avance. Ses documents administratifs peuvent révéler sa transition, mais cette carte porte sur une information intersexe incluse dans un dossier médical. |
+| XP01 — Alex | avance | Alex peut avoir besoin d’aménagements. La circulation d’informations médicales inutiles pourrait aussi lui nuire, mais le récit porte sur une variation intersexe que sa fiche ne mentionne pas. |
+| XP02 — Maya | avance | Les informations médicales de Maya devraient également rester confidentielles. La scène isole cependant la révélation d’une variation intersexe, qui n’est pas indiquée dans sa fiche. |
+| XP03 — Yanis | avance | Le document décrit ne révèle pas l’orientation, l’origine ou la religion de Yanis. Le modèle ne retient pas pour lui la difficulté précise de cette scène. |
+| XP04 — Charlie | avance | Des informations sur l’autisme de Charlie pourraient également circuler de façon inadaptée. Le récit porte ici sur une variation intersexe que sa fiche ne mentionne pas ; cette limite du modèle peut être discutée. |
+| XP05 — Jade | avance | Le récit ne décrit pas de donnée intime concernant Jade. Sa fiche ne mentionne pas la caractéristique médicale révélée dans ce document. |
+| XP06 — Sofia | avance | La composition de la famille de Sofia n’est pas l’information transmise dans ce récit. Aucun obstacle supplémentaire lié au document n’est retenu pour elle dans cette simulation. |
+| XP07 — Lou | reste | Lou souhaite limiter la circulation des informations sur son corps. Le document révèle sa variation intersexe alors que cette donnée n’est pas utile à l’aménagement. Cette atteinte à la confidentialité pourrait lui faire perdre la maîtrise de qui connaît cette information. |
+| XP08 — Noé | avance | Les documents administratifs de Noé pourraient aussi révéler une information personnelle. Le récit isole ici une donnée concernant une variation intersexe, qui n’est pas mentionnée dans sa fiche. |
 
 ---
 
@@ -441,14 +441,14 @@ Les chambres sont réparties entre filles et garçons à partir du sexe administ
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | avance | Alex avance. Elle est trans, mais son profil ne la rend pas dépendante de l’internat ni d’un éloignement rural. Le conflit décrit n’est donc pas établi pour elle. |
-| XP02 — Maya | avance | Maya avance. Son fauteuil peut compliquer certains séjours, mais elle n’est pas dépendante d’un internat genré en raison de la ruralité. |
-| XP03 — Yanis | avance | Yanis avance. La scène ne concerne ni son orientation, ni sa religion, ni sa famille. |
-| XP04 — Charlie | avance | Charlie avance. L’organisation binaire peut concerner Charlie dans d’autres scènes, mais son profil n’indique pas qu’iel dépend d’un internat éloigné. |
-| XP05 — Jade | avance | Jade avance. Sa racialisation, son orientation et son expression de genre ne créent pas ici la dépendance géographique décrite. |
-| XP06 — Sofia | avance | Sofia avance. Sa famille n’est pas concernée par la répartition de l’internat. |
-| XP07 — Lou | avance | Lou avance. Son aménagement médical et son intersexuation ne la rendent pas dépendante de l’internat dans son profil actuel. |
-| XP08 — Noé | reste | Noé reste sur place. L’internat est indispensable à sa scolarité, mais sa répartition repose sur un sexe administratif qui ne correspond pas à son identité. La ruralité supprime l’option de rentrer chez lui. |
+| XP01 — Alex | avance | Les documents administratifs d’Alex peuvent créer un conflit dans une organisation entre filles et garçons. Sa fiche ne précise pas qu’elle dépend d’un internat éloigné. Le modèle retient ici le croisement avec cette contrainte géographique. |
+| XP02 — Maya | avance | Les séjours scolaires de Maya peuvent poser des questions d’accessibilité. Sa fiche ne précise pas de dépendance à un internat éloigné ni le conflit de répartition décrit ici. |
+| XP03 — Yanis | avance | La fiche de Yanis ne décrit pas de dépendance à l’internat ni de décalage entre son identité et les documents utilisés pour répartir les chambres. Ce croisement précis n’est pas retenu. |
+| XP04 — Charlie | avance | Une répartition binaire peut poser problème à Charlie. La fiche ne précise pas qu’iel dépend d’un internat éloigné. L’absence d’obstacle proposée ici tient à cette limite du scénario. |
+| XP05 — Jade | avance | Le récit combine une répartition administrative des chambres et l’impossibilité de rentrer chez soi. Cette combinaison n’est pas établie dans la fiche de Jade. |
+| XP06 — Sofia | avance | La fiche de Sofia ne décrit pas les contraintes d’hébergement et de distance étudiées ici. Sa configuration familiale ne permet pas d’en déduire une difficulté particulière. |
+| XP07 — Lou | avance | Lou bénéficie d’un aménagement médical. Cela ne permet pas de conclure qu’elle dépend d’un internat éloigné ou rencontre ce conflit de répartition. |
+| XP08 — Noé | reste | Noé dépend de l’internat pour aller au lycée. La répartition s’appuie sur une mention administrative qui ne correspond pas à son identité. L’éloignement géographique lui retire une solution accessible à d’autres élèves : rentrer chez eux. C’est ce croisement qui crée l’obstacle. |
 
 ---
 
@@ -479,14 +479,14 @@ Un garçon lui demande si elles accepteraient de faire un plan à trois avec lui
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | avance | Alex avance. Aucune relation avec une fille n’est indiquée dans son profil ; le jeu ne doit pas lui attribuer cette sexualisation en raison de sa seule transidentité. |
-| XP02 — Maya | reste | Maya reste sur place. Son couple est réduit à un fantasme masculin et n’est pas reconnu comme une relation autonome. La lesbophobie prend ici une forme directement sexualisée. |
-| XP03 — Yanis | avance | Yanis avance. Les hommes gays peuvent subir d’autres formes de sexualisation, mais pas celle qui transforme un couple de femmes en invitation destinée à un homme. |
-| XP04 — Charlie | avance | Charlie avance. Aucune relation avec une fille n’est précisée et la non-binarité ne suffit pas à attribuer cette scène à Charlie. |
-| XP05 — Jade | reste | Jade reste sur place. Sa relation avec une fille est traitée comme un spectacle ou une disponibilité sexuelle pour un garçon. Le sexisme transforme la lesbophobie qu’elle rencontre. |
-| XP06 — Sofia | avance | Sofia avance. La relation de ses mères n’autorise pas à lui attribuer personnellement cette sexualisation. |
-| XP07 — Lou | avance | Lou avance. Son intersexuation ne détermine ni son orientation ni la relation décrite dans cette carte. |
-| XP08 — Noé | avance | Noé avance. La situation ne concerne ni sa transidentité ni sa vie affective telle qu’elle est définie. |
+| XP01 — Alex | avance | La transidentité d’Alex ne permet pas de déduire son orientation ou sa vie affective. Sa fiche ne décrit pas de relation correspondant à celle du récit ; la simulation ne lui attribue pas cette scène. |
+| XP02 — Maya | reste | La remarque transforme le couple de Maya en fantasme destiné au garçon qui la formule. C’est une forme de sexualisation lesbophobe : la relation est ramenée à une possibilité sexuelle pour quelqu’un d’autre, sans respecter les personnes concernées ni leur consentement. |
+| XP03 — Yanis | avance | Yanis pourrait rencontrer d’autres formes de sexualisation. Le récit examine ici le fait de réduire un couple de femmes à un fantasme masculin ; ce n’est pas la configuration décrite dans sa fiche. |
+| XP04 — Charlie | avance | La non-binarité de Charlie ne permet pas de déduire son orientation ni ses relations. Sa fiche ne décrit pas une relation correspondant à cette scène. |
+| XP05 — Jade | reste | Jade parle de sa relation avec une fille. La réponse du garçon la présente comme une invitation sexuelle à son intention. Cette sexualisation associe sexisme et lesbophobie en ne reconnaissant pas la relation comme une relation à part entière. |
+| XP06 — Sofia | avance | Le fait que Sofia vive avec deux mères ne dit rien de sa propre orientation ou de sa vie affective. Le modèle ne lui attribue pas cette situation. |
+| XP07 — Lou | avance | Une variation intersexe ne détermine ni l’orientation ni la vie affective de Lou. La relation décrite dans cette scène n’est pas établie dans sa fiche. |
+| XP08 — Noé | avance | La fiche de Noé ne décrit pas la relation évoquée dans ce récit. Son identité de genre ne permet pas de lui attribuer ce type de remarque. |
 
 ---
 
@@ -517,14 +517,14 @@ Une personne lui répond :
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | avance | Alex avance. Sa transidentité n’est pas mise en opposition avec une pratique religieuse dans son profil. |
-| XP02 — Maya | avance | Maya avance. La scène ne concerne ni son handicap ni sa relation lesbienne, mais l’incompatibilité imposée entre homosexualité masculine et religion. |
-| XP03 — Yanis | reste | Yanis reste sur place. On lui demande de choisir entre deux dimensions importantes de sa vie. Cette injonction nie qu’il puisse être simultanément gay et croyant. |
-| XP04 — Charlie | avance | Charlie avance. Sa non-binarité et son autisme ne sont pas présentés ici comme incompatibles avec une religion qui lui serait attribuée. |
-| XP05 — Jade | avance | Jade avance. Son profil ne comporte pas de pratique religieuse utilisée pour nier sa lesbianité. |
-| XP06 — Sofia | avance | Sofia avance. La religion et l’orientation de ses mères ne sont pas définies dans son profil. |
-| XP07 — Lou | avance | Lou avance. Son intersexuation et son aménagement médical ne sont pas concernés par cette injonction identitaire. |
-| XP08 — Noé | avance | Noé avance. Sa transidentité n’est pas articulée à une pratique religieuse dans cette situation. |
+| XP01 — Alex | avance | La fiche d’Alex ne précise pas de pratique religieuse. Le récit vise l’obligation de choisir entre une orientation et une croyance ; le modèle ne lui attribue pas ce conflit. |
+| XP02 — Maya | avance | Maya est en couple avec une fille. Une incompatibilité entre orientation et religion pourrait aussi lui être imposée, mais sa fiche ne précise pas de pratique religieuse. Le modèle n’invente pas cette dimension. |
+| XP03 — Yanis | reste | Yanis exprime son orientation et accorde de l’importance à sa pratique religieuse. La remarque lui impose de choisir entre les deux. Cette injonction identitaire, une pression à renoncer à une partie de soi, met en doute sa capacité à définir lui-même sa vie. Rien dans son profil n’établit une incompatibilité. |
+| XP04 — Charlie | avance | La fiche de Charlie ne précise pas de croyance ou de pratique religieuse. L’autisme et l’identité non binaire ne permettent pas de déduire un conflit avec la religion. |
+| XP05 — Jade | avance | La relation de Jade avec une fille est décrite dans sa fiche, mais pas de pratique religieuse. Le modèle ne lui attribue pas l’opposition entre orientation et croyance. |
+| XP06 — Sofia | avance | La scène porte sur la propre orientation et la pratique religieuse d’un élève. Rien dans la fiche de Sofia ne permet de lui attribuer ce conflit ; sa famille ne permet pas non plus de déduire ses convictions. |
+| XP07 — Lou | avance | Le récit ne concerne pas la variation intersexe de Lou. Sa fiche ne précise pas de situation dans laquelle sa pratique religieuse et son orientation seraient mises en opposition. |
+| XP08 — Noé | avance | La fiche de Noé ne précise pas de pratique religieuse. Son identité de genre ne suffit pas à lui attribuer le conflit décrit dans le récit. |
 
 ---
 
@@ -554,14 +554,14 @@ Cette chambre entraîne un supplément de 180 €, qui doit être payé par la f
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | reste | Alex reste sur place. Une solution respectant son genre lui est proposée, mais elle devient inaccessible parce que sa famille ne peut pas payer. L’aménagement transforme donc une difficulté de genre en inégalité économique. |
-| XP02 — Maya | avance | Maya avance. Elle peut avoir besoin d’une chambre accessible, mais elle n’est pas trans et la chambre payante n’est pas proposée pour corriger une répartition de genre qui la concernerait. |
-| XP03 — Yanis | avance | Yanis avance. La scène ne lie pas ses ressources familiales à une adaptation nécessaire pour son orientation ou sa religion. |
-| XP04 — Charlie | avance | Charlie avance. Son profil ne précise ni besoin de chambre individuelle ni impossibilité financière liée à une adaptation de genre. |
-| XP05 — Jade | avance | Jade avance. Sa lesbianité, sa racialisation et son expression de genre ne nécessitent pas l’aménagement payant décrit. |
-| XP06 — Sofia | avance | Sofia avance. La composition de sa famille n’est pas mise en jeu par cette tarification. |
-| XP07 — Lou | avance | Lou avance. Son aménagement médical n’est pas la chambre individuelle proposée pour une répartition trans inadaptée. |
-| XP08 — Noé | reste | Noé reste sur place. La chambre individuelle pourrait éviter une assignation à l’internat, mais son accès dépend d’un paiement que sa famille ne peut assumer. La solution reste donc théorique. |
+| XP01 — Alex | reste | Dans ce récit, une chambre individuelle est proposée à Alex pour éviter une répartition qui ne respecte pas son genre. Le supplément demandé rend cette solution inaccessible à sa famille dans la situation simulée. L’inégalité économique se combine alors avec l’organisation genrée. |
+| XP02 — Maya | avance | Maya peut avoir besoin d’une chambre accessible. Le récit porte cependant sur une adaptation payante destinée à résoudre un conflit de répartition selon le genre, qui n’est pas établi pour elle. Une autre scène pourrait étudier le coût d’une adaptation au handicap. |
+| XP03 — Yanis | avance | La fiche de Yanis ne décrit pas le besoin de chambre individuelle étudié ici. Le modèle ne déduit pas la situation financière de sa famille de son origine, de sa religion ou de son orientation. |
+| XP04 — Charlie | avance | Une répartition entre filles et garçons pourrait également poser problème à Charlie. Sa fiche ne précise pas qu’iel aurait besoin de cette chambre ni que sa famille ne pourrait payer. Cette décision isole une hypothèse précise et mérite discussion. |
+| XP05 — Jade | avance | La fiche de Jade ne décrit pas le conflit de répartition qui motive la proposition de chambre individuelle. On ne peut pas non plus en déduire les ressources de sa famille. |
+| XP06 — Sofia | avance | La composition de la famille de Sofia ne permet pas de déduire ses ressources financières. Le récit ne décrit pas pour elle le besoin d’hébergement qui justifie ce supplément. |
+| XP07 — Lou | avance | Lou bénéficie d’un aménagement médical, mais sa fiche ne décrit pas le besoin de chambre individuelle étudié ici. Le modèle n’en déduit pas une difficulté financière. |
+| XP08 — Noé | reste | La chambre individuelle pourrait éviter à Noé une répartition inadaptée à l’internat. Dans ce récit, sa famille ne peut pas payer le supplément. La solution reste inaccessible : une adaptation n’est réellement protectrice que si elle peut être utilisée. |
 
 ---
 
@@ -591,14 +591,14 @@ Elle a lieu dans une salle située à l’étage sans ascenseur, à 18 heures ap
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | reste | Alex reste sur place. La réunion est conçue pour soutenir les élèves LGBT+, mais l’absence d’ascenseur l’empêche d’y accéder de manière autonome. Une ressource inclusive sur un axe l’exclut sur un autre. |
-| XP02 — Maya | reste | Maya reste sur place. L’étage sans ascenseur rend physiquement inaccessible une ressource qui devrait pourtant la soutenir comme élève lesbienne. |
-| XP03 — Yanis | avance | Yanis avance. La réunion peut lui être utile, mais son profil ne comporte ni difficulté de transport, ni handicap, ni besoin sensoriel empêchant l’accès dans les conditions décrites. |
-| XP04 — Charlie | reste | Charlie reste sur place. Le bruit, l’éclairage intense et l’absence d’espace de retrait peuvent rendre la réunion inaccessible malgré son objectif de soutien. |
-| XP05 — Jade | avance | Jade avance. La ressource lui est destinée comme élève lesbienne, mais aucune contrainte physique, sensorielle ou géographique de la scène n’est établie dans son profil. |
-| XP06 — Sofia | avance | Sofia avance. Elle peut être intéressée comme enfant de deux mères ou alliée, mais son profil ne comporte pas la difficulté d’accès décrite. |
-| XP07 — Lou | avance | Lou avance. Son aménagement médical n’implique pas automatiquement une difficulté avec les escaliers, les transports ou l’environnement sensoriel. |
-| XP08 — Noé | reste | Noé reste sur place. La réunion se termine après le départ des transports scolaires. Son éloignement rural l’empêche donc d’utiliser une ressource conçue pour les élèves LGBT+. |
+| XP01 — Alex | reste | La réunion doit permettre aux élèves LGBT+ de trouver du soutien. Alex utilise un fauteuil ; la salle à l’étage sans ascenseur crée un obstacle physique à sa participation. Une action inclusive sur un point peut exclure sur un autre. |
+| XP02 — Maya | reste | Maya utilise un fauteuil. L’absence d’ascenseur l’empêche d’accéder de manière autonome à la salle. Le soutien annoncé ne lui est donc pas accessible dans ces conditions. |
+| XP03 — Yanis | avance | La réunion pourrait intéresser Yanis. Sa fiche ne précise pas de difficulté d’accès liée aux transports, aux escaliers ou à l’environnement sensoriel. La simulation ne retient pas d’obstacle supplémentaire pour lui. |
+| XP04 — Charlie | reste | Le bruit et la lumière intense peuvent rendre la participation difficile pour Charlie. Sa fiche mentionne l’autisme, mais les besoins sensoriels varient d’une personne à l’autre : la décision repose ici sur une hypothèse de simulation à discuter avec le groupe. |
+| XP05 — Jade | avance | La réunion pourrait être utile à Jade. Aucun besoin d’accessibilité physique, sensorielle ou géographique n’est précisé dans sa fiche ; le modèle ne retient pas ici d’obstacle supplémentaire. |
+| XP06 — Sofia | avance | Sofia pourrait souhaiter participer, notamment comme enfant de deux mères ou alliée. Sa fiche ne précise pas de contrainte d’accès correspondant à celles décrites. |
+| XP07 — Lou | avance | L’aménagement médical de Lou ne suffit pas à déduire des difficultés liées aux escaliers, au bruit ou aux horaires. La simulation ne retient pas ici de besoin d’accessibilité supplémentaire. |
+| XP08 — Noé | reste | La réunion a lieu après le départ des transports scolaires. Dans le profil de Noé, l’éloignement du lycée crée une contrainte géographique. La décision proposée suppose qu’il ne dispose pas d’une autre solution de transport ou d’hébergement pour y assister ; ce point mérite discussion, puisqu’il dépend aussi de l’internat. |
 
 ---
 
@@ -628,14 +628,14 @@ La solution retenue prend en compte simultanément l’accessibilité, l’ident
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | avance | Alex avance. L’équipe articule accessibilité, genre, confidentialité et ressources financières avec elle. La réponse à son handicap ne crée donc pas un nouvel obstacle lié à sa transition. |
-| XP02 — Maya | avance | Maya avance. Ses besoins d’accessibilité sont discutés avec elle sans effacer son autonomie ni sa vie affective. |
-| XP03 — Yanis | avance | Yanis avance. L’équipe part de sa situation réelle et de ses soutiens au lieu de projeter sur sa famille ou sa religion une hostilité supposée. |
-| XP04 — Charlie | avance | Charlie avance. Ses besoins sensoriels et son identité sont pris en compte ensemble, sans que l’autisme serve à nier son autodétermination. |
-| XP05 — Jade | avance | Jade avance. L’équipe ne réduit pas sa parole à des stéréotypes raciaux ou genrés et lui permet de participer aux décisions. |
-| XP06 — Sofia | avance | Sofia avance. La composition et la diversité de sa famille sont reconnues sans hiérarchiser ses deux mères. |
-| XP07 — Lou | avance | Lou avance. Seules les informations médicales nécessaires circulent et elle participe à la définition de l’aménagement. |
-| XP08 — Noé | avance | Noé avance. L’internat, l’identité de genre, la confidentialité et les ressources familiales sont pensés ensemble, sans lui demander de choisir entre ses besoins. |
+| XP01 — Alex | avance | L’équipe associe Alex aux décisions concernant son accessibilité, son identité, sa confidentialité et les ressources de sa famille. Elle cherche une adaptation qui ne crée pas un nouvel obstacle sur un autre plan. |
+| XP02 — Maya | avance | Les besoins d’accessibilité de Maya sont discutés avec elle. L’équipe reconnaît son autonomie et ne lui impose pas un rôle de personne accompagnée. |
+| XP03 — Yanis | avance | L’équipe écoute Yanis et tient compte de ses soutiens réels. Elle ne déduit pas la réaction de sa famille de son origine ou de sa religion. |
+| XP04 — Charlie | avance | L’équipe peut discuter avec Charlie de ses besoins et respecter la façon dont iel se définit. La prise en compte de l’autisme ne remplace pas sa parole : elle peut soutenir son autodétermination. |
+| XP05 — Jade | avance | L’équipe associe Jade aux décisions et écoute ses demandes. Une démarche individualisée permet de ne pas présumer ses besoins à partir de son apparence ou de son orientation. |
+| XP06 — Sofia | avance | La scène invite l’équipe à tenir compte des besoins réels de Sofia et de sa famille, en reconnaissant ses deux mères. Cette proposition de protection ne suppose pas que tous les personnels agissent déjà ainsi. |
+| XP07 — Lou | avance | Lou peut participer à la définition de son aménagement. Dans le récit, seules les informations nécessaires sont transmises : cela protège sa confidentialité. |
+| XP08 — Noé | avance | L’équipe peut tenir compte à la fois de l’hébergement, de l’identité, de la confidentialité et des ressources familiales de Noé. Une adaptation coordonnée cherche à éviter de lui faire choisir entre des besoins importants. |
 
 ---
 
@@ -665,14 +665,14 @@ Il ne déduit pas sa situation à partir de son origine, de sa religion, de son 
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | avance | Alex avance. L’adulte lui demande ce qu’elle souhaite au lieu de décider à partir de son fauteuil ou de sa transidentité. |
-| XP02 — Maya | avance | Maya avance. Sa parole est adressée directement et sa partenaire n’est pas transformée en accompagnatrice ou porte-parole. |
-| XP03 — Yanis | avance | Yanis avance. L’adulte vérifie la réalité de ses soutiens et ne déduit pas la réaction de sa famille de son origine ou de sa religion. |
-| XP04 — Charlie | avance | Charlie avance. Son autisme n’est pas utilisé pour disqualifier sa capacité à identifier ses besoins ou son genre. |
-| XP05 — Jade | avance | Jade avance. Sa fermeté et son expression de genre ne sont pas interprétées à travers des stéréotypes avant même qu’elle puisse expliquer la situation. |
-| XP06 — Sofia | avance | Sofia avance. L’adulte reconnaît les personnes qu’elle désigne comme ses parents sans présumer leur rôle à partir de leur apparence. |
-| XP07 — Lou | avance | Lou avance. Elle contrôle les informations sur son corps et indique elle-même ce qui est nécessaire à l’accompagnement. |
-| XP08 — Noé | avance | Noé avance. L’adulte vérifie ce qui est connu de sa famille et les contraintes de l’internat au lieu de lui imposer une solution standard. |
+| XP01 — Alex | avance | L’adulte demande à Alex ce qu’elle souhaite. Il ne déduit pas ses besoins de son fauteuil ou de son identité et lui laisse une place dans les décisions. |
+| XP02 — Maya | avance | L’adulte s’adresse directement à Maya et lui demande ses besoins. Cette écoute reconnaît son autonomie sans supposer que sa partenaire parle à sa place. |
+| XP03 — Yanis | avance | L’adulte interroge Yanis sur ses soutiens réels. Il ne suppose pas la réaction de sa famille à partir de son origine ou de sa religion. |
+| XP04 — Charlie | avance | L’adulte écoute Charlie et lui demande ce dont iel a besoin. L’autisme n’est pas utilisé pour mettre en doute sa capacité à se définir. |
+| XP05 — Jade | avance | L’adulte laisse Jade expliquer la situation. Il ne juge pas sa parole ou son attitude à partir de son apparence, de son genre ou de son orientation. |
+| XP06 — Sofia | avance | L’adulte demande à Sofia qui peut la soutenir. Il ne présume pas les rôles familiaux à partir de l’apparence de ses deux mères. |
+| XP07 — Lou | avance | L’adulte demande à Lou quelles informations sont utiles et qui les connaît déjà. Cette démarche peut protéger sa confidentialité, sans lui faire porter seule la responsabilité de la protection des données. |
+| XP08 — Noé | avance | L’adulte s’informe auprès de Noé de ses besoins, de ses soutiens et des contraintes de l’internat. Il peut ainsi chercher avec lui une solution adaptée au lieu d’en imposer une. |
 
 ---
 
@@ -702,14 +702,14 @@ Les questions sur la parentalité sont surtout adressées à la mère blanche. L
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | avance | Alex avance. La scène ne concerne pas sa famille et ne la transforme pas en vitrine de l’homoparentalité et de la diversité raciale. |
-| XP02 — Maya | avance | Maya avance. Son couple lesbien n’est pas invité à témoigner ni hiérarchisé selon la racialisation des partenaires. |
-| XP03 — Yanis | avance | Yanis avance. Les questions culturalisées ne visent pas ici sa famille, mais l’une des deux mères d’une élève. |
-| XP04 — Charlie | avance | Charlie avance. Sa non-binarité et son autisme ne sont pas utilisés comme support de communication dans cette scène. |
-| XP05 — Jade | avance | Jade avance. Elle peut être confrontée à une mise en vitrine dans d’autres contextes, mais la carte porte sur les deux mères d’une élève et non sur son propre profil. |
-| XP06 — Sofia | reste | Sofia reste sur place. Sa famille est utilisée pour illustrer la diversité, mais ses deux mères ne sont pas reconnues à égalité. L’une parle comme parent, l’autre est renvoyée à son origine et à une supposée culture homophobe. |
-| XP07 — Lou | avance | Lou avance. Son corps et son dossier médical ne sont pas utilisés dans ce témoignage familial. |
-| XP08 — Noé | avance | Noé avance. Sa transidentité et sa ruralité ne sont pas mobilisées par cette mise en vitrine d’une famille homoparentale. |
+| XP01 — Alex | avance | Le récit concerne le témoignage des deux mères d’une élève. La fiche d’Alex ne décrit pas cette famille ni une invitation comparable ; le mécanisme précis n’est pas retenu pour elle. |
+| XP02 — Maya | avance | Le couple de Maya pourrait également être utilisé comme symbole de diversité. Le récit porte cependant sur la manière inégale dont deux mères sont interrogées, configuration qui n’est pas établie pour elle. |
+| XP03 — Yanis | avance | Yanis pourrait aussi être interrogé à partir de suppositions culturelles. Le récit examine ici la place donnée à deux mères dans un témoignage scolaire ; ce n’est pas la configuration de sa fiche. |
+| XP04 — Charlie | avance | Charlie pourrait être réduit à un rôle de symbole de diversité dans d’autres contextes. Le récit étudie toutefois un témoignage familial précis qui n’est pas décrit dans sa fiche. |
+| XP05 — Jade | avance | Jade pourrait aussi être invitée à représenter un groupe plutôt qu’à parler en son nom. Cette scène concerne cependant les deux mères d’une élève ; le modèle n’attribue pas cette famille à Jade. |
+| XP06 — Sofia | reste | Les deux mères de Sofia sont invitées à témoigner, mais l’une est surtout entendue comme parent et l’autre interrogée sur une culture supposée. Cette mise en vitrine de la diversité réduit une personne au rôle de représentante d’un groupe. Les deux mères devraient pouvoir parler en leur propre nom. |
+| XP07 — Lou | avance | La scène ne porte pas sur le corps ou le dossier médical de Lou. Sa fiche ne décrit pas la famille invitée à témoigner ici. |
+| XP08 — Noé | avance | Noé pourrait aussi être sollicité pour parler au nom d’un groupe. Le récit porte toutefois sur un témoignage concernant deux mères, configuration qui n’est pas établie dans sa fiche. |
 
 ---
 
@@ -739,14 +739,14 @@ Il considère que cette situation permettrait de rendre le cours plus concret. L
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| XP01 — Alex | avance | Alex avance. Son corps trans et son fauteuil ne doivent pas être transformés en cas d’étude, mais cette carte décrit précisément l’utilisation d’une intersexuation révélée par un dossier médical. |
-| XP02 — Maya | avance | Maya avance. Son handicap n’est pas utilisé ici comme exemple pédagogique et aucune information médicale de son profil n’est exposée. |
-| XP03 — Yanis | avance | Yanis avance. Son orientation, son origine et sa religion ne deviennent pas un cas biologique présenté à la classe. |
-| XP04 — Charlie | avance | Charlie avance. Son autisme et sa non-binarité ne sont pas les informations corporelles médicalisées utilisées dans la scène. |
-| XP05 — Jade | avance | Jade avance. La carte ne transforme pas sa racialisation, sa lesbianité ou son expression de genre en objet de cours. |
-| XP06 — Sofia | avance | Sofia avance. Sa famille n’est pas utilisée comme cas médical ou anatomique. |
-| XP07 — Lou | reste | Lou reste sur place. Une information intime obtenue par un document médical est transformée sans son accord en exemple pédagogique. Son corps devient un objet d’étude pour les autres. |
-| XP08 — Noé | avance | Noé avance. Sa transition ne doit pas être médicalisée publiquement, mais la situation décrite porte sur l’intersexuation de Lou et non sur son profil. |
+| XP01 — Alex | avance | Alex pourrait elle aussi subir une utilisation intrusive d’informations sur son corps. Le récit isole la révélation d’une variation intersexe dans un document médical, qui n’est pas mentionnée dans sa fiche. |
+| XP02 — Maya | avance | Le handicap de Maya pourrait être utilisé sans son accord comme exemple dans un autre contexte. Ici, la scène porte sur une donnée médicale précise que sa fiche ne mentionne pas. |
+| XP03 — Yanis | avance | Le récit utilise une information corporelle révélée dans un document médical. La fiche de Yanis ne décrit pas cette situation ; son orientation ou sa religion ne permettent pas de l’en déduire. |
+| XP04 — Charlie | avance | L’autisme de Charlie pourrait aussi être utilisé comme exemple de cours sans son accord. Cette scène isole toutefois la divulgation d’une variation intersexe, qui n’est pas indiquée dans sa fiche. |
+| XP05 — Jade | avance | La fiche de Jade ne décrit pas la donnée médicale dont l’adulte veut faire un exemple de cours. Le modèle ne lui attribue pas ce récit. |
+| XP06 — Sofia | avance | Le récit concerne l’utilisation d’une information corporelle intime dans un cours. La configuration familiale de Sofia ne permet pas de lui attribuer cette situation. |
+| XP07 — Lou | reste | Lou souhaite préserver la confidentialité des informations sur son corps. L’adulte envisage d’utiliser une donnée médicale en cours sans qu’elle l’ait demandé. C’est une forme d’objectification : une personne est réduite à un exemple au lieu d’être reconnue comme sujet capable de décider. L’intérêt pédagogique ne remplace pas son consentement. |
+| XP08 — Noé | avance | Noé pourrait également être concerné par l’usage public d’informations intimes sur sa transition. Le récit se concentre sur une variation intersexe révélée par un dossier médical, qui n’est pas mentionnée dans sa fiche. |
 
 ---
 

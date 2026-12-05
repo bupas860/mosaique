@@ -13,6 +13,16 @@ const cases=[
  ["invisible-effects","I01","P08","P04",390],["invisible-effects","I01","P04","P08",1440],
  ["intersectionalities","X01","XP01","XP08",390],["intersectionalities","X01","XP08","XP01",1440]
 ];
+// Vérifier au moins une rétroaction de chacune des situations du lot éditorial 2.
+for(const sid of [...Array.from({length:15},(_,i)=>"X"+String(i+2).padStart(2,"0")),"I11"]){
+ const scene=scenes[sid];
+ const ids=Object.keys(scene.feedbacksByCharacter);
+ const cid=ids.find(id=>scene.feedbacksByCharacter[id].decision==="stay")||ids[0];
+ const other=ids.find(id=>id!==cid&&scene.feedbacksByCharacter[id].decision==="advance")||ids.find(id=>id!==cid);
+ cases.push([scene.modeId,sid,cid,other,cases.length%2===0?390:1440]);
+}
+// Contrôler aussi les hypothèses explicitement signalées pour Charlie et Noé.
+cases.push(["intersectionalities","X12","XP04","XP03",320],["intersectionalities","X12","XP08","XP03",390]);
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
  for(const [index,[mode,sid,cid,other,width]] of cases.entries()){
