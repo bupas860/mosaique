@@ -597,55 +597,55 @@
     "situationId": "V12",
     "characterId": "P01",
     "decision": "stay",
-    "explanation": "La question peut remettre publiquement en cause le fait que Noé est un garçon et attirer l’attention sur sa transition. Il peut être contraint de se justifier ou de se taire sous le regard du groupe."
+    "explanation": "La question est adressée à Noé devant d’autres élèves, et le camarade insiste malgré son malaise. Cette intrusion pourrait aussi remettre en cause son identité de garçon ou attirer l’attention sur sa transition. Noé n’a pas à se justifier ni à en parler."
   },
   {
     "situationId": "V12",
     "characterId": "P02",
-    "decision": "advance",
-    "explanation": "La situation porte sur le genre, pas sur l’orientation lesbienne de Jade. Son profil ne la place pas sous cette interrogation."
+    "decision": "stay",
+    "explanation": "Jade se définit comme une fille. La question lui est néanmoins adressée et le camarade insiste malgré son malaise. Son orientation ne permet pas de déduire son genre. Elle n’a pas à répondre à cette interrogation publique."
   },
   {
     "situationId": "V12",
     "characterId": "P03",
     "decision": "stay",
-    "explanation": "La question impose à Sam de choisir entre deux catégories qui ne lui correspondent pas. L’insistance transforme son identité en énigme publique."
+    "explanation": "Sam se définit comme une personne non binaire. La question impose deux catégories qui ne correspondent pas à son identité. L’insistance devant les autres élèves constitue une intrusion ; iel n’a pas à choisir entre ces catégories pour satisfaire leur curiosité."
   },
   {
     "situationId": "V12",
     "characterId": "P04",
     "decision": "stay",
-    "explanation": "L’expression de genre d’Arthur peut conduire certains élèves à remettre en cause sa masculinité. La question le somme de prouver qu’il est bien un garçon."
+    "explanation": "Le camarade insiste malgré le malaise d’Arthur. Celui-ci pratique la danse et porte parfois du vernis. Cette question pourrait relever de la police de la masculinité, c’est-à-dire du contrôle des façons d’être garçon jugées non conformes. Arthur n’a pas à prouver son genre."
   },
   {
     "situationId": "V12",
     "characterId": "P05",
-    "decision": "advance",
-    "explanation": "Sofia se reconnaît dans la catégorie de fille et son profil ne suscite pas cette interrogation. Elle avance."
+    "decision": "stay",
+    "explanation": "Sofia se définit comme une fille. Même si la question ne concerne pas sa configuration familiale, elle lui est directement adressée devant les autres élèves. L’insistance malgré son malaise constitue une intrusion dans son intimité."
   },
   {
     "situationId": "V12",
     "characterId": "P06",
-    "decision": "advance",
-    "explanation": "L’orientation gay de Mehdi ne remet pas en cause son identité de garçon. La question ne le vise pas spécifiquement."
+    "decision": "stay",
+    "explanation": "Mehdi se définit comme un garçon. La question lui est adressée publiquement et le camarade insiste malgré son malaise. Se définir comme gay ne remet pas en cause son genre ; il n’a pas à se justifier devant les autres."
   },
   {
     "situationId": "V12",
     "characterId": "P07",
-    "decision": "advance",
-    "explanation": "L’aromantisme et l’asexualité de Camille ne concernent pas son identité de fille. Elle n’est pas directement exposée."
+    "decision": "stay",
+    "explanation": "Camille se définit comme une fille, aromantique et asexuelle. Ces attirances ne définissent pas son genre. L’insistance publique malgré son malaise constitue une intrusion ; elle n’a pas à expliquer son identité ni ses attirances."
   },
   {
     "situationId": "V12",
     "characterId": "P08",
     "decision": "stay",
-    "explanation": "Lou est une fille, mais la curiosité sur son corps ou son intersexuation peut conduire d’autres personnes à contester cette évidence. Elle risque d’être poussée à révéler des informations médicales."
+    "explanation": "Lou se définit comme une fille et souhaite préserver la confidentialité de sa variation intersexe. Le camarade l’interroge publiquement sur son genre et insiste malgré son malaise. Rien n’indique qu’il connaisse sa variation. Lou n’a pas à répondre ni à parler de son corps."
   },
   {
     "situationId": "V12",
     "characterId": "P09",
-    "decision": "advance",
-    "explanation": "La bisexualité d’Inès ne concerne pas son identité de fille. La scène ne crée pas d’obstacle spécifique pour elle."
+    "decision": "stay",
+    "explanation": "Inès se définit comme une fille et comme bisexuelle. La question porte sur son genre, mais le camarade insiste malgré son malaise devant les autres élèves. Cette intrusion est un obstacle en elle-même ; elle n’a pas à expliquer son identité ou son orientation."
   },
   {
     "situationId": "V13",

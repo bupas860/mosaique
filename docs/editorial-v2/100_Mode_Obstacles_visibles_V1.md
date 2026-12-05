@@ -147,7 +147,7 @@ R = reste sur place ; A = avance. La matrice est une interprétation pédagogiqu
 | V09 — Le recadrage immédiat | A | A | A | A | A | A | A | A | A |
 | V10 — Le soutien d’un camarade | A | A | A | A | A | A | A | A | A |
 | V11 — Le badge arc-en-ciel | R | R | R | R | R | R | R | R | R |
-| V12 — Mais tu es un garçon ou une fille ? | R | A | R | R | A | A | A | R | A |
+| V12 — Mais tu es un garçon ou une fille ? | R | R | R | R | R | R | R | R | R |
 | V13 — La confidence transmise à la famille | A | R | R | A | A | A | R | A | R |
 | V14 — Ils cherchent à deviner | R | R | R | R | A | R | A | A | R |
 | V15 — La rumeur | R | R | R | R | A | R | A | R | R |
@@ -158,14 +158,14 @@ R = reste sur place ; A = avance. La matrice est une interprétation pédagogiqu
 | Personnage | Reste sur place | Lecture |
 | --- | --- | --- |
 | P01 — Noé | 9 sur 16 | Exposition intermédiaire |
-| P02 — Jade | 9 sur 16 | Exposition intermédiaire |
+| P02 — Jade | 10 sur 16 | Exposition intermédiaire |
 | P03 — Sam | 12 sur 16 | Exposition forte dans ce mode |
 | P04 — Arthur | 9 sur 16 | Exposition intermédiaire |
-| P05 — Sofia | 5 sur 16 | Exposition ciblée |
-| P06 — Mehdi | 8 sur 16 | Exposition intermédiaire |
-| P07 — Camille | 4 sur 16 | Exposition ciblée |
+| P05 — Sofia | 6 sur 16 | Exposition ciblée |
+| P06 — Mehdi | 9 sur 16 | Exposition intermédiaire |
+| P07 — Camille | 5 sur 16 | Exposition ciblée |
 | P08 — Lou | 5 sur 16 | Exposition ciblée |
-| P09 — Inès | 10 sur 16 | Exposition forte dans ce mode |
+| P09 — Inès | 11 sur 16 | Exposition forte dans ce mode |
 
 ## 10. Fiches éditoriales et retours individualisés
 
@@ -591,15 +591,15 @@ Devant plusieurs élèves, un camarade demande à [Prénom] : « Mais en fait, t
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | La question peut remettre publiquement en cause le fait que Noé est un garçon et attirer l’attention sur sa transition. Il peut être contraint de se justifier ou de se taire sous le regard du groupe. |
-| P02 — Jade | avance | La situation porte sur le genre, pas sur l’orientation lesbienne de Jade. Son profil ne la place pas sous cette interrogation. |
-| P03 — Sam | reste | La question impose à Sam de choisir entre deux catégories qui ne lui correspondent pas. L’insistance transforme son identité en énigme publique. |
-| P04 — Arthur | reste | L’expression de genre d’Arthur peut conduire certains élèves à remettre en cause sa masculinité. La question le somme de prouver qu’il est bien un garçon. |
-| P05 — Sofia | avance | Sofia se reconnaît dans la catégorie de fille et son profil ne suscite pas cette interrogation. Elle avance. |
-| P06 — Mehdi | avance | L’orientation gay de Mehdi ne remet pas en cause son identité de garçon. La question ne le vise pas spécifiquement. |
-| P07 — Camille | avance | L’aromantisme et l’asexualité de Camille ne concernent pas son identité de fille. Elle n’est pas directement exposée. |
-| P08 — Lou | reste | Lou est une fille, mais la curiosité sur son corps ou son intersexuation peut conduire d’autres personnes à contester cette évidence. Elle risque d’être poussée à révéler des informations médicales. |
-| P09 — Inès | avance | La bisexualité d’Inès ne concerne pas son identité de fille. La scène ne crée pas d’obstacle spécifique pour elle. |
+| P01 — Noé | reste | La question est adressée à Noé devant d’autres élèves, et le camarade insiste malgré son malaise. Cette intrusion pourrait aussi remettre en cause son identité de garçon ou attirer l’attention sur sa transition. Noé n’a pas à se justifier ni à en parler. |
+| P02 — Jade | reste | Jade se définit comme une fille. La question lui est néanmoins adressée et le camarade insiste malgré son malaise. Son orientation ne permet pas de déduire son genre. Elle n’a pas à répondre à cette interrogation publique. |
+| P03 — Sam | reste | Sam se définit comme une personne non binaire. La question impose deux catégories qui ne correspondent pas à son identité. L’insistance devant les autres élèves constitue une intrusion ; iel n’a pas à choisir entre ces catégories pour satisfaire leur curiosité. |
+| P04 — Arthur | reste | Le camarade insiste malgré le malaise d’Arthur. Celui-ci pratique la danse et porte parfois du vernis. Cette question pourrait relever de la police de la masculinité, c’est-à-dire du contrôle des façons d’être garçon jugées non conformes. Arthur n’a pas à prouver son genre. |
+| P05 — Sofia | reste | Sofia se définit comme une fille. Même si la question ne concerne pas sa configuration familiale, elle lui est directement adressée devant les autres élèves. L’insistance malgré son malaise constitue une intrusion dans son intimité. |
+| P06 — Mehdi | reste | Mehdi se définit comme un garçon. La question lui est adressée publiquement et le camarade insiste malgré son malaise. Se définir comme gay ne remet pas en cause son genre ; il n’a pas à se justifier devant les autres. |
+| P07 — Camille | reste | Camille se définit comme une fille, aromantique et asexuelle. Ces attirances ne définissent pas son genre. L’insistance publique malgré son malaise constitue une intrusion ; elle n’a pas à expliquer son identité ni ses attirances. |
+| P08 — Lou | reste | Lou se définit comme une fille et souhaite préserver la confidentialité de sa variation intersexe. Le camarade l’interroge publiquement sur son genre et insiste malgré son malaise. Rien n’indique qu’il connaisse sa variation. Lou n’a pas à répondre ni à parler de son corps. |
+| P09 — Inès | reste | Inès se définit comme une fille et comme bisexuelle. La question porte sur son genre, mais le camarade insiste malgré son malaise devant les autres élèves. Cette intrusion est un obstacle en elle-même ; elle n’a pas à expliquer son identité ou son orientation. |
 
 ---
 

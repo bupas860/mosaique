@@ -9,7 +9,7 @@
   "situationCount": 16,
   "decisionCount": 144,
   "feedbackCount": 144,
-  "validCombinationCount": 1123,
+  "validCombinationCount": 1142,
   "files": {
     "characters": "../characters.json",
     "situations": "visible-obstacles.situations.json",

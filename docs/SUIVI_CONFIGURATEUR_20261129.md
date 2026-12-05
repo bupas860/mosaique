@@ -189,3 +189,6 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 
 ## 5 décembre — A01 validé par le responsable
 Option 3 : obstacle lié au mécanisme étudié, commun ou différencié ; avancer ne signifie pas absence de toute difficulté. Guide, préparation, question, aide, débriefing et Repères alignés. Registre central 63–64. A02–A15 restent soumis à arbitrage explicite ; aucune modification des 533 décisions, du moteur ni des règles. Contrats UI, navigation, Éléa, 440 parties runtime, parité UI/moteur, génération publique et build réussis.
+
+## 5 décembre — A02 validé par le responsable
+V12 : intrusion directe commune aux neuf personnages. Cinq décisions avance → reste (P02/P05/P06/P07/P09), neuf rétroactions individualisées. Les scènes sans avance collective doivent rester ponctuelles ; pas de nouveau quota fixé. 1142 lots communs valides au lieu de 1123 (0/1/2/3 cartes uniformément reste : 80/446/481/135). Constantes de contrôle de sélection recalculées, règles et récits inchangés. Comparaison des 533 décisions, 440 parties runtime, sélection, fiches publiques, contrats UI, build et neuf essais Chromium réussis. A03–A15 encore réservés. Registres 65–67.

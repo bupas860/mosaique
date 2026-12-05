@@ -77,6 +77,11 @@ for(const key of ["V03/P02", "V03/P04", "V03/P05", "V03/P06", "V03/P07", "V03/P0
 }
 // Cohérence avec les besoins documentés dans les biographies 046.
 cases.push(["intersectionalities","X01","XP03","XP01",390],["intersectionalities","X12","XP04","XP03",1440]);
+// A02 : chaque personnage rencontre l’intrusion de V12.
+for(const cid of Object.keys(scenes.V12.feedbacksByCharacter)){
+ assert.equal(scenes.V12.feedbacksByCharacter[cid].decision,"stay");
+ cases.push(["discovery","V12",cid,cid==="P01"?"P02":"P01",cases.length%2===0?390:1440]);
+}
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
  const start=Number(process.env.FEEDBACK_CASE_START || 0);
