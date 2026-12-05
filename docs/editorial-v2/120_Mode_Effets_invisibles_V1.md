@@ -467,15 +467,15 @@ Sa propre vie, ses relations et ses projets sont peu développés.
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | avance | Le stéréotype décrit concerne ici les personnages gays, lesbiens ou bisexuels. Sa transidentité n’est pas directement réduite à ce rôle secondaire. |
-| P02 — Jade | reste | Les personnages lesbiens apparaissent sans vie propre et servent l’histoire des autres. Elle ne voit pas une fille lesbienne comme sujet principal de ses choix et de ses projets. |
+| P01 — Noé | avance | Noé se définit comme hétérosexuel. La scène porte sur les rôles donnés aux personnages gays, lesbiens ou bisexuels, pas sur les représentations trans. Le modèle ne retient pas d’effet spécifique pour lui ; cette limite ne rend pas les stéréotypes acceptables. |
+| P02 — Jade | reste | Jade participe au journal du lycée et vit une relation avec une fille. Si les personnages lesbiens figurent parmi ceux dont la vie est peu développée, elle pourrait manquer de récits qui explorent leurs propres projets. C’est une représentation subalterne : un personnage existe surtout au service de l’histoire des autres. |
 | P03 — Sam | avance | La scène ne décrit pas les représentations non binaires ou pansexuelles. Iel avance dans cette carte précise, sans que cela signifie que ces représentations soient satisfaisantes ailleurs. |
-| P04 — Arthur | avance | Les personnages hétérosexuels comme lui occupent généralement le centre du récit. Le stéréotype secondaire ne limite pas sa capacité à se projeter. |
-| P05 — Sofia | avance | La situation concerne le rôle des personnages gays, lesbiens ou bisexuels, non les enfants de familles homoparentales. Aucun obstacle spécifique n’est retenu. |
-| P06 — Mehdi | reste | Le garçon gay n’existe que comme ami drôle ou conseiller sentimental. Mehdi ne voit pas un personnage gay mener sa propre relation et poursuivre ses propres projets. |
-| P07 — Camille | avance | L’aromantisme et l’asexualité ne sont pas visés par ce stéréotype particulier. La carte ne permet pas de conclure à un obstacle personnel pour elle. |
-| P08 — Lou | avance | L’intersexuation n’est pas représentée dans la situation décrite. Elle avance dans cette carte sans que cela valide l’absence générale de personnages intersexes. |
-| P09 — Inès | reste | Les personnages bisexuels sont présents comme accessoires ou intermédiaires dans les histoires des autres. Sa propre orientation n’est jamais développée comme une expérience complète. |
+| P04 — Arthur | avance | Dans les récits décrits, les personnages gays, lesbiens ou bisexuels ont principalement un rôle de soutien ou un rôle comique. Arthur se définit comme hétérosexuel ; la simulation ne retient pas pour lui d’obstacle supplémentaire lié à ce stéréotype précis. Il peut néanmoins questionner ces rôles réducteurs. |
+| P05 — Sofia | avance | Sofia vit avec deux mères. La scène cible le rôle narratif de personnages gays, lesbiens ou bisexuels et ne décrit pas leurs enfants. Le modèle ne retient pas d’effet familial supplémentaire, sans exclure que ces images puissent influencer le regard porté sur ses mères. |
+| P06 — Mehdi | reste | Mehdi joue au football et fréquente un garçon. Si les personnages gays du corpus apparaissent surtout comme confidents ou personnages comiques, leurs propres relations et activités restent peu développées. Ce stéréotype pourrait réduire la variété des exemples de vie proposés à Mehdi. |
+| P07 — Camille | avance | Camille accorde une grande place à ses amitiés. La carte ne décrit pas les représentations des personnes aromantiques ou asexuelles. La simulation ne retient donc pas d’effet spécifique de ce stéréotype pour elle. Des personnages dont les amitiés sont centrales pourraient aussi enrichir le corpus. |
+| P08 — Lou | avance | Lou se définit comme une fille et souhaite préserver la confidentialité de sa variation intersexe. La scène ne porte pas sur les personnages intersexes. Le modèle ne retient pas d’effet spécifique pour Lou ; l’absence de ces personnages dans d’autres récits pourrait néanmoins faire l’objet d’un débrief. |
+| P09 — Inès | reste | Inès se définit comme bisexuelle. Si les personnages bisexuels des récits ont surtout un rôle de soutien, leur propre histoire reste peu développée. Cette représentation subalterne peut invisibiliser leurs expériences, même quand ils apparaissent à l’écran. |
 
 ---
 
@@ -506,15 +506,15 @@ Aucun personnage trans n’est montré dans une vie quotidienne ordinaire, avec 
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | Les personnes trans ne sont définies que par la souffrance, les soins et les conflits. Ses goûts, ses relations et ses projets disparaissent derrière une image de patient ou de victime. |
-| P02 — Jade | avance | La carte vise spécifiquement la représentation des personnes trans. Son orientation lesbienne n’est pas directement mise en cause dans cette scène. |
+| P01 — Noé | reste | Noé aime le basket et les jeux de stratégie, et sa famille soutient sa transition. Les récits décrits montrent surtout les soins, les conflits et la souffrance. Ce cadrage peut contribuer à une pathologisation : il risque de faire passer la transidentité elle-même pour une maladie, alors qu’elle ne l’est pas. D’autres récits pourraient montrer aussi les activités, les relations et les ressources des personnes trans. |
+| P02 — Jade | avance | Jade se définit comme lesbienne. Le récit porte sur les représentations des personnes trans, et non sur les relations entre filles. Aucun obstacle supplémentaire lié à cette représentation précise n’est retenu pour Jade ; diversifier les récits reste utile à tous. |
 | P03 — Sam | avance | Sam est non binaire, mais son profil ne le définit pas comme trans. Le jeu ne doit pas fusionner automatiquement ces deux expériences. |
-| P04 — Arthur | avance | Son identité cisgenre n’est pas enfermée dans cette représentation pathologisante. Il avance dans la situation retenue. |
-| P05 — Sofia | avance | La scène ne porte pas sur les familles homoparentales ou leurs enfants. Aucun obstacle particulier n’est retenu pour elle. |
-| P06 — Mehdi | avance | Son homosexualité n’est pas le mécanisme visé par la carte. Il peut critiquer la représentation sans la subir personnellement. |
-| P07 — Camille | avance | Son aromantisme et son asexualité ne sont pas concernés par le cadrage médical des personnages trans décrit ici. |
-| P08 — Lou | avance | Intersexuation et transidentité sont distinctes. Son histoire médicale ne permet pas de la faire rester automatiquement sur une carte consacrée aux personnages trans. |
-| P09 — Inès | avance | La bisexualité n’est pas concernée par cette représentation spécifique. Elle avance dans la matrice de cette carte. |
+| P04 — Arthur | avance | Arthur se définit comme un garçon cisgenre. Le corpus décrit réduit surtout les parcours trans aux soins et aux difficultés. La simulation ne retient pas pour Arthur l’obstacle spécifique lié à cette représentation de la transidentité. Il peut aussi apprendre à reconnaître une représentation réductrice. |
+| P05 — Sofia | avance | Sofia vit avec ses deux mères. Le récit ne décrit pas les familles homoparentales, mais les représentations trans. Aucun effet familial spécifique n’est retenu. Un récit moins réducteur contribuerait néanmoins à un climat respectueux pour tous. |
+| P06 — Mehdi | avance | Mehdi se définit comme gay. Cette orientation ne renseigne pas sur une expérience de transidentité ; la fiche le présente comme cisgenre. La carte ne retient pas d’effet spécifique pour lui, sans empêcher qu’il puisse être concerné par la qualité du climat scolaire. |
+| P07 — Camille | avance | Camille se définit comme aromantique et asexuelle. La scène ne porte pas sur les représentations de ces expériences. Aucun obstacle supplémentaire lié au cadrage des parcours trans n’est retenu pour elle. Le débrief peut comparer, sans les confondre, différentes façons de réduire une expérience humaine à un problème médical. |
+| P08 — Lou | avance | Lou se définit comme une fille et présente une variation intersexe. Cette caractéristique ne permet pas de lui attribuer une identité trans. La scène traite des représentations trans ; aucun obstacle supplémentaire lié à ce cadrage n’est retenu pour Lou. On peut néanmoins discuter du risque commun de réduire une personne à des questions médicales. |
+| P09 — Inès | avance | Inès se reconnaît dans la bisexualité. La scène traite des représentations trans et non de la bisexualité. Le modèle ne retient pas d’effet spécifique sur son orientation ; cela ne signifie pas que ce cadrage est sans conséquence pour le regard des élèves. |
 
 ---
 
@@ -546,15 +546,15 @@ Lorsqu’il préfère garder cette information privée ou choisir les personnes 
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | Il choisit les contextes dans lesquels sa transition est connue. Le récit transforme cette maîtrise de l’information en manque de courage ou en refus de lui-même. |
-| P02 — Jade | reste | Elle n’a pas parlé de son orientation à sa famille et ne souhaite pas que toute sa relation soit publique. La carte dévalorise précisément ce choix de confidentialité. |
-| P03 — Sam | reste | Sa famille ne connaît pas encore sa non-binarité. Le récit lui impose l’idée qu’iel devrait tout révéler pour être considéré·e comme authentique. |
-| P04 — Arthur | avance | Il n’a pas à annoncer son hétérosexualité ou sa cisidentité pour être reconnu comme sincère. L’injonction décrite ne pèse pas sur son profil. |
-| P05 — Sofia | avance | Elle n’a pas d’identité personnelle à dévoiler dans le cadre décrit. La composition de sa famille est connue et ne dépend pas d’un coming out de sa part. |
-| P06 — Mehdi | reste | Il choisit de ne pas parler de son orientation à son équipe de football. Le récit présente cette prudence comme une faiblesse plutôt que comme une décision légitime. |
-| P07 — Camille | reste | Les personnes aromantiques et asexuelles doivent souvent expliquer une expérience intime pour être crues. La carte transforme le droit de ne pas se justifier en refus de soi. |
+| P01 — Noé | reste | Noé souhaite choisir à qui parler de sa transition. Les récits associent le dévoilement à tout l’entourage au courage et présentent la confidentialité comme un mensonge ou une faiblesse. Cette injonction au coming out, c’est-à-dire la pression à révéler une information personnelle, dévalorise un choix qui lui appartient. |
+| P02 — Jade | reste | Jade n’a pas parlé de son orientation à sa famille et choisit ses interlocuteurs. Le récit présente ce choix comme un mensonge ou un manque d’acceptation. Le coming out peut être choisi, partiel ou ne pas avoir lieu ; le respect de Jade ne dépend pas d’une révélation publique. |
+| P03 — Sam | reste | La famille de Sam ne connaît pas sa non-binarité, mais ses amis proches la respectent. Le récit présente une révélation à tout l’entourage comme une preuve d’authenticité. Sam peut choisir à qui en parler, sans avoir à justifier ce choix. |
+| P04 — Arthur | avance | Arthur se définit comme hétérosexuel et cisgenre. Les récits décrivent une pression au dévoilement des orientations ou identités LGBT+. La simulation ne retient pas pour lui cet obstacle précis, sans exclure des questions ou des suppositions sur sa propre orientation. Il peut défendre le respect de la vie privée de chacun. |
+| P05 — Sofia | avance | Sofia vit avec ses deux mères. Certaines personnes au lycée connaissent sa famille, d’autres non. Les récits portent sur le dévoilement de l’orientation ou de l’identité d’une personne LGBT+. Aucun obstacle supplémentaire lié à ce mécanisme n’est retenu pour Sofia, qui reste libre de choisir ce qu’elle dit de sa vie familiale. |
+| P06 — Mehdi | reste | Mehdi fréquente un garçon et son équipe de football ne connaît pas son orientation. Le récit présente la confidentialité comme une faiblesse. Or choisir ses interlocuteurs peut être une stratégie de protection ou simplement un choix personnel, même lorsque des proches sont soutenants. |
+| P07 — Camille | reste | Camille se définit comme aromantique et asexuelle et trouve du soutien auprès de ses amis proches. Les récits valorisent le dévoilement à tout l’entourage et dévalorisent la confidentialité. Ce cadrage pourrait ajouter une pression à expliquer son expérience. Elle n’a pas à en apporter la preuve ni à en parler publiquement. |
 | P08 — Lou | reste | Son intersexuation relève d’une information corporelle et médicale privée. Elle n’a aucune obligation de la révéler pour être honnête ou pleinement elle-même. |
-| P09 — Inès | reste | Une seule amie connaît sa bisexualité. Le récit lui impose une révélation générale alors qu’elle peut légitimement choisir ses interlocuteurs. |
+| P09 — Inès | reste | Une amie proche connaît la bisexualité d’Inès. Les récits valorisent le dévoilement à tout l’entourage et présentent la confidentialité comme un manque de sincérité ou d’acceptation. Inès peut choisir à qui parler de son orientation, sans que ce choix invalide la manière dont elle se définit. |
 
 ---
 
@@ -624,15 +624,15 @@ Lorsqu’il s’agit d’une fille et d’un garçon, ces gestes attirent rareme
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | avance | Aucune relation n’est précisée dans son profil et son orientation hétérosexuelle ne rendrait pas automatiquement visible sa transidentité. Aucun obstacle concret n’est retenu. |
-| P02 — Jade | reste | Se tenir la main avec sa petite amie rendrait immédiatement leur relation visible dans le lycée. Elle doit anticiper les regards, les rumeurs et une possible diffusion jusqu’à sa famille. |
-| P03 — Sam | avance | Aucune personne partenaire n’est définie dans son profil. La pansexualité ne suffit pas à conclure que tout geste affectif provoquerait un outing. |
-| P04 — Arthur | avance | Un geste avec une fille correspondrait aux attentes hétérosexuelles dominantes et attirerait rarement l’attention. Il ne doit pas calculer ce qu’il révèle de son orientation. |
-| P05 — Sofia | avance | La scène concerne sa propre relation, pas celle de ses mères. Son orientation hétérosexuelle lui permettrait de rendre visible un couple attendu sans exposition particulière. |
-| P06 — Mehdi | reste | Se tenir la main avec le garçon qu’il fréquente rendrait son orientation visible au-delà de ses proches et pourrait atteindre son équipe de football. Le geste ordinaire exige donc un calcul préalable. |
-| P07 — Camille | avance | Elle n’est pas en couple et ne souhaite pas en former. La scène ne lui impose pas d’accomplir le geste et ne crée pas, dans le texte retenu, un obstacle direct. |
-| P08 — Lou | avance | Aucune relation ni orientation n’est précisée dans son profil. Son intersexuation n’est pas rendue visible par un geste affectif ordinaire. |
-| P09 — Inès | avance | Elle est actuellement en couple avec un garçon. Se tenir la main ne révèle pas sa bisexualité et correspond à une relation socialement attendue. |
+| P01 — Noé | avance | La fiche de Noé ne décrit pas de relation actuelle. Un geste affectueux ne renseigne pas à lui seul sur son identité de genre. Aucun obstacle spécifique lié à la visibilité d’une relation n’est retenu ici, sans présumer ce que les autres pourraient penser de lui. |
+| P02 — Jade | reste | Jade est en couple avec une fille et choisit qui connaît leur relation. Si elles se tiennent la main dans la cour, Jade pourrait craindre des regards ou des rumeurs qui circuleraient jusqu’à sa famille. L’autocensure, ici le fait de renoncer à un geste par anticipation des réactions, est une possibilité, pas une réaction obligatoire. |
+| P03 — Sam | avance | Aucune relation n’est précisée dans la fiche de Sam. Sa pansexualité ne permet pas de savoir avec qui Sam pourrait partager un geste affectueux, ni ce que les autres en déduiraient. La simulation ne retient pas d’effet spécifique dans cette scène. |
+| P04 — Arthur | avance | Arthur se définit comme hétérosexuel, mais sa fiche ne précise aucune relation. S’il partageait un geste affectueux avec une fille, ce geste correspondrait au modèle peu remarqué dans le récit. Cela ne garantit pas l’absence de regards ; aucun obstacle supplémentaire lié à ce mécanisme n’est retenu pour lui. |
+| P05 — Sofia | avance | Sofia se définit comme hétérosexuelle ; aucune relation personnelle n’est décrite. La scène ne porte pas sur la relation de ses deux mères. Le modèle ne retient pas d’effet spécifique lié à la visibilité de son propre couple, sans en supposer l’existence. |
+| P06 — Mehdi | reste | Mehdi fréquente un garçon et n’en a pas parlé à ses coéquipiers. Un geste affectueux en public pourrait rendre leur relation visible ou susciter des suppositions, sans établir à lui seul son orientation. Il pourrait limiter ce geste pour éviter des rumeurs. Un cadre qui recadre les moqueries peut lui offrir davantage de liberté. |
+| P07 — Camille | avance | Camille ne souhaite pas former de couple. Cela ne signifie pas qu’elle ne partage aucun geste affectueux : ses amitiés comptent beaucoup pour elle. Aucun obstacle spécifique lié à la visibilité d’un couple n’est retenu dans sa situation. |
+| P08 — Lou | avance | Lou ne souhaite pas utiliser d’étiquette pour son orientation et aucune relation actuelle n’est décrite dans sa fiche. Un geste affectueux ne renseigne pas sur ses caractéristiques sexuées. Aucun obstacle supplémentaire lié à la visibilité d’une relation n’est établi dans cette scène. |
+| P09 — Inès | avance | Inès est actuellement en couple avec un garçon. Dans le récit, les gestes entre une fille et un garçon sont rarement remarqués. Cela illustre l’hétéronormativité : le fait de considérer l’hétérosexualité comme allant de soi. Cette moindre attention ne rend pas Inès hétérosexuelle et n’exclut pas l’effacement de sa bisexualité. |
 
 ---
 
@@ -664,14 +664,14 @@ Un camarade demande à [Prénom] : « Et toi, qui te plaît en ce moment ? »
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | avance | Aucune personne qui lui plaît n’est précisée. Son orientation hétérosexuelle lui permettrait en outre de répondre sans rendre visible sa transition. Aucun obstacle certain n’est retenu. |
-| P02 — Jade | reste | Nommer sa petite amie révélerait immédiatement son orientation et sa relation à des camarades qui ne les connaissent pas. Elle doit rester vague, mentir ou assumer un outing. |
-| P03 — Sam | avance | Aucune personne qui lui plaît n’est indiquée. Sa pansexualité ne suffit pas à conclure qu’une réponse précise dévoilerait son identité ou son orientation. |
-| P04 — Arthur | avance | Il peut parler d’une fille sans que son orientation ou son identité deviennent une information nouvelle. La conversation reste pour lui ordinaire. |
-| P05 — Sofia | avance | Son orientation hétérosexuelle lui permet de répondre dans le cadre attendu sans devoir expliquer sa famille ou révéler une information minoritaire. |
-| P06 — Mehdi | reste | Nommer le garçon qu’il fréquente révélerait son orientation au groupe. Il doit calculer qui écoute et ce qui pourrait circuler jusqu’à son équipe. |
-| P07 — Camille | reste | La question suppose que toute personne a nécessairement quelqu’un qui lui plaît. Elle doit se justifier, inventer une réponse ou expliquer son aromantisme. |
-| P08 — Lou | avance | Aucune orientation ni relation n’est définie dans son profil. Son intersexuation ne devient pas visible par cette question ; aucun obstacle précis n’est retenu. |
+| P01 — Noé | avance | Noé se définit comme hétérosexuel, mais sa fiche ne précise pas si quelqu’un lui plaît. Il pourrait répondre, dire que personne ne lui plaît ou garder cette information privée. Aucun obstacle supplémentaire lié au dévoilement de sa transition n’est établi dans cette conversation. |
+| P02 — Jade | reste | Jade est en couple avec une fille et choisit qui connaît leur relation. Si elle en parle, des camarades pourraient faire des suppositions sur son orientation ou diffuser l’information. Anticiper ces réactions peut conduire à l’autocensure, c’est-à-dire à limiter ce qu’elle dit. Elle peut aussi ne pas répondre, sans que ce soit un mensonge. |
+| P03 — Sam | avance | La fiche de Sam ne précise pas si quelqu’un lui plaît. Sa pansexualité ne permet pas de déduire le genre d’une personne qui pourrait lui plaire. Le modèle ne retient donc pas de risque spécifique de dévoilement dans cette conversation ; Sam reste libre de ne pas répondre. |
+| P04 — Arthur | avance | Arthur se définit comme hétérosexuel, mais sa fiche ne précise pas si quelqu’un lui plaît. La conversation ne décrit pas de pression particulière sur son orientation ; il peut répondre ou garder sa vie affective privée. Cela n’exclut pas les suppositions liées à ses goûts dans d’autres échanges. |
+| P05 — Sofia | avance | Sofia se définit comme hétérosexuelle. Sa fiche ne dit pas si quelqu’un lui plaît. La question ne porte pas sur sa famille avec deux mères. Le modèle ne retient pas d’effet spécifique de dévoilement, sans supposer qu’elle veuille parler de sa vie affective. |
+| P06 — Mehdi | reste | Mehdi fréquente un garçon et son équipe de football ne connaît pas son orientation. S’il le mentionne, l’information sur leur relation pourrait circuler au-delà de ses proches, sans établir à elle seule son orientation. Il pourrait anticiper ce risque avant de parler. Ses camarades peuvent respecter une réponse ou un refus de répondre. |
+| P07 — Camille | reste | Camille se définit comme aromantique et asexuelle. La question « qui te plaît ? » suppose qu’une telle personne existe. Elle peut traduire une norme implicite liée à l’attirance et au couple, proche de l’amatonormativité : l’idée qu’une relation amoureuse devrait occuper une place centrale dans toute vie. Camille peut dire que personne ne lui plaît ou ne pas répondre, sans devoir expliquer son identité. |
+| P08 — Lou | avance | Lou n’utilise pas d’étiquette pour son orientation et aucune relation actuelle n’est définie dans sa fiche. La question ne révèle pas sa variation intersexe. Le modèle ne retient pas de risque spécifique dans cette scène ; comme les autres élèves, Lou peut choisir de ne pas répondre. |
 | P09 — Inès | avance | Elle peut parler de son petit ami actuel sans révéler sa bisexualité. La conversation correspond à une relation réelle et socialement attendue. |
 
 ---
@@ -704,15 +704,15 @@ Elle n’est présentée ni comme un problème, ni comme le sujet principal du r
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | avance | Le récit élargit les manières de vivre présentées comme ordinaires. Il peut voir que la diversité n’est pas nécessairement associée à la souffrance ou au conflit. |
-| P02 — Jade | avance | Une relation entre femmes peut conduire à une famille montrée comme normale, avec une histoire qui ne se réduit pas à l’homophobie. |
-| P03 — Sam | avance | Le support crée un environnement où plusieurs formes de famille ont une place sans devoir se justifier. Cette normalisation contribue à un climat plus accueillant. |
-| P04 — Arthur | avance | Il découvre une famille différente de la sienne intégrée naturellement au récit. Cela ne lui retire aucune place et élargit sa compréhension du monde. |
-| P05 — Sofia | avance | Sa famille apparaît enfin comme une famille ordinaire, présente dans une histoire qui parle aussi d’autre chose. Elle peut se reconnaître sans être transformée en problème. |
-| P06 — Mehdi | avance | Le récit montre qu’une relation entre personnes du même genre peut s’inscrire dans une vie familiale ordinaire et durable. |
-| P07 — Camille | avance | La présence de cette famille ne lui impose pas de se projeter elle-même dans un couple. Le récit élargit les possibles sans rendre la conjugalité obligatoire. |
-| P08 — Lou | avance | La diversité est intégrée sans curiosité intrusive ni médicalisation. Le climat créé reconnaît que toutes les différences n’ont pas à devenir un problème narratif. |
-| P09 — Inès | avance | Elle peut imaginer différentes trajectoires relationnelles sans que l’une d’elles soit présentée comme anormale ou uniquement conflictuelle. |
+| P01 — Noé | avance | Noé connaît le soutien de sa famille. Le roman montre une famille avec deux mères dans une histoire ordinaire, sans la réduire aux conflits. Cette représentation peut enrichir l’image des vies LGBT+, sans prétendre représenter spécifiquement l’expérience de Noé. |
+| P02 — Jade | avance | Jade est en couple avec une fille. Le roman présente une famille avec deux mères sans en faire un problème. Cela offre un exemple de vie ordinaire impliquant des femmes, sans présumer que Jade souhaite elle-même fonder une famille. |
+| P03 — Sam | avance | Le roman présente une famille avec deux mères sans faire de cette configuration un problème à expliquer. Cette représentation non stigmatisante, qui ne réduit pas une différence à un problème, offre un exemple de diversité familiale à toute la classe. Elle ne représente pas nécessairement la non-binarité de Sam et ne garantit pas à elle seule un climat respectueux. |
+| P04 — Arthur | avance | Arthur peut découvrir une famille avec deux mères intégrée naturellement à l’histoire. La fiche ne précise pas la composition de sa propre famille. Le récit élargit les exemples de familles présentés à tous, sans retirer de place aux autres configurations. |
+| P05 — Sofia | avance | Sofia vit avec ses deux mères. Le roman présente une configuration familiale comparable à la sienne dans une histoire qui parle aussi d’autre chose. Elle pourrait s’y reconnaître sans avoir à expliquer sa famille à la classe. |
+| P06 — Mehdi | avance | Mehdi fréquente un garçon. Voir une famille avec deux mères intégrée à une histoire qui parle aussi d’autre chose peut élargir les représentations des familles homoparentales. Cela ne présume ni son projet familial ni l’avenir de sa relation actuelle. |
+| P07 — Camille | avance | Camille accorde une grande importance à ses amitiés et ne souhaite pas former de couple. Le roman représente une famille avec deux mères sans en faire un problème. Cela ne prescrit aucun projet à Camille. D’autres récits pourraient aussi valoriser les amitiés et les vies sans couple. |
+| P08 — Lou | avance | Le roman donne une place à une famille avec deux mères sans réduire ses personnages à leur configuration familiale. Il ne parle pas de l’intersexuation. Le même principe de représentation respectueuse pourrait être mobilisé dans d’autres récits, sans demander à Lou de parler de son corps. |
+| P09 — Inès | avance | Inès se reconnaît dans la bisexualité. La famille avec deux mères est présentée comme une famille ordinaire. Le récit élargit les modèles familiaux disponibles sans préciser l’orientation des mères ni permettre de déduire les projets d’Inès. |
 
 ---
 
@@ -743,15 +743,15 @@ La séance présente également des relations respectueuses, différentes famill
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | avance | La séance reconnaît les difficultés sans définir toute sa vie par elles. Elle lui donne aussi des exemples de soutien, de relations et de projets possibles. |
-| P02 — Jade | avance | Elle peut entendre parler des violences tout en rencontrant des relations lesbiennes respectueuses et des ressources concrètes. Son avenir n’est pas réduit au rejet. |
-| P03 — Sam | avance | La diversité des identités et des relations est présentée avec des possibilités d’action. Iel peut se reconnaître sans être enfermé·e dans un récit de souffrance. |
-| P04 — Arthur | avance | Il reçoit des connaissances sur les discriminations et apprend aussi comment soutenir ses pairs. La séance l’inclut comme acteur possible du climat scolaire. |
-| P05 — Sofia | avance | Sa famille peut apparaître parmi différentes familles ordinaires, tout en disposant de mots pour comprendre et contester les violences qui pourraient la viser. |
-| P06 — Mehdi | avance | La séance montre à la fois les risques et les soutiens possibles. Elle lui permet de penser sa relation et son avenir sans nier les difficultés de son environnement sportif. |
-| P07 — Camille | avance | L’aromantisme et l’asexualité peuvent être présentés comme des expériences légitimes, sans que l’absence de couple soit confondue avec une souffrance à corriger. |
-| P08 — Lou | avance | La séance peut distinguer intersexuation, identité de genre et orientation, tout en donnant des ressources respectueuses et non médicalisantes. |
-| P09 — Inès | avance | La bisexualité peut être reconnue comme une orientation complète, avec des parcours ordinaires et des moyens de répondre à son effacement ou à sa sexualisation. |
+| P01 — Noé | avance | Noé bénéficie du soutien de sa famille et de l’usage de son prénom par la plupart des adultes. La séance associe les difficultés à des exemples de vie ordinaire, de soutien et d’action. Si des parcours trans y figurent, ils pourraient apporter des repères complémentaires à son expérience. |
+| P02 — Jade | avance | Jade est en couple avec une fille et choisit à qui en parler. La séance présente des relations respectueuses et des ressources. Si elle inclut des relations entre filles, elle peut offrir des repères utiles sans obliger Jade à parler de sa relation. |
+| P03 — Sam | avance | Les amis de Sam respectent son identité non binaire. Les exemples de vie ordinaire et les possibilités d’action décrits offrent des ressources pour discuter du respect. Des expériences non binaires et pansexuelles pourraient compléter les supports, si elles n’y figurent pas déjà. |
+| P04 — Arthur | avance | Arthur peut être visé par des remarques homophobes liées à ses activités ou à son apparence. La séance propose des connaissances, des ressources et des façons d’agir. Elle lui offre l’occasion de réfléchir à la manière de repérer une moquerie, de soutenir un camarade ou de demander lui-même du soutien, sans garantir ce qu’il fera ensuite. |
+| P05 — Sofia | avance | Sofia vit avec ses deux mères. La séance présente différentes familles et des moyens d’agir face aux discriminations. Si les familles homoparentales y figurent, elle pourrait y retrouver des exemples proches de son expérience. Nul besoin de lui demander de présenter sa propre famille. |
+| P06 — Mehdi | avance | Mehdi dispose du soutien de ses proches, mais son orientation n’est pas connue de ses coéquipiers. La séance propose des ressources et des exemples de relations respectueuses. Cela pourrait l’aider à identifier des soutiens, notamment si des moqueries surviennent dans le cadre sportif. |
+| P07 — Camille | avance | Les amitiés occupent une place centrale dans la vie de Camille. Une séance diversifiée peut aussi présenter l’aromantisme et l’asexualité et montrer qu’une vie sans couple n’est pas nécessairement une vie sans liens. Le récit ne précise pas si ces exemples sont présents ; leur inclusion élargirait les expériences représentées. |
+| P08 — Lou | avance | Lou souhaite préserver la confidentialité de sa variation intersexe. Une séance diversifiée peut distinguer caractéristiques sexuées, identité de genre et orientation, et présenter des ressources fiables. Le récit ne précise pas si cette distinction est faite. Elle peut être enseignée sans solliciter de témoignage personnel. |
+| P09 — Inès | avance | Inès se définit comme bisexuelle et est en couple avec un garçon. Une séance diversifiée pourrait aborder l’effacement de la bisexualité et présenter des relations respectueuses sans déduire une orientation du genre d’un partenaire. Le récit ne précise pas si cette orientation est abordée. |
 
 ---
 
@@ -782,15 +782,15 @@ Les garçons sensibles, créatifs, peu compétitifs ou ne correspondant pas à c
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | Il peut ressentir une pression particulière à prouver sa masculinité pour éviter que son genre soit remis en question. Le modèle restreint les manières d’être reconnu comme garçon. |
-| P02 — Jade | avance | La carte décrit d’abord les modèles proposés aux garçons. Son profil ne permet pas de retenir ici un obstacle personnel direct. |
+| P01 — Noé | reste | Noé se définit comme un garçon trans et aime le basket et les jeux de stratégie. Les récits valorisent presque toujours le même modèle de masculinité. Cela pourrait exercer une pression pour s’y conformer afin d’être reconnu comme garçon, même si certaines activités de Noé correspondent à ce modèle. Son genre n’a pas à être prouvé par ses goûts. |
+| P02 — Jade | avance | Jade est une fille et la scène décrit les modèles masculins. Le modèle ne retient pas d’effet personnel spécifique pour elle. Ces représentations peuvent toutefois influencer les attentes dans les relations entre élèves, quelle que soit leur orientation. |
 | P03 — Sam | avance | Iel ne se définit pas comme garçon et la scène ne décrit pas directement les représentations non binaires. Aucun obstacle spécifique n’est retenu dans cette carte. |
-| P04 — Arthur | reste | Ses pratiques artistiques, sa sensibilité et le vernis qu’il porte parfois l’éloignent du garçon valorisé. Les représentations le renvoient au rôle du garçon faible ou comique. |
-| P05 — Sofia | avance | La situation ne vise pas directement les attentes imposées aux filles. Elle avance dans cette carte précise. |
-| P06 — Mehdi | reste | Dans le football, il compose déjà avec un modèle de virilité hétérosexuelle. Les représentations renforcent l’idée qu’un garçon gay serait moins masculin ou moins légitime. |
-| P07 — Camille | avance | La carte porte sur les représentations masculines. Son aromantisme et son asexualité ne suffisent pas à produire ici un obstacle personnel. |
-| P08 — Lou | avance | Elle se définit comme une fille. Les modèles masculins décrits ne remettent pas directement en cause son profil. |
-| P09 — Inès | avance | La représentation restrictive des garçons ne crée pas directement un obstacle lié à sa bisexualité ou à son identité de fille. |
+| P04 — Arthur | reste | Arthur pratique la danse et porte parfois du vernis. Les récits présentent rarement les garçons qui s’écartent du modèle dominant autrement que comme faibles ou comiques. Ce cadrage peut renforcer la police de la masculinité : la surveillance ou la sanction des façons d’être garçon jugées non conformes. Ses goûts ne renseignent pas sur son orientation. |
+| P05 — Sofia | avance | Sofia est une fille et le récit décrit d’abord les attentes envers les garçons. Aucun effet personnel spécifique n’est retenu pour elle dans cette carte. Ces normes peuvent néanmoins influencer la façon dont les filles et les garçons sont censés se comporter ensemble. |
+| P06 — Mehdi | reste | Mehdi joue au football et fréquente un garçon. Les récits associent presque toujours les garçons valorisés à la virilité et à l’attirance pour les filles. Cette hétéronormativité, qui présente l’hétérosexualité comme allant de soi, pourrait renforcer la pression liée aux insultes homophobes qu’il connaît dans son équipe. Le sport n’exige pas de se conformer à ce modèle. |
+| P07 — Camille | avance | Camille ne ressent ni attirance romantique ni attirance sexuelle. La carte porte sur un modèle de masculinité, non sur les attentes amoureuses envers les filles. La simulation ne retient pas d’effet spécifique ici ; d’autres cartes permettent d’étudier ces attentes. |
+| P08 — Lou | avance | Lou se définit comme une fille. Le récit ne précise ni comment les autres perçoivent son genre ni ses caractéristiques corporelles. La simulation ne retient pas d’effet spécifique de ce modèle masculin pour elle ; elle ne déduit pas de son intersexuation qu’il la concernerait directement. |
+| P09 — Inès | avance | Inès se reconnaît dans la bisexualité. Le récit valorise des garçons attirés par les filles ; cela ne suffit pas à établir un effet personnel supplémentaire pour Inès. Le débrief peut néanmoins examiner comment ces normes façonnent les attentes concernant les relations. |
 
 ---
 

@@ -163,3 +163,8 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - 46 propositions I02–I07 intégrées, dont 39 adaptées. Huit cas A10 restent bloqués. Distinction statistiques et identification, neutralité et respect, diversité corporelle et identité, relations documentées et autodétermination, corpus principalement associé à la souffrance. Aucun changement de scénario, aucune décision modifiée.
 - 533 décisions et 61 scènes inchangées ; 440 parties runtime, build, parité UI/moteur, navigation, Éléa, contrats UI et 46 essais Chromium ciblés réussis ; trois captures examinées. 186 cas passés sur quatre versions successives, non rejoués intégralement sur le dernier commit.
 - 124/261 candidats V/I intégrés ; 137 restants (72 à relire, 9 à adapter, 56 bloqués). Priorité I08–I16, puis examen V03/V15. Registres centraux 36–39. Aucun quiz, aucune publication ni validation externe.
+
+## Consolidation — cinquième lot texte seul, 5 décembre
+- 67 propositions I08/I09/I10/I12–I16 intégrées, dont 38 adaptées. Cinq nouveaux cas réservés : I08/P03, I09/P03, I10/P08, I13/P09, I16/P03. Aucun changement de scénario, aucune décision modifiée. Les treize candidats I restants dépendent des arbitrages.
+- 533 décisions et 61 scènes inchangées ; 440 parties runtime, build, parité UI/moteur, navigation, Éléa, contrats UI et 67 essais Chromium ciblés réussis ; trois captures examinées. 253 cas passés sur cinq versions successives, non rejoués intégralement sur le dernier commit.
+- 191/261 candidats V/I intégrés ; 70 restants (8 à relire, 6 à adapter, 56 bloqués). Examiner les dépendances des 14 candidats V03/V15 avant intégration. Registres centraux 40–44. Aucun quiz, aucune publication ni validation externe.

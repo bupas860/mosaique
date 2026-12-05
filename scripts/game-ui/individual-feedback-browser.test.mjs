@@ -61,6 +61,13 @@ for(const key of ["I02/P01", "I02/P02", "I02/P03", "I02/P04", "I02/P05", "I02/P0
  const other=Object.keys(scene.feedbacksByCharacter).find(id=>id!==cid);
  cases.push(["invisible-effects",sid,cid,other,cases.length%2===0?390:1440]);
 }
+// Lot de rapprochement I08 à I16 hors I11 et arbitrages.
+for(const key of ["I08/P01", "I08/P02", "I08/P04", "I08/P05", "I08/P06", "I08/P07", "I08/P08", "I08/P09", "I09/P01", "I09/P02", "I09/P04", "I09/P05", "I09/P06", "I09/P07", "I09/P08", "I09/P09", "I10/P01", "I10/P02", "I10/P03", "I10/P04", "I10/P05", "I10/P06", "I10/P07", "I10/P09", "I12/P01", "I12/P02", "I12/P03", "I12/P04", "I12/P05", "I12/P06", "I12/P07", "I12/P08", "I12/P09", "I13/P01", "I13/P02", "I13/P03", "I13/P04", "I13/P05", "I13/P06", "I13/P07", "I13/P08", "I14/P01", "I14/P02", "I14/P03", "I14/P04", "I14/P05", "I14/P06", "I14/P07", "I14/P08", "I14/P09", "I15/P01", "I15/P02", "I15/P03", "I15/P04", "I15/P05", "I15/P06", "I15/P07", "I15/P08", "I15/P09", "I16/P01", "I16/P02", "I16/P04", "I16/P05", "I16/P06", "I16/P07", "I16/P08", "I16/P09"]){
+ const [sid,cid]=key.split("/");
+ const scene=scenes[sid];
+ const other=Object.keys(scene.feedbacksByCharacter).find(id=>id!==cid);
+ cases.push(["invisible-effects",sid,cid,other,cases.length%2===0?390:1440]);
+}
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
  const start=Number(process.env.FEEDBACK_CASE_START || 0);
