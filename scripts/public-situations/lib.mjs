@@ -19,28 +19,18 @@ const focalConfig = {
   X: { id: "X", label: "Intersectionnalités", slug: "intersectionnalites" },
 };
 
-function documentsRoot() {
-  const candidates = [
-    process.env.MOSAIQUE_IMPORT_DIR,
-    path.resolve(ROOT, "../mosaique-import"),
-  ].filter(Boolean);
-  const found = candidates.find((candidate) => existsSync(candidate));
-  if (!found) throw new Error("Sources éditoriales introuvables. Définir MOSAIQUE_IMPORT_DIR ou placer mosaique-import à côté du dépôt.");
-  return found;
-}
-
 function sourcePaths() {
-  const docs = documentsRoot();
+  const docs = path.join(ROOT, "docs/editorial-v2/public-situations");
   return {
-    corpus: path.join(docs, "public-lyceen/situations/139_Mosaique_Public_lyceen_Corpus_consolide_61_situations_V3.md"),
-    register: path.join(docs, "public-lyceen/situations/140_Mosaique_Public_lyceen_Registre_consolide_61_situations_V3.md"),
-    words: path.join(docs, "public-lyceen/conception/091_Mosaique_Public_lyceen_Les_mots_utiles_V2.md"),
-    alts: path.join(docs, "073_Cahier_textes_alternatifs_illustrations_Mosaique_V1.md"),
+    corpus: path.join(docs, "139_Mosaique_Public_lyceen_Corpus_consolide_61_situations_V3.md"),
+    register: path.join(docs, "140_Mosaique_Public_lyceen_Registre_consolide_61_situations_V3.md"),
+    words: path.join(ROOT, "docs/editorial-v2/public-reference/091_Mosaique_Public_lyceen_Les_mots_utiles_V2.md"),
+    alts: path.join(ROOT, "docs/illustrations/073_Cahier_textes_alternatifs_illustrations_Mosaique_V1.md"),
     banks: {
-      V: path.join(docs, "biographies-personnages/100_Mode_Obstacles_visibles_V1.md"),
-      N: path.join(docs, "biographies-personnages/110_Mode_Normes_ordinaires_V1.md"),
-      I: path.join(docs, "biographies-personnages/120_Mode_Effets_invisibles_V1.md"),
-      X: path.join(docs, "biographies-personnages/130_Mode_Intersectionnalites_V1.md"),
+      V: path.join(ROOT, "docs/editorial-v2/100_Mode_Obstacles_visibles_V1.md"),
+      N: path.join(ROOT, "docs/editorial-v2/110_Mode_Normes_ordinaires_V1.md"),
+      I: path.join(ROOT, "docs/editorial-v2/120_Mode_Effets_invisibles_V1.md"),
+      X: path.join(ROOT, "docs/editorial-v2/130_Mode_Intersectionnalites_V1.md"),
     },
   };
 }

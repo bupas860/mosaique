@@ -43,6 +43,8 @@ Chantier prioritaire de la prochaine version. La ressource est un support de sé
 
 **05/12/2026 — lot 7, ressources publiques :** cinq Repères et 25 Mots utiles relus ; 35 fragments dans 19 entrées corrigés. Sources versionnées dans docs/editorial-v2/public-reference ; 198 liens différés, 25 liens internes Repères, 11 renvois préservés, 68 essais navigateur réussis. 533 décisions inchangées. Prochaine priorité : 61 fiches Situations.
 
+**05/12/2026 — lot 8, fiches Situations :** 61 fiches rapprochées des récits, 56 fragments corrigés dans 40 fiches. Sources 139/140 versionnées ; génération contrôlée contre les banques actives. 122 essais Chromium réussis, 61 récits et 533 décisions inchangés. Suite : biographies, arbitrages et recette générale.
+
 - [ ] Recentrer la page d’accueil sur les personnels éducatifs, distinguer préparation, exploration et accès à la simulation ; expliciter les usages scolaires accompagnés.
 - [ ] Finaliser, rendre accessible depuis l’application et expérimenter le [guide pédagogique](docs/GUIDE_PEDAGOGIQUE.md) (première version de travail rédigée).
 - [ ] Mettre en évidence la comparaison d’une même situation entre personnages et vérifier les explications de leurs parcours dans une séance configurée.

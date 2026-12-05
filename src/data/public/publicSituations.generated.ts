@@ -103,7 +103,7 @@ export const publicSituations = [
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
-      "Le jeu installe publiquement une orientation non hétérosexuelle dans une position dévalorisée. Certains élèves peuvent alors devoir davantage surveiller leurs réactions, leur manière de bouger ou les informations qu’ils partagent. L’effet précis dépend du profil et du contexte : la scène ne permet pas d’affirmer que chaque personne rencontre le même obstacle.",
+      "Le jeu présente publiquement l’homosexualité comme un résultat à éviter. Certains élèves peuvent alors devoir davantage surveiller leurs réactions, leur manière de bouger ou les informations qu’ils partagent. L’effet précis dépend du profil et du contexte : la scène ne permet pas d’affirmer que chaque personne rencontre le même obstacle.",
       "Le problème ne repose pas sur l’orientation réelle des participants. Personne n’a à révéler son orientation pour que la règle du jeu soit analysée."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
@@ -157,7 +157,7 @@ export const publicSituations = [
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
-      "La répétition collective et l’argument de la tradition rendent la contestation plus difficile. Une personne peut devoir choisir entre participer, se taire ou s’opposer au groupe. Les insultes placent aussi l’homosexualité dans une position dévalorisée, quelle que soit l’orientation réelle des personnes présentes.",
+      "La répétition collective et l’argument de la tradition rendent la contestation plus difficile. Une personne peut devoir choisir entre participer, se taire ou s’opposer au groupe. Les insultes dévalorisent aussi l’homosexualité, quelle que soit l’orientation réelle des personnes présentes. Elles peuvent servir de police de la masculinité : rappeler aux garçons les comportements attendus d’eux.",
       "Le ton habituel ou rituel n’annule pas l’obstacle. La scène ne permet cependant pas de conclure que chaque sport, chaque équipe ou chaque participant fonctionne de cette manière."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
@@ -205,7 +205,7 @@ export const publicSituations = [
     "altText": "Dans le hall du lycée, une adulte conseille à un élève portant une tenue inhabituelle au regard des normes de genre de mettre une veste ou de se changer.",
     "canonicalText": "À l’entrée du lycée, un adulte fait une remarque à un élève qui porte du vernis, une jupe ou une tenue jugée inhabituelle pour son genre. Il lui conseille de se changer afin d’éviter les réactions et de « ne pas provoquer inutilement ».",
     "observe": [
-      "Un adulte commente la tenue d’un élève. Il lui demande de modifier son apparence pour prévenir les réactions d’autres personnes. La remarque s’adresse à la personne susceptible d’être visée, pas à celles qui pourraient réagir de manière hostile."
+      "Un adulte commente la tenue d’un élève. Il lui conseille de modifier son apparence pour prévenir les réactions d’autres personnes. La remarque s’adresse à la personne susceptible d’être visée, pas à celles qui pourraient réagir de manière hostile."
     ],
     "focalAnalysis": [
       "Le conseil et la demande de se changer sont directement observables. Le mécanisme principal est une injonction à la conformité de genre : la tenue est traitée comme la cause du problème, tandis que les réactions annoncées ne sont pas recadrées.",
@@ -266,7 +266,7 @@ export const publicSituations = [
       "Le refus est explicite et directement perceptible. Le mécanisme principal est le refus de reconnaître le prénom d’usage malgré la demande de l’élève. La présence d’une liste administrative sert ici à justifier cette décision."
     ],
     "whyItMatters": [
-      "L’élève perd la possibilité d’être appelé comme il l’a demandé dans la vie du lycée. Selon le contexte, l’emploi d’un autre prénom peut aussi rendre visible une différence entre les documents et la vie quotidienne. L’effet dépend de la situation : la fiche n’affirme pas que toute personne utilisant un prénom d’usage rencontre exactement les mêmes conséquences.",
+      "Dans cet échange, l’adulte refuse d’utiliser le prénom indiqué par l’élève. Selon le contexte, l’emploi d’un autre prénom peut aussi rendre visible une différence entre les documents et la vie quotidienne. L’effet dépend de la situation : la fiche n’affirme pas que toute personne utilisant un prénom d’usage rencontre exactement les mêmes conséquences.",
       "Une information administrative nécessaire dans un contexte précis n’a pas à devenir automatiquement la manière de s’adresser publiquement à une personne. L’identité de l’élève ne dépend pas de la décision de l’adulte ni de la liste qu’il consulte."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
@@ -317,11 +317,11 @@ export const publicSituations = [
       "Une information personnelle est publiée dans un espace numérique lié à la classe. Elle est commentée, copiée et transmise dans plusieurs groupes. La personne concernée ne maîtrise plus les destinataires ni les nouvelles copies."
     ],
     "focalAnalysis": [
-      "La publication et la circulation numérique sont directement repérables. Le mécanisme associe outing numérique, atteinte à la vie privée et amplification par le cyberharcèlement. L’information peut être vraie, fausse ou déformée : sa diffusion sans maîtrise reste l’élément central.",
+      "La publication et la circulation numérique sont directement repérables. Le mécanisme associe diffusion numérique d’informations intimes, atteinte possible à la vie privée et amplification par les partages. Une information vraie dévoilée sans accord à de nouveaux destinataires peut constituer un outing. Les faits décrits peuvent relever du cyberharcèlement ; leur qualification dépend du contexte. L’information peut être vraie, fausse ou déformée : sa diffusion sans maîtrise reste l’élément central.",
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
-      "Chaque copie étend le nombre de personnes qui peuvent recevoir l’information. Les captures peuvent poursuivre la circulation hors du premier groupe et hors du temps scolaire. La personne peut alors devoir corriger une affirmation, répondre à des questions ou protéger plusieurs aspects de sa vie sans pouvoir reprendre toutes les copies.",
+      "Chaque copie peut élargir le nombre de personnes qui reçoivent l’information. Les captures peuvent poursuivre la circulation hors du premier groupe et hors du temps scolaire. La personne peut alors devoir corriger une affirmation, répondre à des questions ou protéger plusieurs aspects de sa vie sans pouvoir reprendre toutes les copies.",
       "Une information n’est pas rendue publique parce qu’elle paraît plausible ou parce que quelques personnes la connaissent déjà. L’obstacle concerne aussi la perte de contrôle sur ses destinataires et sur le moment du dévoilement."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
@@ -372,7 +372,7 @@ export const publicSituations = [
       "Une élève décrit ce qu’elle ressent et le projet qu’elle ne souhaite pas. Une autre personne conteste sa capacité à le savoir. Elle annonce qu’une rencontre future modifiera nécessairement cette expérience."
     ],
     "focalAnalysis": [
-      "La réponse prononcée est l’élément directement observable. Le mécanisme principal est la négation de l’aromantisme et de l’asexualité, présentés comme une immaturité, une peur ou une phase qui devrait disparaître."
+      "La réponse prononcée est l’élément directement observable. Le mécanisme principal est la négation de l’aromantisme et de l’asexualité, présentés comme une expérience provisoire liée à l’âge, qui devrait disparaître."
     ],
     "whyItMatters": [
       "La parole de l’élève n’est pas accueillie comme une description valable de son expérience actuelle. Elle est remplacée par un avenir décidé par quelqu’un d’autre. L’élève peut alors devoir argumenter, laisser la discussion se poursuivre ou se taire pour ne pas voir son expérience remise en cause.",
@@ -480,7 +480,7 @@ export const publicSituations = [
       "Un élève vient de parler de son orientation. Son camarade affirme d’abord que cela ne le dérange pas, puis lui demande de garantir l’absence d’attirance envers lui. L’échange place immédiatement une distance dans leur relation."
     ],
     "focalAnalysis": [
-      "La question et la mise à distance sont directement observables. Le mécanisme principal est la présomption qu’une personne serait attirée par toutes les personnes du genre concerné. L’acceptation annoncée devient conditionnelle à une réassurance."
+      "La question et la mise à distance sont directement observables. Le mécanisme principal est la présomption qu’une orientation implique une attirance envers son interlocuteur. Le récit ne précise pas le genre de ce dernier. L’acceptation annoncée devient conditionnelle à une réassurance."
     ],
     "whyItMatters": [
       "L’élève doit rassurer son camarade pour que la relation ordinaire puisse continuer. Son orientation est traitée comme un risque dirigé vers les personnes présentes, alors qu’elle ne permet pas de déduire une attirance pour chacune d’elles. Cette présomption peut limiter la manière de parler de soi ou de maintenir une proximité amicale.",
@@ -588,10 +588,10 @@ export const publicSituations = [
       "Une conversation porte sur une personne qui n’est pas présente. Un camarade l’interrompt, rappelle une limite et change de sujet. Il ne confirme ni ne dément l’information commentée."
     ],
     "focalAnalysis": [
-      "L’intervention protectrice est immédiatement visible. Le camarade agit sur la conversation en cours : il empêche qu’une curiosité collective devienne une rumeur ou une mise en spectacle. Il parle de la limite à respecter, pas de l’identité de la personne absente."
+      "L’intervention protectrice est immédiatement visible. Le camarade agit sur la conversation en cours : il interrompt les commentaires et peut limiter leur transformation en rumeur ou en mise en spectacle. Il parle de la limite à respecter, pas de l’identité de la personne absente."
     ],
     "whyItMatters": [
-      "Une information personnelle n’est pas librement partageable parce qu’elle paraît plausible ou qu’elle est déjà connue de quelques personnes. L’intervention réduit le risque de circulation et évite que la personne concernée doive venir confirmer, nier ou expliquer sa situation. Elle peut ainsi conserver davantage de maîtrise sur les destinataires et les contextes dans lesquels elle parle d’elle-même.",
+      "Une information personnelle n’est pas librement partageable parce qu’elle paraît plausible ou qu’elle est déjà connue de quelques personnes. L’intervention peut réduire le risque de circulation sans demander à la personne concernée de confirmer, nier ou expliquer sa situation. Elle peut ainsi conserver davantage de maîtrise sur les destinataires et les contextes dans lesquels elle parle d’elle-même.",
       "Cette protection ne prouve pas que la rumeur ne reprendra jamais. Elle montre une action située qui augmente la marge de manœuvre sans exposer davantage la personne."
     ],
     "protectionHeading": "Ce que cette protection change",
@@ -642,7 +642,7 @@ export const publicSituations = [
       "Un élève porte un petit badge sur son sac. Un adulte identifie ce symbole comme militant ou communautariste et demande son retrait. La scène ne mentionne pas le traitement d’autres signes ou messages dans l’établissement."
     ],
     "focalAnalysis": [
-      "La demande de retrait est explicite et directement observable. Le mécanisme principal est une injonction à la discrétion : toute visibilité ou solidarité LGBT est assimilée à un militantisme excessif. L’analyse porte sur le traitement particulier du symbole arc-en-ciel dans cette scène."
+      "La demande de retrait est explicite et directement observable. Le mécanisme principal est une injonction à la discrétion : le symbole porté dans cette scène est assimilé à un militantisme excessif. L’analyse porte sur le traitement particulier du symbole arc-en-ciel dans cette scène."
     ],
     "whyItMatters": [
       "Le badge peut exprimer une appartenance, un soutien ou simplement une volonté de rendre un signe visible. Demander son retrait réduit cette possibilité et présente le symbole comme problématique en lui-même. L’effet ne dépend pas de l’identité réelle de l’élève : un badge ne permet pas de déduire son orientation ou son identité.",
@@ -696,7 +696,7 @@ export const publicSituations = [
       "La question est posée devant plusieurs élèves. Le camarade insiste alors que la personne manifeste visiblement qu’elle souhaite se retirer de l’échange. Il justifie cette insistance par sa curiosité."
     ],
     "focalAnalysis": [
-      "La question publique et sa répétition sont directement observables. Le mécanisme principal associe question intrusive, assignation et obligation de se définir pour satisfaire la curiosité d’autrui. Le problème ne dépend pas de l’identité réelle de la personne interrogée."
+      "La question publique et l’insistance malgré le malaise sont directement observables. Le mécanisme principal associe question intrusive, assignation et obligation de se définir pour satisfaire la curiosité d’autrui. Le problème ne dépend pas de l’identité réelle de la personne interrogée."
     ],
     "whyItMatters": [
       "La personne peut se retrouver à devoir répondre devant le groupe, refuser de répondre ou laisser les autres poursuivre leurs suppositions. La question réduit son choix sur le moment, les mots et les destinataires d’une éventuelle information personnelle. La curiosité ne donne pas accès à son histoire corporelle, médicale ou identitaire.",
@@ -750,12 +750,12 @@ export const publicSituations = [
       "L’élève confie une information et demande qu’elle ne soit pas transmise. L’adulte décide pourtant d’appeler la famille sans demander son accord. La scène précise une intention d’aide, mais montre une diffusion contraire à la demande exprimée."
     ],
     "focalAnalysis": [
-      "La décision de transmettre est directement observable. Le mécanisme principal est un outing institutionnel : l’élève perd le contrôle des destinataires et des conditions dans lesquelles l’information personnelle est communiquée.",
+      "La décision de transmettre est directement observable. Le mécanisme principal est une transmission contraire à la demande de confidentialité. Si la famille ignorait l’information, il peut aussi s’agir d’un outing. Même déjà connue, l’information peut être retransmise d’une manière qui fragilise la confiance.",
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
       "L’élève ne choisit plus le moment, les mots ni la préparation de l’échange avec sa famille. Une intention bienveillante ne permet pas de connaître à l’avance les effets de cet appel et ne transforme pas automatiquement la divulgation en accompagnement.",
-      "La scène se situe hors d’une situation de danger immédiat ou d’un cadre exigeant une transmission. Elle ne promet donc pas un secret absolu dans toutes les circonstances : elle analyse la décision automatique représentée ici."
+      "Le récit ne mentionne ni danger immédiat ni obligation de transmission. Elle ne promet donc pas un secret absolu dans toutes les circonstances : elle analyse la décision automatique représentée ici."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
     "protectiveContent": [
@@ -862,7 +862,7 @@ export const publicSituations = [
       "La circulation de la rumeur est directement observable. Le mécanisme principal associe diffusion d’informations intimes, atteinte à la réputation et dilution de la responsabilité. V15 se distingue de V14 : l’affirmation est ici répétée comme si elle était déjà établie."
     ],
     "whyItMatters": [
-      "Chaque transmission élargit les destinataires et rend l’information plus difficile à reprendre. La rumeur peut être vraie, fausse ou déformée. Dans tous les cas, la personne peut être poussée à confirmer, démentir ou expliquer une relation, une sexualité ou une identité qu’elle n’avait pas choisi de rendre publique.",
+      "Chaque transmission peut élargir le cercle des destinataires et rend l’information plus difficile à reprendre. La rumeur peut être vraie, fausse ou déformée. Dans tous les cas, la personne peut être poussée à confirmer, démentir ou expliquer une relation, une sexualité ou une identité qu’elle n’avait pas choisi de rendre publique.",
       "Le fait de répéter ce qui a été entendu ne supprime pas la responsabilité du relais. Une information vraie n’est pas automatiquement une information publique."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
@@ -925,7 +925,7 @@ export const publicSituations = [
       "Un échange ultérieur peut traiter la répétition et le contexte. La personne visée ne doit pas être rendue responsable du recadrage collectif."
     ],
     "otherReading": [
-      "Le silence des témoins contribue à une norme de groupe, même lorsque tous n’approuvent pas l’insulte."
+      "Le silence des témoins peut contribuer à banaliser l’insulte, sans permettre de déduire leur approbation."
     ],
     "usefulWords": [
       {
@@ -1084,7 +1084,7 @@ export const publicSituations = [
     "protectionHeading": "Ce qui pourrait protéger",
     "protectiveContent": [
       "L’outil peut annoncer clairement, avant l’inscription, les personnes qui verront l’activité et permettre de limiter son intitulé aux destinataires qui en ont besoin. Une modalité d’inscription confidentielle peut aussi être prévue lorsque l’affichage détaillé n’est pas nécessaire.",
-      "Ces choix diminuent un risque de dévoilement sans promettre une confidentialité absolue dans tous les usages du service."
+      "Ces choix peuvent diminuer un risque de dévoilement sans promettre une confidentialité absolue dans tous les usages du service."
     ],
     "otherReading": [
       "La scène permet aussi d’observer le pouvoir exercé par les réglages par défaut d’un outil, même lorsqu’aucune personne ne décide seule de chaque affichage."
@@ -1129,7 +1129,7 @@ export const publicSituations = [
       "La consigne répartit d’abord les élèves entre filles et garçons. Elle attribue ensuite à chaque groupe un partenaire de l’autre genre. L’exercice demande une réponse personnelle sur les relations amoureuses."
     ],
     "focalAnalysis": [
-      "La difficulté est inscrite dans la consigne pédagogique. Celle-ci présente l’hétérosexualité et deux catégories de genre comme le cadre prévu pour tout le monde. La scène relève donc d’une norme ordinaire plutôt que d’une remarque hostile adressée à une personne."
+      "La difficulté est inscrite dans la consigne pédagogique. Celle-ci présente l’hétérosexualité et deux catégories de genre comme le cadre prévu pour tout le monde : c’est un exemple d’hétéronormativité et de norme binaire de genre. La scène relève donc d’une norme ordinaire plutôt que d’une remarque hostile adressée à une personne."
     ],
     "whyItMatters": [
       "Certains élèves peuvent répondre sans modifier la consigne. D’autres doivent inventer une attirance, accepter une catégorie qui ne leur correspond pas, reformuler l’exercice ou donner une information personnelle devant la classe. Leur marge de manœuvre se réduit parce que la participation attendue et le dévoilement possible sont liés.",
@@ -1183,7 +1183,7 @@ export const publicSituations = [
       "Le canevas fixe quatre éléments à présenter. Il prévoit un conjoint ou une conjointe, des enfants, un logement et une organisation familiale. La réponse doit être exposée devant la classe et porter sur l’avenir personnel de l’élève."
     ],
     "focalAnalysis": [
-      "La consigne transforme le couple et la parentalité en étapes prévues pour toutes les vies. Elle peut aussi rendre nécessaire de nommer publiquement le genre d’un futur partenaire. L’obstacle vient de ce modèle unique, même si l’activité n’a pas été conçue avec une intention hostile."
+      "La consigne transforme le couple et la parentalité en étapes prévues pour toutes les vies. Cette attente illustre notamment l’amatonormativité : l’idée qu’une relation amoureuse devrait occuper une place centrale dans toute vie. Elle peut aussi rendre nécessaire de nommer publiquement le genre d’un futur partenaire. L’obstacle vient de ce modèle unique, même si l’activité n’a pas été conçue avec une intention hostile."
     ],
     "whyItMatters": [
       "Une personne qui ne souhaite pas vivre en couple ou avoir des enfants doit inventer un projet ou contester le canevas. L’aromantisme peut être l’un des parcours pour lesquels ce modèle ne convient pas, sans déterminer à lui seul tous les projets d’une personne. Une autre personne peut être amenée à dévoiler une orientation qu’elle gardait privée. À l’inverse, une personne bisexuelle peut imaginer sincèrement un partenaire d’un genre donné : la fiche ne déduit donc pas automatiquement un obstacle de son orientation.",
@@ -1564,7 +1564,7 @@ export const publicSituations = [
       "La protection est intégrée à la procédure d’inscription. L’organisation limite la circulation automatique des informations et ne demande pas aux élèves de réparer seuls les défauts de l’outil. Elle montre qu’une norme ordinaire peut être conçue de manière protectrice."
     ],
     "whyItMatters": [
-      "Savoir quelles informations sont utilisées, pourquoi et par qui augmente la possibilité de participer aux décisions qui concernent sa vie scolaire. La séparation des accès réduit les révélations inutiles et permet de traiter différemment des données qui n’ont pas les mêmes destinataires.",
+      "Savoir quelles informations sont utilisées, pourquoi et par qui augmente la possibilité de participer aux décisions qui concernent sa vie scolaire. La séparation des accès vise à réduire les révélations inutiles et permet de traiter différemment des données qui n’ont pas les mêmes destinataires.",
       "La scène ne promet pas un secret absolu ni une sécurité parfaite. Elle décrit une organisation fictive qui rend les règles de circulation plus prévisibles."
     ],
     "protectionHeading": "Ce que cette protection change",
@@ -1723,7 +1723,7 @@ export const publicSituations = [
       "L’enseignant part d’une information statistique générale, puis la traduit en un nombre d’élèves présents dans la classe. Plusieurs regards circulent et des chuchotements commencent. Personne n’est pourtant identifié par le support."
     ],
     "focalAnalysis": [
-      "La scène montre une mise en visibilité involontaire par l’usage d’une statistique. Le nombre ne désigne personne, mais sa traduction immédiate en individus présents peut inviter le groupe à rechercher qui serait concerné. L’effet vient du cadrage et de l’anticipation qu’il provoque, pas de l’existence même des statistiques.",
+      "La scène montre une mise en visibilité involontaire par l’usage d’une statistique. Le nombre avancé dans le récit n’est pas une estimation vérifiée pour cette classe et ne désigne personne, mais sa traduction immédiate en individus présents peut inviter le groupe à rechercher qui serait concerné. L’effet vient du cadrage et de l’anticipation qu’il provoque, pas de l’existence même des statistiques.",
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
@@ -1782,7 +1782,7 @@ export const publicSituations = [
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
-      "Lorsque la place ou les droits d’un groupe deviennent une opinion parmi d’autres, les personnes concernées peuvent se retrouver transformées en sujet de discussion. Leur marge de manœuvre diminue : parler d’elles-mêmes peut être interprété comme « s’afficher », tandis que se taire laisse les autres définir ce qui serait acceptable.",
+      "Lorsque la légitimité de la visibilité d’un groupe est discutée sans rappeler le respect dû aux personnes, les personnes concernées peuvent se retrouver transformées en sujet de discussion. Leur marge de manœuvre diminue : parler d’elles-mêmes peut être interprété comme « s’afficher », tandis que se taire laisse les autres définir ce qui serait acceptable.",
       "Tout débat en classe n’est pas problématique et tout désaccord n’est pas automatiquement une discrimination. Ici, l’effet possible vient de la mise en équivalence choisie et du pouvoir de cadrage de l’enseignant. La fiche n’exige pas que les élèves partagent une même opinion personnelle."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
@@ -1833,7 +1833,7 @@ export const publicSituations = [
       "Tous les supports suivent le même ensemble de relations, de corps et de familles. Les exemples concernent uniquement des couples hétérosexuels et une famille avec un père et une mère. Les autres orientations, identités de genre et configurations familiales sont absentes du contenu global."
     ],
     "focalAnalysis": [
-      "La scène porte sur une invisibilisation pédagogique. Un exemple hétérosexuel ou une famille père-mère n’est pas problématique en soi. L’obstacle apparaît lorsque cet ensemble est présenté comme exhaustif et qu’aucune autre expérience ne reçoit de place dans la séance.",
+      "La scène porte sur une invisibilisation pédagogique. Un exemple hétérosexuel ou une famille père-mère n’est pas problématique en soi. L’obstacle apparaît lorsque cet ensemble occupe toute la séance et qu’aucune autre expérience ne reçoit de place dans les supports.",
       "Cette focale se distingue d’une consigne autobiographique imposée à un élève. Elle observe ici ce qui est enseigné à tout le groupe."
     ],
     "whyItMatters": [
@@ -1892,7 +1892,7 @@ export const publicSituations = [
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
-      "Une personne dont les caractéristiques sexuées ne correspondent pas entièrement à l’un des deux modèles entend que son corps n’a pas de place dans l’explication. Elle peut devoir chercher seule des informations ou constater que son existence est traitée comme impossible. La fiche n’invente cependant aucun ressenti précis.",
+      "Une personne dont les caractéristiques sexuées ne correspondent pas entièrement à l’un des deux modèles peut constater que son corps n’a pas de place dans l’explication proposée. Elle peut devoir chercher seule des informations ou constater que son existence est traitée comme impossible. La fiche n’invente cependant aucun ressenti précis.",
       "L’intersexuation concerne des variations corporelles. Elle n’est ni une identité de genre ni un synonyme de transidentité ou de non-binarité. Une personne intersexe peut avoir n’importe quelle identité de genre, et toute personne trans ou non binaire n’est pas intersexe."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
@@ -1995,14 +1995,14 @@ export const publicSituations = [
     "altText": "Dans un cours de cinéma ou de lettres, trois parcours narratifs projetés se terminent tous par une image de séparation, d’absence ou de solitude.",
     "canonicalText": "Dans les films, romans ou extraits étudiés pendant l’année, les rares personnages LGBT+ sont principalement associés au rejet, à la maladie, à la violence, à la solitude ou à une fin tragique.\nAucune autre trajectoire LGBT+ n’est présentée.",
     "observe": [
-      "Plusieurs œuvres ou extraits sont étudiés pendant l’année. Les personnages LGBT+ y rencontrent des parcours différents, mais toutes les trajectoires proposées conduisent principalement à la souffrance, à l’isolement ou à la disparition. Aucun autre type d’issue n’est présent dans le corpus décrit."
+      "Plusieurs œuvres ou extraits sont étudiés pendant l’année. Les personnages LGBT+ y rencontrent des parcours différents, mais les trajectoires proposées sont principalement associées à la souffrance, à l’isolement ou à une fin tragique. Aucun autre type d’issue n’est présent dans le corpus décrit."
     ],
     "focalAnalysis": [
       "L’analyse porte sur l’effet cumulatif des récits. Une œuvre tragique n’est pas problématique en elle-même et les violences réelles ne doivent pas être effacées. L’obstacle vient de la répétition de la tragédie comme seule trajectoire disponible.",
       "Cette focale ne résume pas toutes les lectures possibles de chaque œuvre."
     ],
     "whyItMatters": [
-      "Lorsque les rares personnages LGBT+ sont toujours rejetés, malades, seuls ou absents à la fin, les autres vies deviennent difficiles à imaginer dans les supports scolaires. La marge de manœuvre narrative se resserre : ces personnages semblent pouvoir exister seulement comme victimes ou comme avertissements.",
+      "Lorsque les rares personnages LGBT+ sont principalement associés au rejet, à la maladie, à la solitude ou à une fin tragique, les autres vies deviennent difficiles à imaginer dans les supports scolaires. La marge de manœuvre narrative se resserre : ces personnages semblent pouvoir exister seulement comme victimes ou comme avertissements.",
       "La fiche ne transforme pas cette représentation en conséquence psychologique certaine pour chaque élève. Elle ne garantit pas non plus qu’une fin positive soit possible dans toute situation réelle. Elle observe uniquement le manque de diversité du corpus présenté."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
@@ -2053,11 +2053,11 @@ export const publicSituations = [
       "Les personnages gays, lesbiens ou bisexuels sont présents dans plusieurs récits. Ils occupent cependant des fonctions proches : conseiller, faire rire, écouter ou aider les personnages placés au centre. Leurs relations et leurs projets restent peu développés."
     ],
     "focalAnalysis": [
-      "La scène observe une représentation subalterne et répétée. La présence numérique ne suffit pas à donner une importance narrative comparable. L’effet vient de la place périphérique ou instrumentale accordée aux mêmes orientations dans plusieurs supports.",
+      "La scène observe une représentation subalterne et répétée. Le nombre de personnages présents ne suffit pas à leur donner une importance narrative comparable. L’effet vient de la place périphérique ou instrumentale accordée aux mêmes orientations dans plusieurs supports.",
       "Cette focale ne résume pas toutes les lectures possibles de ces personnages."
     ],
     "whyItMatters": [
-      "Un personnage secondaire n’est pas problématique en soi. Mais lorsque les personnages gays, lesbiens ou bisexuels servent toujours les histoires d’amour des autres, ils disposent de moins de marge de manœuvre dans les récits. Leur orientation devient un trait utile au scénario plutôt qu’une dimension d’une vie complète.",
+      "Un personnage secondaire n’est pas problématique en soi. Mais lorsque les personnages gays, lesbiens ou bisexuels servent principalement les histoires d’amour des autres, ils disposent de moins de marge de manœuvre dans les récits. Leur orientation devient un trait utile au scénario plutôt qu’une dimension d’une vie complète.",
       "Cette répétition peut limiter les rôles et les projets dans lesquels certains élèves peuvent se reconnaître. La fiche ne prétend pas que chaque personnage devrait être principal ni que les autres identités absentes rencontrent automatiquement le même stéréotype précis."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
@@ -2105,7 +2105,7 @@ export const publicSituations = [
     "altText": "Dans une salle de documentation, trois images montrent la même personne fictive uniquement en consultation, confrontée à un conflit familial puis seule dans une chambre.",
     "canonicalText": "Dans les films, documentaires et témoignages proposés pendant l’année, les personnages trans sont principalement présentés à travers le mal-être, les troubles psychiques, les traitements médicaux, les conflits familiaux et les violences subies.\nAucun personnage trans n’est montré dans une vie quotidienne ordinaire, avec ses relations, ses activités ou ses projets.",
     "observe": [
-      "Les supports montrent des personnages trans, mais tous suivent le même cadrage. La consultation, le conflit, l’isolement et les violences occupent l’ensemble des représentations. Les relations ordinaires, les activités et les projets restent absents."
+      "Les supports montrent des personnages trans, mais ils sont principalement présentés sous le même angle. Les soins, le conflit, le mal-être et les violences occupent une place centrale dans les représentations décrites. Les relations ordinaires, les activités et les projets restent absents."
     ],
     "focalAnalysis": [
       "L’analyse porte sur la pathologisation et la réduction de la transidentité à la souffrance. Les difficultés réelles ne sont pas niées. L’obstacle vient de leur présentation exclusive et répétitive, comme si elles résumaient toute personne trans.",
@@ -2270,14 +2270,14 @@ export const publicSituations = [
     "altText": "Dans la cour, deux couples fille-garçon échangent librement des gestes affectifs, tandis que deux garçons marchant côte à côte laissent leurs mains se rapprocher sans se toucher.",
     "canonicalText": "Dans la cour du lycée, plusieurs couples se tiennent la main, se prennent brièvement dans les bras ou s’embrassent.\nLorsqu’il s’agit d’une fille et d’un garçon, ces gestes attirent rarement l’attention.",
     "observe": [
-      "Plusieurs gestes affectifs ont lieu dans la cour sans intervention ni réaction décrite. Les couples fille-garçon les accomplissent librement. Dans l’illustration, deux garçons marchent côte à côte et leurs mains se rapprochent sans se toucher ; l’image ne permet pas d’en déduire leur relation ou leur orientation."
+      "Plusieurs gestes affectifs ont lieu dans la cour. Le récit précise que les gestes des couples fille-garçon attirent rarement l’attention, sans décrire les réactions envers les autres couples. Dans l’illustration, deux garçons marchent côte à côte et leurs mains se rapprochent sans se toucher ; l’image ne permet pas d’en déduire leur relation ou leur orientation."
     ],
     "focalAnalysis": [
       "La scène porte sur l’inégale liberté de rendre visible une relation affective. Aucun règlement, refus, commentaire ou agresseur n’est présent. L’effet invisible réside dans l’anticipation possible des regards, des rumeurs ou d’une diffusion de l’information.",
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
-      "Un geste ordinaire peut être accompli sans calcul lorsqu’il correspond à la relation attendue. Dans une autre relation, le même geste peut révéler une orientation à des personnes qui ne la connaissent pas. Certaines personnes peuvent alors avoir à décider ce qu’elles montrent, qui peut le voir et jusqu’où l’information pourrait circuler.",
+      "Un geste ordinaire peut être accompli sans calcul lorsqu’il correspond à la relation attendue. Dans une autre relation, le même geste peut rendre une relation visible ou susciter des suppositions sur une orientation, sans la prouver. Certaines personnes peuvent alors avoir à décider ce qu’elles montrent, qui peut le voir et jusqu’où l’information pourrait circuler.",
       "Cette anticipation réduit la marge de manœuvre sans constituer une interdiction directe. La fiche ne suppose pas qu’un geste a effectivement lieu, qu’une personne est en couple ou que toute réserve indique une souffrance. Elle ne confirme jamais une orientation depuis l’image."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
@@ -2325,14 +2325,14 @@ export const publicSituations = [
     "altText": "Autour d’une table, deux lycéens montrent des portraits flous sur leur téléphone, tandis qu’un camarade interroge une autre élève dont le téléphone reste posé face contre la table.",
     "canonicalText": "Pendant la pause, plusieurs élèves parlent des personnes qui leur plaisent.\nIls utilisent leur prénom, racontent ce qu’ils apprécient chez elles et demandent à leurs amis comment les inviter à sortir.\nUn camarade demande à [Prénom] : « Et toi, qui te plaît en ce moment ? »",
     "observe": [
-      "Des élèves parlent spontanément des personnes qui leur plaisent et montrent des images sur leur téléphone. Un camarade pose la même question à une autre personne. Son téléphone reste face contre la table, mais ce seul détail ne permet de déduire ni une orientation ni une relation."
+      "Des élèves parlent spontanément des personnes qui leur plaisent. Un camarade pose la même question à une autre personne. Dans l’illustration, son téléphone reste face contre la table, mais ce seul détail ne permet de déduire ni une orientation ni une relation."
     ],
     "focalAnalysis": [
-      "L’analyse porte sur l’inégale possibilité de répondre spontanément. Une question ordinaire peut révéler une orientation par le prénom ou le genre de la personne nommée. Elle peut aussi obliger quelqu’un à expliquer qu’aucune personne ne lui plaît.",
+      "L’analyse porte sur l’inégale possibilité de répondre spontanément. Une question ordinaire peut rendre une attirance visible ou susciter des suppositions sur une orientation par le prénom ou le genre de la personne nommée. Elle peut aussi obliger quelqu’un à expliquer qu’aucune personne ne lui plaît.",
       "Cette focale ne transforme pas la question en interdiction ou en attaque directe."
     ],
     "whyItMatters": [
-      "Pour certains élèves, répondre ne donne aucune information nouvelle. Pour d’autres, il faut calculer qui écoute, ce que le prénom révélera et ce qui pourra ensuite circuler. Une personne aromantique peut aussi se retrouver invitée à justifier une absence d’attirance que la question ne prévoit pas.",
+      "Pour certains élèves, répondre ne donne aucune information nouvelle. Pour d’autres, il faut calculer qui écoute, ce que le prénom pourrait laisser supposer et ce qui pourra ensuite circuler. Une personne aromantique peut aussi se retrouver invitée à justifier une absence d’attirance que la question ne prévoit pas.",
       "Cette anticipation réduit la marge de manœuvre dans une conversation courante. La fiche n’invente aucune personne qui plairait au personnage et ne suppose pas qu’un silence révèle son orientation. Une réserve peut être un simple choix, sans souffrance ni mensonge."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
@@ -2441,7 +2441,7 @@ export const publicSituations = [
       "Cette focale ne prétend pas que la séance représente toutes les expériences possibles."
     ],
     "whyItMatters": [
-      "Les élèves peuvent accéder à des informations sur les violences tout en rencontrant plusieurs relations, familles et projets. Ils disposent aussi de ressources et de moyens d’agir, sans devoir raconter leur vie. La séance élargit ainsi la marge de manœuvre et les futurs présentés comme possibles.",
+      "Les élèves peuvent accéder à des informations sur les violences tout en rencontrant plusieurs relations, familles et projets. Ils disposent aussi de ressources et de moyens d’agir, sans devoir raconter leur vie. La séance propose ainsi des ressources et plusieurs futurs possibles, sans garantir leur appropriation ni leurs effets.",
       "Cet équilibre n’est ni une faveur ni une célébration héroïque. Il ne garantit pas que chaque élève se reconnaît dans chaque exemple ou que la séance transforme à elle seule tout le climat scolaire. Il évite simplement que la souffrance devienne l’unique norme du contenu."
     ],
     "protectionHeading": "Ce que cette protection change",
@@ -2492,7 +2492,7 @@ export const publicSituations = [
       "Plusieurs supports valorisent des garçons sportifs, compétitifs, sûrs d’eux, leaders ou placés dans un duo fille-garçon. Un garçon créatif apparaît dans une petite vignette marginale. La répétition donne une place centrale à un seul modèle de masculinité."
     ],
     "focalAnalysis": [
-      "L’analyse porte sur une représentation restrictive de la masculinité. Le sport, la réussite, l’assurance ou l’hétérosexualité ne sont pas problématiques en eux-mêmes. L’obstacle vient de leur association exclusive au garçon considéré comme légitime, tandis que les autres manières d’être deviennent faibles ou comiques.",
+      "L’analyse porte sur une représentation restrictive de la masculinité, qui peut alimenter une police de la masculinité : la surveillance et la sanction des façons d’être garçon jugées non conformes. Le sport, la réussite, l’assurance ou l’hétérosexualité ne sont pas problématiques en eux-mêmes. L’obstacle vient de leur association dominante au garçon considéré comme légitime, tandis que les autres manières d’être deviennent faibles ou comiques.",
       "Cette focale ne résume pas toutes les lectures possibles des supports."
     ],
     "whyItMatters": [
@@ -2602,7 +2602,7 @@ export const publicSituations = [
       "Les adultes parlent à l’adolescente debout au sujet de l’élève en fauteuil. Ils lui attribuent un rôle d’aide et attendent qu’elle réponde ou intervienne à sa place. La relation annoncée entre les deux filles disparaît de l’échange."
     ],
     "focalAnalysis": [
-      "La scène articule validisme et invisibilisation d’une relation lesbienne. La supposition de dépendance déplace la parole de l’élève et transforme sa petite amie en accompagnatrice. Sans le fauteuil, la partenaire serait plus facilement reconnue comme telle ; sans la relation, la confusion ne rendrait pas ce couple invisible de cette manière.",
+      "La scène articule validisme (des attentes qui dévalorisent les personnes en situation de handicap) et invisibilisation d’une relation entre filles. La supposition de dépendance déplace la parole de l’élève et transforme sa petite amie en accompagnatrice. La supposition d’un rôle d’accompagnement contribue à effacer le couple. L’absence de fauteuil ne garantirait pas pour autant que cette relation serait reconnue.",
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
@@ -2712,7 +2712,7 @@ export const publicSituations = [
       "La personne indique clairement son prénom, son pronom et son identité. L’adulte répond en utilisant l’autisme pour expliquer cette demande. Sa parole est remplacée par une interprétation liée au diagnostic."
     ],
     "focalAnalysis": [
-      "La scène montre une disqualification validiste de l’identité de genre. Une personne non binaire non autiste ne verrait pas nécessairement son identité expliquée par un diagnostic ; une personne autiste cisgenre ne subirait pas cette remise en cause particulière de son genre. L’interaction transforme donc la manière dont la parole est reçue.",
+      "La scène montre une disqualification validiste de l’identité de genre. Une personne non binaire non autiste ne verrait pas nécessairement son identité expliquée par un diagnostic ; l’autisme d’une personne cisgenre ne serait pas nécessairement utilisé de la même façon pour contester son identité de genre. L’interaction transforme donc la manière dont la parole est reçue.",
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
@@ -2767,7 +2767,7 @@ export const publicSituations = [
       "Une élève demande fermement l’arrêt d’une remarque sur son apparence. Son intervention est aussitôt qualifiée d’agressive, de provocatrice et d’intimidante. L’attention se déplace de la remarque initiale vers sa manière de réagir."
     ],
     "focalAnalysis": [
-      "La scène articule racialisation, lesbianité, expression de genre perçue comme masculine et attentes de douceur imposées aux filles. La réaction ne s’explique pas entièrement par le sexisme, le racisme ou la lesbophobie pris séparément : plusieurs stéréotypes transforment ensemble la lecture de sa fermeté.",
+      "La scène articule racialisation, lesbianité, expression de genre perçue comme masculine et attentes de douceur imposées aux filles. La focale propose d’examiner comment le sexisme, le racisme, la lesbophobie et les normes de genre peuvent se combiner dans la lecture de sa fermeté. Le récit ne permet pas de prouver séparément la motivation de chaque réaction.",
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
@@ -2822,7 +2822,7 @@ export const publicSituations = [
       "Les deux mères arrivent ensemble pour une réunion. Une seule est reconnue immédiatement comme parent. L’autre se voit attribuer un rôle extérieur ou secondaire."
     ],
     "focalAnalysis": [
-      "La scène articule homoparentalité et racialisation des rôles familiaux. Le problème ne vient ni de la famille avec deux mères, ni de la présence d’une mère blanche et d’une mère noire. Leur interaction conduit ici à reconnaître une mère comme parent et pas l’autre.",
+      "La scène articule homoparentalité et racialisation des rôles familiaux. Le problème ne vient ni de la famille avec deux mères, ni de les caractéristiques des deux mères. Leur interaction conduit ici à reconnaître une mère comme parent et pas l’autre.",
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
@@ -2877,11 +2877,11 @@ export const publicSituations = [
       "Une procédure d’aménagement entraîne la transmission d’un document médical à plusieurs personnels. Le document contient une information intime qui n’est pas nécessaire à l’organisation demandée. L’aménagement et le détail médical circulent ensemble."
     ],
     "focalAnalysis": [
-      "La scène articule intersexuation, médicalisation, minorité d’âge et fonctionnement administratif. L’information n’est pas révélée par une rumeur : elle devient visible parce qu’un dossier médical plus large est utilisé dans la procédure. Sans cette articulation, le mécanisme de circulation ne serait pas le même.",
+      "La scène articule intersexuation, traitement de données médicales et fonctionnement administratif dans un cadre scolaire. L’information n’est pas révélée par une rumeur : elle devient visible parce qu’un dossier médical plus large est utilisé dans la procédure. Sans cette articulation, le mécanisme de circulation ne serait pas le même.",
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
-      "L’élève peut perdre la maîtrise d’une information sur son corps alors que seul le besoin scolaire doit être organisé. L’intersexuation n’est ni une identité de genre, ni un détail que tous les personnels auraient automatiquement besoin de connaître. L’obstacle ne vient pas de l’aménagement, mais de la transmission d’informations qui ne lui sont pas nécessaires.",
+      "L’élève peut perdre la maîtrise d’une information sur son corps alors que seul le besoin scolaire doit être organisé. Une variation intersexe concerne des caractéristiques sexuées et ne renseigne pas sur l’identité de genre. Tous les personnels n’ont pas automatiquement besoin de connaître cette information. L’obstacle ne vient pas de l’aménagement, mais de la transmission d’informations qui ne lui sont pas nécessaires.",
       "La fiche ne publie aucun détail anatomique, ne promet pas un secret absolu et n’affirme pas qu’aucune information médicale ne peut jamais être transmise."
     ],
     "protectionHeading": "Ce qui pourrait protéger",
@@ -2932,7 +2932,7 @@ export const publicSituations = [
       "L’élève dépend de l’internat en raison de son éloignement. Les chambres sont réparties à partir du sexe administratif. Une possibilité offerte aux élèves proches — rentrer chez eux — ne lui est pas réellement accessible."
     ],
     "focalAnalysis": [
-      "La scène articule transidentité, ruralité, éloignement et dépendance à un service scolaire genré. Sans l’éloignement, l’élève pourrait éviter l’internat ; sans la transidentité, la répartition administrative ne produirait pas la même assignation. Les deux contraintes se transforment donc mutuellement.",
+      "La scène articule transidentité, éloignement du lycée et dépendance à un service scolaire genré. Le récit établit que l’éloignement empêche le retour quotidien au domicile. Le classement administratif peut créer une difficulté liée au genre ; il faut examiner la combinaison de ces contraintes. Les deux contraintes se transforment donc mutuellement.",
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
@@ -2984,10 +2984,10 @@ export const publicSituations = [
     "altText": "Dans une cafétéria, un lycéen se désigne et montre trois doigts face à deux lycéennes assises côte à côte, tandis que l’une d’elles lui oppose calmement une paume ouverte.",
     "canonicalText": "Une fille parle de sa relation avec une autre fille.\nUn garçon lui demande si elles accepteraient de faire un plan à trois avec lui. Lorsqu’elle réagit, il répond :\n« Je plaisantais. Vous devriez le prendre comme un compliment. »",
     "observe": [
-      "Une relation entre deux filles est transformée en proposition adressée à un garçon. Lorsque l’une d’elles réagit, la demande est présentée comme une plaisanterie et comme un compliment. La relation n’est pas reconnue comme autonome."
+      "Un garçon transforme la mention d’une relation entre deux filles en proposition sexuelle qui l’inclut. Lorsque l’une d’elles réagit, la demande est présentée comme une plaisanterie et comme un compliment. La relation n’est pas reconnue comme autonome."
     ],
     "focalAnalysis": [
-      "La scène décrit une sexualisation spécifique des relations entre femmes. Cette forme de lesbophobie ou de biphobie est produite par l’interaction entre orientation sexuelle et sexisme : le couple est réinterprété comme un fantasme ou une disponibilité destinée à un homme.",
+      "La scène décrit une sexualisation spécifique des relations entre femmes. Cette sexualisation peut mobiliser des stéréotypes lesbophobes ou biphobes et sexistes, sans permettre de déduire l’orientation des deux filles : le couple est réinterprété comme un fantasme ou une disponibilité destinée à un homme.",
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
@@ -3152,7 +3152,7 @@ export const publicSituations = [
       "Une ressource de soutien est organisée à l’étage sans ascenseur. Son horaire suit le départ des transports scolaires. Le bruit, l’éclairage et l’absence de participation à distance ajoutent d’autres conditions d’accès."
     ],
     "focalAnalysis": [
-      "Une ressource protectrice sur un axe reproduit ici d’autres formes d’exclusion. L’obstacle apparaît dans l’accès même à une réunion destinée aux élèves LGBT+ : handicap, neurodivergence ou ruralité peuvent transformer la possibilité d’utiliser cette protection. Retirer l’une de ces contraintes modifie l’accès précis, sans rendre automatiquement la ressource accessible à tous.",
+      "Une ressource protectrice sur un axe reproduit ici d’autres formes d’exclusion. L’obstacle apparaît dans l’accès même à une réunion destinée aux élèves LGBT+ : les besoins d’accessibilité physique ou sensorielle et la dépendance aux transports peuvent limiter l’accès à cette ressource. Retirer l’une de ces contraintes modifie l’accès précis, sans rendre automatiquement la ressource accessible à tous.",
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
@@ -3216,7 +3216,7 @@ export const publicSituations = [
     ],
     "protectionHeading": "Ce que cette protection change",
     "protectiveContent": [
-      "Les difficultés sont anticipées avant l’activité. L’élève participe au choix, les informations inutiles ne circulent pas et la solution peut être vérifiée sur plusieurs axes. Cette protection augmente les choix possibles sans demander un dévoilement plus large que nécessaire.",
+      "Les difficultés sont anticipées avant l’activité. L’élève participe au choix, les informations inutiles ne circulent pas et la solution peut être vérifiée sur plusieurs axes. Cette organisation vise à ouvrir des choix sans demander un dévoilement plus large que nécessaire ; ses effets restent à vérifier.",
       "La coordination n’est ni une faveur ni un geste héroïque. Elle relève d’une organisation qui évite qu’une réponse bien intentionnée crée un nouvel obstacle."
     ],
     "otherReading": [
@@ -3259,7 +3259,7 @@ export const publicSituations = [
     "altText": "Dans un bureau calme, un élève désigne lui-même quatre cartes consacrées à ses souhaits, aux personnes informées, aux difficultés et aux soutiens disponibles, tandis qu’une adulte l’écoute avec un carnet presque vide.",
     "canonicalText": "Lorsqu’un élève demande de l’aide, l’adulte commence par lui demander ce qu’il souhaite, les personnes déjà informées, les difficultés qu’il identifie et les soutiens disponibles dans sa famille et son entourage.\nIl ne déduit pas sa situation à partir de son origine, de sa religion, de son handicap ou de son identité.",
     "observe": [
-      "L’élève organise lui-même les informations pertinentes : ses souhaits, les personnes informées, les difficultés et les soutiens disponibles. L’adulte ne part pas d’un dossier prérempli sur son identité. Il écoute avec un cadre léger qui laisse l’élève choisir l’ordre et le niveau de détail."
+      "L’élève organise lui-même les informations pertinentes : ses souhaits, les personnes informées, les difficultés et les soutiens disponibles. L’adulte commence par les souhaits et les besoins exprimés, plutôt que par des suppositions sur l’identité. Il écoute avec un cadre léger qui laisse l’élève choisir l’ordre et le niveau de détail."
     ],
     "focalAnalysis": [
       "La protection repose sur une écoute située et le respect de l’autodétermination. Plusieurs dimensions peuvent être abordées ensemble sans être transformées en catégories imposées. Si l’adulte remplaçait cette méthode par des suppositions liées à une seule identité, la protection ne fonctionnerait plus de la même manière.",
@@ -3317,7 +3317,7 @@ export const publicSituations = [
       "Les deux mères sont invitées ensemble. Les questions sur la parentalité sont surtout adressées à l’une. L’autre est renvoyée à son origine et à une culture supposée plutôt qu’à son rôle de parent."
     ],
     "focalAnalysis": [
-      "La scène articule homoparentalité, racialisation, communication institutionnelle sur la diversité et reconnaissance inégale des deux mères. La famille devient un support de communication, tandis que la mère noire est culturalisée. Sans cette répartition des rôles, la mise en vitrine ne produirait pas la même hiérarchie.",
+      "La scène articule homoparentalité, racialisation, communication institutionnelle sur la diversité et reconnaissance inégale des deux mères. La famille devient un support de communication, tandis que l’autre mère est réduite à une origine et à une culture supposée, au lieu d’être reconnue pleinement comme parent. Sans cette répartition des rôles, la mise en vitrine ne produirait pas la même hiérarchie.",
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [
@@ -3369,10 +3369,10 @@ export const publicSituations = [
     "altText": "Dans une salle de sciences, un enseignant garde une main sur un dossier médical fermé portant un cadenas et désigne des planches anatomiques, tandis qu’une lycéenne proche lève calmement une main d’arrêt.",
     "canonicalText": "Après avoir appris l’intersexuation d’une élève par un document médical, un adulte propose d’évoquer « son cas » pendant un cours sur le corps humain.\nIl considère que cette situation permettrait de rendre le cours plus concret. L’élève n’a pas demandé que cette information soit utilisée en classe.",
     "observe": [
-      "L’adulte a appris une information intime par un document médical. Il propose de l’utiliser pendant un cours pour illustrer la diversité des corps. L’élève n’a pas demandé cette utilisation et l’information individuelle est déplacée vers la classe."
+      "L’adulte a appris une information intime par un document médical. Il propose de l’utiliser pendant un cours pour illustrer la diversité des corps. L’élève n’a pas demandé cette utilisation ; l’adulte propose de déplacer une information individuelle vers la classe, mais le récit ne dit pas que cela a eu lieu."
     ],
     "focalAnalysis": [
-      "La scène articule intersexuation, médicalisation, objectification pédagogique, minorité d’âge et rapport d’autorité. L’information intime devient un objet d’enseignement parce qu’elle est disponible dans un dossier et parce qu’un adulte décide de son usage. Sans cette articulation, le mécanisme ne serait pas le même.",
+      "La scène articule intersexuation, médicalisation, objectification pédagogique, minorité d’âge et rapport d’autorité. L’information intime devient un objet d’enseignement parce qu’elle est disponible dans un dossier et qu’un adulte propose de l’utiliser. Sans cette articulation, le mécanisme ne serait pas le même.",
       "Cette focale ne résume pas toutes les lectures possibles de la scène."
     ],
     "whyItMatters": [

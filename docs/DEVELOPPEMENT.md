@@ -125,3 +125,7 @@ La branche `main` reste la source du déploiement GitHub Pages tant que la migra
 ### Sources éditoriales des Repères et Mots utiles
 
 Depuis le 5 décembre 2026, les sources canoniques 090 V3/V5, 091 et le registre 092 sont versionnées dans `docs/editorial-v2/public-reference/`. `npm run reference:generate-public` régénère leurs trois artefacts sans dépendre de l’import externe. Le dossier historique reste utilisé pour les autres corpus ; ne pas remplacer les sources versionnées par les anciennes copies.
+
+### Sources éditoriales des fiches Situations
+
+Les sources 139/140 sont versionnées dans `docs/editorial-v2/public-situations/`. `npm run situations:generate-public` vérifie les récits contre les quatre banques actives et les liens contre le lexique et le cahier 073 versionnés, sans import externe. Le registre historique 140 reste interne au dépôt et ne fait pas partie des données du navigateur.
