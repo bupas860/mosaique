@@ -69,9 +69,9 @@ for (const expected of [
 ]) requireText(preparation, expected, "Préparation Jouer 8G");
 if (preparation.includes(">Disponible<")) throw new Error("Badge Disponible inutile dans la préparation Jouer");
 for (const expected of [
-  "cette situation constitue-t-elle un obstacle", 'onDecision("stay")', 'onDecision("advance")',
+  "y a-t-il un obstacle lié au mécanisme étudié", 'onDecision("stay")', 'onDecision("advance")',
   "Comprendre ce que signifie avancer ou rester sur place",
-  "Avancer signifie que cette situation ne réduit pas la marge de manœuvre du personnage. Rester sur place signifie qu’elle constitue ici un obstacle.",
+  "Rester sur place : un obstacle lié à la situation étudiée est identifié, commun ou propre au contexte du personnage. Avancer : cet obstacle particulier n’est pas retenu, ou la scène représente une protection pertinente. Cela ne signifie pas que toutes les difficultés disparaissent.",
   'event.key === "Escape"', "aria-expanded={helpOpen}", "hidden={!helpOpen}",
 ]) requireText(situationCard, expected, "Question Jouer 8G");
 for (const expected of [

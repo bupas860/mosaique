@@ -15,6 +15,15 @@ Aux enseignants, personnels éducatifs et formateurs. Pour les élèves du secon
 
 Le jeu ne mesure ni la valeur des personnes ni la gravité de leurs vécus. Les déplacements et les interprétations sont des conventions de simulation, discutables et contextualisées, pas des prédictions ni des notes.
 
+### Convention de déplacement (A01, validée le 5 décembre 2026)
+
+- Rester sur place : un obstacle lié au mécanisme étudié est suffisamment établi dans la situation du personnage, qu’il soit commun à plusieurs personnages ou différencié.
+- Avancer : cet obstacle particulier n’est pas retenu pour le personnage, ou la situation représente une intervention protectrice pertinente.
+- Un risque situé peut constituer un obstacle sans dommage déjà réalisé. Un effet seulement imaginable ne suffit pas. Distinguer les faits du récit, les éléments de la biographie et les hypothèses.
+- Avancer ne signifie pas que toutes les difficultés disparaissent ; rester ne mesure pas l’intensité de la souffrance. Une intervention protectrice ne garantit pas la sécurité.
+
+Le débrief distingue ce qui concerne plusieurs personnages, ce qui dépend de leur contexte et ce qui pourrait aider. La position cumulée ne classe pas les personnes selon leurs privilèges.
+
 ## Préparer la séance
 
 Dans l’espace « Préparer une séance », choisir un ensemble commun de situations adaptées à l’âge et aux objectifs du groupe, puis plusieurs personnages contrastés. Lire les fiches et les explications avant la séance. Vérifier la lisibilité et éviter les situations qui ne seraient pas adaptées au contexte. Prévoir au moins une situation protectrice. Pour une première séance, six situations constituent un maximum indicatif ; réduire à trois ou quatre si le groupe a besoin de davantage de temps d’échange. Distribuer le lien ou le QR code après le cadrage. Prévoir une modalité sans équipement individuel : projection et travail en petits groupes.

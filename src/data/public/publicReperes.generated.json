@@ -21,7 +21,7 @@
             },
             {
               "type": "paragraph",
-              "text": "Une situation apparaît. Vous lisez la scène et vous décidez si le personnage avance ou reste sur place. La question porte sur l’obstacle étudié dans cette scène. Avancer ne veut pas dire que le personnage ne rencontre aucune autre difficulté."
+              "text": "Une situation apparaît. Vous lisez la scène et vous décidez si le personnage avance ou reste sur place. Rester signifie qu’un obstacle lié au mécanisme étudié est identifié, qu’il soit commun à plusieurs personnages ou lié à leur contexte. Avancer signifie que cet obstacle particulier n’est pas retenu ou qu’une intervention protectrice pertinente est représentée. Avancer ne veut pas dire que le personnage ne rencontre aucune autre difficulté."
             }
           ]
         },
@@ -119,7 +119,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Pour chacune, décidez si elle constitue un obstacle pour ce personnage. Si oui, il reste sur place ; sinon, il avance."
+          "text": "Pour chacune, repérez si le mécanisme étudié constitue un obstacle pour ce personnage, commun ou lié à son contexte. Si oui, il reste sur place ; sinon, il avance. Une scène protectrice pertinente peut aussi le faire avancer."
         },
         {
           "type": "paragraph",

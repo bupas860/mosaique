@@ -33,7 +33,7 @@ Vous commencez par choisir un **mode**. Certains modes se concentrent sur un obs
 
 Vous choisissez ensuite un **personnage**. La fiche affichée avant la partie vous donne quelques informations utiles. Vous pouvez découvrir son parcours plus en détail dans l’espace **Personnages**. Vous suivez cette personne fictive pendant la partie, mais vous ne devenez pas elle.
 
-Une situation apparaît. Vous lisez la scène et vous décidez si le personnage avance ou reste sur place. La question porte sur l’obstacle étudié dans cette scène. Avancer ne veut pas dire que le personnage ne rencontre aucune autre difficulté.
+Une situation apparaît. Vous lisez la scène et vous décidez si le personnage avance ou reste sur place. Rester signifie qu’un obstacle lié au mécanisme étudié est identifié, qu’il soit commun à plusieurs personnages ou lié à leur contexte. Avancer signifie que cet obstacle particulier n’est pas retenu ou qu’une intervention protectrice pertinente est représentée. Avancer ne veut pas dire que le personnage ne rencontre aucune autre difficulté.
 
 ## Une interprétation après votre choix
 

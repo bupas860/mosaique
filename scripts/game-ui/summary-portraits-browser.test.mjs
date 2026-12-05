@@ -62,7 +62,7 @@ try{
  assert.equal(await row.locator("[data-journey-explanation]").innerText(),feedback.explanation.replaceAll("[Prénom]",name));
  const scene=row.locator("[data-debrief-scene]");
  assert.ok((await scene.innerText()).includes(canonical[id].playerText.replaceAll("[Prénom]",name)));
- assert.ok((await scene.innerText()).includes("Pour "+name+", cette situation constitue-t-elle un obstacle"));
+ assert.ok((await scene.innerText()).includes("Pour "+name+", y a-t-il un obstacle lié au mécanisme étudié"));
  await scene.locator("img").scrollIntoViewIfNeeded();
  await scene.locator("img").evaluate(img=>img.decode());
  assert.equal((await button.innerText()).includes("Votre réponse :"),c===cs[0]);

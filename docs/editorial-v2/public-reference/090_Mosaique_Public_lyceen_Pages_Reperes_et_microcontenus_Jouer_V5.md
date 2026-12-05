@@ -17,7 +17,7 @@ L’interface emploie **La marche des privilèges** pour nommer l’activité. L
 
 Choisissez d’abord un mode, puis un personnage fictif. En partie libre, le mode Découverte comporte huit situations ; les autres modes en proposent dix. Une séance préparée par un enseignant peut être plus courte.
 
-Pour chacune, décidez si elle constitue un obstacle pour ce personnage. Si oui, il reste sur place ; sinon, il avance.
+Pour chacune, repérez si le mécanisme étudié constitue un obstacle pour ce personnage, commun ou lié à son contexte. Si oui, il reste sur place ; sinon, il avance. Une scène protectrice pertinente peut aussi le faire avancer.
 
 Après chaque choix, une rétroaction explique l’interprétation proposée. À la fin, le bilan permet de comparer les personnages et de discuter de leurs possibilités d’agir. Il n’attribue aucune note.
 

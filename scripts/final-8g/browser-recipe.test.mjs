@@ -911,7 +911,7 @@ async function gameAudit(page, baseUrl) {
   const playedCount = await page.evaluate("JSON.parse(sessionStorage.getItem('mosaique.game-session.v1')).active.gameSet.situationIds.length");
   for (let index = 0; index < playedCount; index += 1) {
     const question = await page.evaluate(`(() => { const buttons = [...document.querySelectorAll('.game-decision-options button')]; const help = document.querySelector('.game-movement-help-button'); const helpStyle = getComputedStyle(help); return { prompt: document.querySelector('#game-decision-question')?.textContent.trim(), yes: buttons[0]?.textContent.trim(), no: buttons[1]?.textContent.trim(), helpHidden: document.querySelector('#game-movement-help')?.hidden, helpName: help?.getAttribute('aria-label'), heights: buttons.map((button) => button.getBoundingClientRect().height), backgrounds: buttons.map((button) => getComputedStyle(button).backgroundColor), borders: buttons.map((button) => getComputedStyle(button).borderTopWidth), borderColors: buttons.map((button) => getComputedStyle(button).borderTopColor), colors: buttons.map((button) => getComputedStyle(button).color), helpStyle: { height: help.getBoundingClientRect().height, background: helpStyle.backgroundColor, border: helpStyle.borderTopColor, color: helpStyle.color } }; })()`);
-    assert.match(question.prompt, /^Pour .+, cette situation constitue-t-elle un obstacle\s?\?$/u, `question explicite ${index + 1}`);
+    assert.match(question.prompt, /^Pour .+, y a-t-il un obstacle lié au mécanisme étudié\s?\?$/u, `question explicite ${index + 1}`);
     assert.match(question.yes, /^Oui — .+ reste sur place$/u, `option Oui ${index + 1}`);
     assert.match(question.no, /^Non — .+ avance$/u, `option Non ${index + 1}`);
     assert.equal(question.helpHidden, true, `aide discrète et fermée ${index + 1}`);
@@ -927,7 +927,7 @@ async function gameAudit(page, baseUrl) {
       await page.evaluate("document.querySelector('.game-movement-help-button').click()");
       const helpAfterClick = await page.evaluate(`(() => { const button = document.querySelector('.game-movement-help-button'); const panel = document.querySelector('#game-movement-help'); return { expanded: button.getAttribute('aria-expanded'), text: panel.textContent.trim(), hidden: panel.hidden, top: button.getBoundingClientRect().top, scrollY }; })()`);
       assert.equal(helpAfterClick.expanded, "true", "aide ouverte au clic/tap");
-      assert.equal(helpAfterClick.text, "Avancer signifie que cette situation ne réduit pas la marge de manœuvre du personnage. Rester sur place signifie qu’elle constitue ici un obstacle.", "contenu exact de l’aide");
+      assert.equal(helpAfterClick.text, "Rester sur place : un obstacle lié à la situation étudiée est identifié, commun ou propre au contexte du personnage. Avancer : cet obstacle particulier n’est pas retenu, ou la scène représente une protection pertinente. Cela ne signifie pas que toutes les difficultés disparaissent.", "contenu exact de l’aide");
       assert.equal(helpAfterClick.hidden, false, "popover d’aide visible");
       assert.ok(Math.abs(helpAfterClick.top - helpBefore.top) <= 1 && helpAfterClick.scrollY === helpBefore.scrollY, "aide sans saut de scroll");
       await page.key("Escape");

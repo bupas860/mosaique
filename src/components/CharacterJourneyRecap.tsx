@@ -48,7 +48,7 @@ export default function CharacterJourneyRecap({ personalOnly = false, onReturn, 
       <div className="min-w-0 space-y-3">
         <h4 className="font-bold text-blue-950">Situation</h4>
         <p className="whitespace-pre-line">{personalize(s.text, c)}</p>
-        <p className="font-semibold">{comparison ? "Pour chaque personnage, cette situation constitue-t-elle un obstacle ?" : "Pour " + c.name + ", cette situation constitue-t-elle un obstacle ?"}</p>
+        <p className="font-semibold">{comparison ? "Pour chaque personnage, y a-t-il un obstacle lié au mécanisme étudié ?" : "Pour " + c.name + ", y a-t-il un obstacle lié au mécanisme étudié ?"}</p>
         {comparison && s.text.includes("[Prénom]") && <p className="text-sm text-slate-600">Texte affiché tel qu’il a été présenté à {playedCharacter.name} pendant la partie.</p>}
       </div>
     </div>;
@@ -79,7 +79,7 @@ export default function CharacterJourneyRecap({ personalOnly = false, onReturn, 
   return <section id="game-debrief" className="game-summary__recap app-surface rounded-xl border border-slate-300 p-3 sm:p-5" aria-labelledby="game-summary-recap-title">
     {onReturn && <button type="button" onClick={onReturn} className="mb-4 rounded-lg border border-slate-400 bg-white px-4 py-2 font-semibold text-blue-900 hover:bg-blue-50">← Retour au bilan de ma partie</button>}
     {personalOnly ? <h2 id="game-summary-recap-title" tabIndex={-1}>Récapitulatif de vos réponses</h2> : <h1 id="game-summary-recap-title" tabIndex={-1} className="text-2xl font-bold text-blue-950">Comprendre les parcours</h1>}
-    {!personalOnly && <><p className="mt-2 text-slate-700">Revenez sur les situations vécues et comparez les effets des obstacles selon les personnages. Avancer signifie que la situation ne constitue pas un obstacle pour le personnage.</p>
+    {!personalOnly && <><p className="mt-2 text-slate-700">Comparez les situations proposées : quels obstacles sont communs, lesquels dépendent du contexte et quels soutiens sont possibles ? Avancer ne signifie pas que toutes les difficultés disparaissent ; rester ne mesure pas la souffrance.</p>
     <div role="group" aria-label="Mode de consultation du bilan" className="mt-4 flex flex-wrap gap-2">
       <button type="button" aria-pressed={mode === "character"} className={tabClass(mode === "character")} onClick={() => onModeChange("character")}>Par personnage</button>
       <button type="button" aria-pressed={mode === "situation"} className={tabClass(mode === "situation")} onClick={() => onModeChange("situation")}>Par situation</button>
