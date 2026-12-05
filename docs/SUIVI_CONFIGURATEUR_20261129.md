@@ -142,3 +142,8 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - Parité des 61 scènes, 533 décisions et règles; 164 références historiques publiques dans les données générées, 68 notions et 12 modules conservés. Les anciennes routes Comprendre redirigent vers Repères; les modifications des sources historiques ne sont pas une restauration de ces routes.
 - 440 parties runtime, 212 conversions de liens, parité UI/moteur, contrats UI, Éléa, build et 62 essais Chromium réussis (dont 20 nouvelles rétroactions). Lint : 6 avertissements préexistants, 0 erreur.
 - Registre de consolidation post-lot sur Atlas, 261 candidats V/I non intégrés ; décisions A01–A15 et expertises non validées. Aucun changement de moteur, aucune publication.
+
+## Consolidation — deuxième lot texte seul, 5 décembre
+- 35 propositions V02/V05/V06/V07 intégrées après rapprochement des registres, 21 adaptées. V02/P07 demeure bloqué par A08. V06/P07 distingue l'élève dont la parole est contestée de Camille et préserve autodétermination et liens amicaux.
+- Contrôles : 61 scènes, 533 décisions et règles inchangées ; runtime 440 parties, parité UI/moteur, build, 35 essais Chromium ciblés réussis ; trois captures examinées. Le script possède désormais 97 cas, dont 62 passés sur le lot 1 et 35 sur le lot 2.
+- Décompte de déplacement : il inclut le choix du joueur et ne représente pas uniquement l'interprétation de référence ; clarification future à examiner. Aucun changement du moteur. 226 candidats V/I à consolider. Registre central post-lot et journal avant/après sauvegardés.

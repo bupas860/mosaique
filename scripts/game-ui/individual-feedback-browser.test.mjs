@@ -40,9 +40,19 @@ for(const key of ["V01/P03", "V01/P08", "N01/P05", "N01/P06", "N01/P07", "N01/P0
  const other=Object.keys(scene.feedbacksByCharacter).find(id=>id!==cid);
  cases.push([scene.modeId==="visible-obstacles"?"discovery":scene.modeId,sid,cid,other,cases.length%2===0?390:1440]);
 }
+// Lot de rapprochement V02/V05/V06/V07 : toutes les rétroactions intégrées.
+for(const key of ["V02/P01", "V02/P02", "V02/P03", "V02/P04", "V02/P05", "V02/P06", "V02/P08", "V02/P09", "V05/P01", "V05/P02", "V05/P03", "V05/P04", "V05/P05", "V05/P06", "V05/P07", "V05/P08", "V05/P09", "V06/P01", "V06/P02", "V06/P03", "V06/P04", "V06/P05", "V06/P06", "V06/P07", "V06/P08", "V06/P09", "V07/P01", "V07/P02", "V07/P03", "V07/P04", "V07/P05", "V07/P06", "V07/P07", "V07/P08", "V07/P09"]){
+ const [sid,cid]=key.split("/");
+ const scene=scenes[sid];
+ const other=Object.keys(scene.feedbacksByCharacter).find(id=>id!==cid);
+ cases.push(["discovery",sid,cid,other,cases.length%2===0?390:1440]);
+}
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
+ const start=Number(process.env.FEEDBACK_CASE_START || 0);
+ assert.ok(Number.isInteger(start)&&start>=0&&start<cases.length,"FEEDBACK_CASE_START invalide");
  for(const [index,[mode,sid,cid,other,width]] of cases.entries()){
+  if(index<start)continue;
   const p=await b.newPage({viewport:{width,height:900}}); const errors=[];p.on("pageerror",e=>errors.push(String(e)));
   const code=Buffer.from(JSON.stringify({v:1,m:mode,s:[sid],c:[cid,other]})).toString("base64url");
   await p.goto(base+"#/jouer?seance="+code);

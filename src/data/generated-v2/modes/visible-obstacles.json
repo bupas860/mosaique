@@ -94,27 +94,27 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "stay",
-          "explanation": "Dans un environnement sportif masculin, les insultes homophobes servent souvent à contrôler la virilité. Noé peut craindre que sa légitimité comme garçon soit elle aussi évaluée à travers ces codes."
+          "explanation": "Les insultes homophobes sont excusées au nom du folklore sportif. Elles peuvent aussi servir de police de la masculinité : elles rappellent aux garçons les comportements attendus d’eux. Noé a déjà rencontré cette pression dans des groupes de garçons, même s’il se définit comme hétérosexuel."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Même si l’insulte vise souvent les garçons, elle affirme publiquement que l’homosexualité est méprisable. Jade est exposée à un climat où son orientation peut devenir un motif d’hostilité."
+          "explanation": "Jade choisit à qui parler de sa relation avec une fille. Lorsque les insultes homophobes sont excusées au nom du sport, elle pourrait hésiter à en parler dans ce groupe, même si les insultes ne lui sont pas adressées."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "Le « folklore » sportif protège une culture de conformité sexuelle et de genre. Sam peut y percevoir que toute identité qui s’écarte des normes majoritaires est tolérée seulement si elle reste invisible."
+          "explanation": "Les amis de Sam respectent son identité. Dans le match, une protestation contre les insultes homophobes est minimisée. Sam pourrait se demander si sa pansexualité ou sa non-binarité seraient respectées dans ce groupe. Iel reste libre de choisir à qui en parler."
         },
         "P04": {
           "decision": "stay",
-          "explanation": "Arthur pratique des activités parfois jugées peu viriles. Dans ce contexte, l’insulte homophobe peut être utilisée contre lui pour sanctionner son expression de genre, même s’il est hétérosexuel."
+          "explanation": "Arthur aime le théâtre et la danse et porte parfois du vernis. Les insultes homophobes peuvent servir à rappeler à l’ordre des garçons jugés peu virils, quelle que soit leur orientation. Arthur pourrait être visé par ce mécanisme."
         },
         "P05": {
           "decision": "stay",
-          "explanation": "Les insultes dévalorisent les couples de même genre et peuvent atteindre Sofia à travers sa famille. Le fait qu’elles soient collectives et présentées comme traditionnelles rend la contestation plus difficile."
+          "explanation": "Sofia vit avec ses deux mères. Les insultes dévalorisent l’homosexualité et peuvent aussi l’atteindre à travers sa famille. Lorsque quelqu’un proteste, on lui demande de ne pas prendre les propos au sérieux : la banalisation rend la contestation plus difficile."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "Mehdi joue au football et n’est pas out auprès de son équipe. La banalisation des insultes lui indique que révéler son orientation pourrait fragiliser sa place dans le groupe."
+          "explanation": "Mehdi joue dans l’équipe du lycée et n’a pas parlé de son orientation à ses coéquipiers. Excuser les insultes au nom du folklore renforce une norme de groupe qui peut rendre cette confidence plus difficile. Ses proches le soutiennent ; il reste libre de choisir à qui en parler."
         },
         "P07": {
           "decision": "advance",
@@ -122,11 +122,11 @@
         },
         "P08": {
           "decision": "advance",
-          "explanation": "La situation ne porte pas sur les caractéristiques sexuées de Lou et ne l’expose pas personnellement. Elle avance dans la logique du jeu, sans que cela constitue une approbation des insultes."
+          "explanation": "Lou souhaite préserver la confidentialité de sa variation intersexe. Les insultes ne mentionnent pas cette caractéristique. La simulation ne retient pas ici d’obstacle supplémentaire lié à son profil, sans exclure que ce climat puisse la concerner."
         },
         "P09": {
           "decision": "stay",
-          "explanation": "Les insultes installent l’hétérosexualité comme seule position pleinement légitime. Inès peut être incitée à laisser les autres la croire hétérosexuelle et à ne pas parler de sa bisexualité."
+          "explanation": "Inès est en couple avec un garçon et seule une amie connaît sa bisexualité. Excuser les insultes homophobes peut renforcer l’idée que l’hétérosexualité est la seule orientation attendue : c’est une forme d’hétéronormativité. Inès pourrait préférer garder cette information privée dans ce groupe."
         }
       }
     },
@@ -280,39 +280,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "stay",
-          "explanation": "La diffusion peut révéler l’ancien prénom de Noé ou sa transidentité à des personnes qu’il n’a pas choisies. Les captures d’écran rendent ensuite l’information difficile à reprendre en main."
+          "explanation": "La publication pourrait révéler le prénom administratif de Noé ou une information sur sa transition sans son accord. Les captures d’écran peuvent prolonger la diffusion, même après le retrait du message. Ses proches et des adultes de confiance peuvent l’aider à demander l’arrêt des partages et des moqueries."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Jade n’a pas parlé de son orientation à sa famille ni à tous ses camarades. Une publication peut provoquer un outing et étendre le risque bien au-delà du premier groupe."
+          "explanation": "Jade n’a parlé de sa relation et de son orientation qu’à certaines personnes. Si le message révèle une information vraie sans son accord, il s’agit d’un outing, c’est-à-dire d’un dévoilement non choisi. Les captures peuvent la faire circuler au-delà de la classe, y compris vers sa famille."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "La non-binarité de Sam n’est pas connue de sa famille. La circulation numérique de cette information peut imposer un dévoilement et multiplier les commentaires sur son prénom ou son pronom."
+          "explanation": "La famille de Sam ne connaît pas sa non-binarité. Si le message en parle, sa diffusion pourrait atteindre la famille sans que Sam ait choisi de lui en parler. Les commentaires et les captures peuvent se multiplier ; ses amis proches peuvent lui apporter du soutien."
         },
         "P04": {
           "decision": "stay",
-          "explanation": "Une rumeur sur l’orientation d’Arthur peut être construite à partir de ses activités ou de son vernis. Même fausse, elle peut déclencher des moqueries et l’obliger à se justifier."
+          "explanation": "Arthur porte parfois du vernis et pratique la danse. Une rumeur pourrait lui attribuer une orientation à partir de ces goûts, qui ne prouvent rien. Même fausse, une rumeur relayée par des captures et des moqueries peut porter atteinte à sa vie privée. Arthur n’a pas à confirmer ou démentir cette supposition."
         },
         "P05": {
           "decision": "stay",
-          "explanation": "Des contenus visant ses deux mères ou présentant sa famille comme anormale peuvent exposer Sofia et étendre les attaques à sa vie familiale."
+          "explanation": "Sofia vit avec ses deux mères. Si la publication vise sa famille, les moqueries pourraient se prolonger dans les groupes de discussion, même en dehors du lycée. Que sa famille soit connue de certains élèves ne signifie pas qu’elle accepte la diffusion de toutes ses informations personnelles."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "Un outing numérique pourrait atteindre ses coéquipiers alors qu’il n’a pas choisi de leur parler de son orientation. La diffusion peut fragiliser sa sécurité dans l’équipe."
+          "explanation": "Mehdi n’a pas parlé de son orientation à son équipe de football. Une publication pourrait la révéler à ses coéquipiers sans son accord et continuer à circuler après le match ou les cours. Ses parents et ses amis proches constituent des soutiens."
         },
         "P07": {
           "decision": "stay",
-          "explanation": "La révélation de son aromantisme ou de son asexualité peut donner lieu à des moqueries, à des questions intrusives ou à des tentatives pour prouver qu’elle se trompe."
+          "explanation": "Camille ne ressent ni attirance romantique ni attirance sexuelle. Trois amis en sont informés, mais pas sa famille. Si la publication concerne son aromantisme ou son asexualité, les captures pourraient faire circuler cette information jusque chez elle. Ses amitiés sont des ressources ; elle n’a pas à prouver ce qu’elle ressent."
         },
         "P08": {
           "decision": "stay",
-          "explanation": "Une information sur l’intersexuation de Lou relève de sa vie médicale et corporelle. Sa diffusion constituerait une atteinte grave à son intimité et pourrait susciter des commentaires intrusifs."
+          "explanation": "Lou souhaite garder privées les informations sur son intersexuation. Si la publication révèle une donnée corporelle ou médicale, des captures pourraient en prolonger la diffusion au-delà du lycée. Elle pourrait demander l’aide d’un adulte de confiance, sans devoir expliquer son corps au groupe."
         },
         "P09": {
           "decision": "stay",
-          "explanation": "La bisexualité d’Inès n’est connue que d’une amie. Une publication peut l’outer, provoquer des clichés sur sa disponibilité sexuelle et atteindre sa famille ou son couple."
+          "explanation": "Une seule amie connaît la bisexualité d’Inès. Si un message la révèle, il pourrait atteindre sa famille ou son petit ami sans son accord. Les moqueries peuvent s’appuyer sur des clichés sexuels ; les captures peuvent prolonger l’atteinte même après suppression du message."
         }
       }
     },
@@ -342,39 +342,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "La remarque ne porte pas sur l’orientation hétérosexuelle de Noé ni sur sa transidentité. Elle ne crée pas, pour lui, de difficulté spécifique."
+          "explanation": "La réponse met en doute la parole d’une élève qui ne ressent pas d’attirance et ne souhaite pas de couple. Noé se définit comme hétérosexuel ; sa fiche ne décrit pas cette expérience. Il peut néanmoins reconnaître l’importance de respecter les mots choisis par chacun."
         },
         "P02": {
           "decision": "advance",
-          "explanation": "Jade ressent une attirance amoureuse et la scène ne nie pas directement son orientation lesbienne. Elle avance dans cette situation précise."
+          "explanation": "Jade est en couple avec une fille. La carte porte ici sur la négation de l’absence d’attirance, non sur la reconnaissance de sa relation. La simulation ne retient pas cet obstacle précis pour elle, même si sa propre orientation pourrait aussi être mise en doute dans d’autres contextes."
         },
         "P03": {
           "decision": "advance",
-          "explanation": "La pansexualité de Sam concerne les personnes susceptibles de l’attirer, et non une absence d’attirance. La remarque ne vise pas directement son expérience."
+          "explanation": "Sam se définit comme pansexuel·le. Sa fiche ne décrit pas une expérience d’absence d’attirance comparable à celle de l’élève. Le mécanisme précis de cette scène n’est donc pas retenu pour Sam. Sa pansexualité ne renseigne pas sur son désir actuel de couple."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Arthur n’est pas concerné par l’aromantisme ou l’asexualité dans son profil. Il avance."
+          "explanation": "La fiche d’Arthur ne décrit pas d’expérience comparable à celle de l’élève dont la parole est contestée. Aucun obstacle spécifique n’est retenu ici. Cela ne signifie pas qu’il devrait souhaiter une relation ou que la remarque est acceptable."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "La situation ne concerne ni l’orientation de Sofia ni sa famille. Aucun obstacle spécifique n’est identifié."
+          "explanation": "La carte conteste l’expérience d’une élève qui ne ressent pas d’attirance. La fiche de Sofia ne décrit pas cette situation pour elle. La simulation ne retient pas cet obstacle précis ; vivre avec deux mères ne dit rien de ses projets affectifs."
         },
         "P06": {
           "decision": "advance",
-          "explanation": "Mehdi ressent une attirance pour les garçons. La négation décrite ne porte pas sur son expérience."
+          "explanation": "Mehdi fréquente un garçon. La carte porte sur la négation de l’absence d’attirance et la simulation ne retient pas cet obstacle précis pour lui. Il pourrait toutefois reconnaître le problème de décider à la place d’une autre personne ce qu’elle ressent."
         },
         "P07": {
           "decision": "stay",
-          "explanation": "Camille se reconnaît directement dans l’expérience exprimée. La réponse refuse la validité de ce qu’elle ressent et lui annonce que son identité disparaîtra avec une future rencontre."
+          "explanation": "Camille se définit comme aromantique et asexuelle : elle ne ressent ni attirance romantique ni attirance sexuelle. Elle ne souhaite pas former de couple, et ses amitiés comptent beaucoup pour elle. La réponse adressée à l’autre élève met en doute une expérience comparable à la sienne ; elle pourrait aussi remettre en cause ce que Camille dit d’elle-même aujourd’hui."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "L’intersexuation de Lou n’est pas liée à l’absence d’attirance décrite. La scène ne l’expose pas spécifiquement."
+          "explanation": "Lou se définit comme une fille et présente une variation intersexe. Elle ne souhaite pas choisir une étiquette pour son orientation afin de satisfaire la curiosité des autres. Sa fiche ne décrit pas l’expérience de l’élève dans cette scène ; sa variation corporelle ne renseigne pas sur ses attirances."
         },
         "P09": {
           "decision": "advance",
-          "explanation": "La bisexualité d’Inès n’est pas une absence d’attirance. Elle n’est pas directement freinée par cette remarque."
+          "explanation": "Inès se définit comme bisexuelle. La réponse conteste l’absence d’attirance exprimée par l’élève, une expérience que sa fiche ne décrit pas. Cela ne permet pas de déduire de sa bisexualité l’intensité de ses attirances ou ses projets de couple."
         }
       }
     },
@@ -404,39 +404,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "Noé est hétérosexuel et la remarque ne porte pas sur sa transidentité. Il n’est pas directement concerné par l’injonction à choisir."
+          "explanation": "Noé se définit comme hétérosexuel. La remarque conteste la possibilité d’être attiré par plusieurs genres, un obstacle qui n’est pas décrit dans son parcours. Son identité de genre pourrait être contestée dans d’autres contextes : il s’agit de deux mécanismes distincts."
         },
         "P02": {
           "decision": "advance",
-          "explanation": "Jade se définit comme lesbienne. Son orientation n’est pas présentée ici comme une position intermédiaire entre deux choix."
+          "explanation": "Jade se définit comme lesbienne et fréquente une fille. La carte porte sur la contestation d’une attirance envers plusieurs genres. Aucun obstacle spécifique n’est retenu ici pour Jade, même si d’autres personnes peuvent aussi mettre en doute son orientation."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "La pansexualité de Sam est elle aussi une orientation plurisexuelle. La remarque peut lui signifier que son orientation ne serait pas stable ou qu’iel devrait se définir selon un seul genre."
+          "explanation": "Sam se définit comme pansexuel·le. La pansexualité fait partie des orientations plurisexuelles, qui ne limitent pas l’attirance à un seul genre. Demander à l’élève de choisir entre les filles et les garçons pourrait aussi remettre en cause les mots que Sam utilise pour se définir."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Arthur est hétérosexuel. La scène ne met pas en cause son orientation."
+          "explanation": "Arthur se définit comme hétérosexuel. La remarque vise ici les orientations qui ne se limitent pas à un seul genre. La simulation ne retient pas cet obstacle pour lui ; il pourrait cependant contester l’obligation faite à l’élève de choisir."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "Sofia est hétérosexuelle. Aucun obstacle particulier n’apparaît pour elle."
+          "explanation": "Sofia se définit comme hétérosexuelle. Rien dans sa fiche n’établit une expérience comparable à celle de l’élève dont la bisexualité est contestée. Aucun obstacle spécifique n’est retenu ici, sans que cela rende la remarque acceptable."
         },
         "P06": {
           "decision": "advance",
-          "explanation": "Mehdi se définit comme gay. La remarque sur l’obligation de choisir ne vise pas directement son orientation."
+          "explanation": "Mehdi se définit comme gay. La remarque vise la bisexualité et les orientations plurisexuelles ; la simulation ne retient pas cet obstacle précis pour lui. Son orientation pourrait être contestée autrement, et il peut soutenir l’élève qui s’exprime."
         },
         "P07": {
           "decision": "advance",
-          "explanation": "L’aromantisme et l’asexualité de Camille ne sont pas une attirance envers plusieurs genres. La scène ne porte pas sur son expérience."
+          "explanation": "Camille ne ressent ni attirance romantique ni attirance sexuelle. La remarque vise ici l’attirance envers plusieurs genres ; la fiche de Camille ne décrit pas cet obstacle précis. Elle connaît toutefois d’autres remarques contestant ce qu’elle ressent. L’enjeu commun est le respect de l’autodétermination."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "L’intersexuation de Lou n’est pas une orientation sexuelle. La remarque ne la concerne pas directement."
+          "explanation": "Lou se définit comme une fille et n’a pas choisi d’étiquette pour son orientation. Son intersexuation ne renseigne pas sur ses attirances. La simulation ne retient pas d’obstacle spécifique lié à l’injonction décrite, faute d’élément dans sa fiche."
         },
         "P09": {
           "decision": "stay",
-          "explanation": "La bisexualité d’Inès est présentée comme une indécision plutôt que comme une orientation à part entière. Sa relation actuelle avec un garçon peut renforcer l’idée qu’elle aurait finalement « choisi »."
+          "explanation": "Inès se définit comme bisexuelle et est actuellement en couple avec un garçon. La remarque réduit la bisexualité à une hésitation. D’autres pourraient croire à tort que son couple signifie qu’elle a définitivement choisi un seul genre. Cet effacement de la bisexualité ne respecte pas la manière dont Inès se définit."
         }
       }
     },
