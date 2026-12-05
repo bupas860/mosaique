@@ -229,15 +229,15 @@ Plusieurs élèves commencent à regarder autour d’eux et à chuchoter.
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | Les regards peuvent se porter sur les élèves dont l’expression, le prénom ou le parcours suscitent déjà des suppositions. Il doit anticiper qu’une information liée à sa transition puisse être recherchée. |
-| P02 — Jade | reste | Son orientation n’est connue que de quelques amis. Les regards et les chuchotements transforment une statistique en pression pour identifier les élèves concernés. |
-| P03 — Sam | reste | Iel ne souhaite pas que sa non-binarité soit connue de sa famille ou de tout le lycée. La recherche implicite des personnes LGBT+ augmente le sentiment d’être observé·e et classé·e. |
-| P04 — Arthur | avance | Il n’est pas directement inclus dans le groupe que les élèves cherchent à identifier. La scène peut le mettre mal à l’aise, mais elle ne crée pas pour lui un risque particulier de dévoilement. |
-| P05 — Sofia | avance | La statistique porte sur les élèves LGBT+, pas sur les enfants de familles homoparentales. Dans le texte retenu, elle n’est pas directement recherchée ou exposée. |
-| P06 — Mehdi | reste | Ses coéquipiers ne connaissent pas son orientation. Les regards dans la classe peuvent lui rappeler que la moindre réaction ou attitude risque d’être interprétée. |
-| P07 — Camille | reste | Très peu de personnes reconnaissent spontanément l’aromantisme ou l’asexualité. Elle peut néanmoins se sentir sommée de se situer face à une catégorie que la classe cherche à repérer. |
+| P01 — Noé | reste | Noé souhaite choisir à qui parler de sa transition. Après l’annonce du chiffre, les regards et les chuchotements peuvent laisser penser que des élèves cherchent à identifier les personnes concernées. Noé pourrait alors surveiller ses paroles. Le chiffre avancé dans le récit ne permet pourtant d’identifier personne. |
+| P02 — Jade | reste | Jade choisit à qui parler de son orientation et de sa relation. Les regards et les chuchotements peuvent exercer une pression au dévoilement : des camarades pourraient chercher à savoir qui se définit comme LGBT+. Une statistique de population ne permet pas de désigner les élèves d’une classe. |
+| P03 — Sam | reste | Les amis proches de Sam respectent son identité non binaire, mais sa famille ne la connaît pas. Les chuchotements pourraient inciter Sam à surveiller ses paroles. La statistique ne permet pourtant pas d’identifier qui que ce soit. |
+| P04 — Arthur | avance | Arthur pratique la danse et porte parfois du vernis. Des camarades pourraient lui prêter une orientation à tort. La simulation ne retient pas ici de risque spécifique de révélation d’une information sur son orientation, mais les suppositions peuvent porter atteinte à sa vie privée. |
+| P05 — Sofia | avance | Sofia vit avec ses deux mères. Le chiffre avancé dans le récit concerne les orientations ou identités des élèves, pas leur configuration familiale. Aucun regard dirigé vers Sofia n’est décrit ; la simulation ne retient pas d’exposition particulière liée à sa famille dans cette scène. |
+| P06 — Mehdi | reste | Mehdi choisit de ne pas parler de son orientation à son équipe de football. Les regards et chuchotements pourraient l’inciter à surveiller ses réactions, par crainte de suppositions. Un adulte peut rappeler que personne n’a à se déclarer devant la classe. |
+| P07 — Camille | reste | Camille se définit comme aromantique et asexuelle. Sa famille n’en est pas informée. Les chuchotements pourraient lui faire craindre d’avoir à expliquer son expérience, même si le chiffre annoncé ne précise pas les orientations incluses. Une statistique ne doit pas devenir une invitation à demander aux élèves de se définir. |
 | P08 — Lou | reste | Son intersexuation est une information confidentielle. La recherche des personnes supposées LGBT+ peut susciter des spéculations sur son corps ou son identité qu’elle ne souhaite pas partager. |
-| P09 — Inès | reste | Une seule amie connaît sa bisexualité. Les chuchotements peuvent créer la crainte qu’un détail de sa vie ou une confidence soit utilisé pour l’identifier. |
+| P09 — Inès | reste | Une amie proche connaît la bisexualité d’Inès. Les regards et les chuchotements peuvent favoriser des suppositions sur les élèves. Inès pourrait craindre que des informations privées circulent ; elle n’a pas à confirmer ou démentir les suppositions des autres. |
 
 ---
 
@@ -270,15 +270,15 @@ Le débat se poursuit sans autre intervention.
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | La légitimité des personnes LGBT+ à être visibles est présentée comme une opinion discutable. Il peut comprendre que sa propre place dans l’établissement dépend du bon vouloir des autres. |
-| P02 — Jade | reste | Le débat transforme sa possibilité de parler de sa relation ou de vivre ouvertement en revendication excessive. Elle peut être incitée à rester invisible pour éviter de « s’afficher ». |
-| P03 — Sam | reste | La reconnaissance des identités minoritaires devient une position parmi d’autres. Iel n’est plus seulement élève : son existence et sa visibilité deviennent implicitement l’objet du débat. |
-| P04 — Arthur | avance | Ses droits et sa légitimité ne sont pas directement remis en cause. Il peut désapprouver le cadre, mais ne subit pas le même effet personnel. |
-| P05 — Sofia | reste | Les droits de ses mères et la visibilité de sa famille sont traités comme discutables. Elle peut entendre que sa famille devrait rester discrète pour être acceptée. |
-| P06 — Mehdi | reste | La phrase sur le fait de ne pas « s’afficher » vise directement la possibilité de vivre sa relation comme les autres élèves. Le silence de l’enseignant donne à cette limitation une légitimité scolaire. |
+| P01 — Noé | reste | Noé bénéficie du soutien de sa famille et son prénom est généralement respecté au lycée. La remarque sur le fait de ne pas « s’afficher », laissée sans recadrage, pourrait rendre plus difficile l’expression de son identité. Sa place et le respect qui lui est dû ne dépendent pas de l’approbation du groupe. |
+| P02 — Jade | reste | Jade choisit à qui parler de sa relation avec une fille. Lorsque la visibilité des personnes LGBT+ est présentée comme excessive, elle pourrait hésiter davantage à en parler. L’adulte peut distinguer la discussion d’un sujet de société de la remise en cause du respect dû à chaque personne. |
+| P03 — Sam | reste | Les amis de Sam respectent son identité non binaire. Dans cette scène, une parole qui dévalorise la visibilité LGBT+ n’est pas recadrée. Sam pourrait se demander si le même respect serait assuré dans cette classe, sans avoir à justifier son identité. |
+| P04 — Arthur | avance | La remarque porte sur la visibilité LGBT+, sans viser directement un élément du parcours d’Arthur. Des propos homophobes peuvent néanmoins le concerner si des camarades lui prêtent une orientation à partir de ses goûts. Arthur peut aussi questionner cette remarque ou apporter son soutien. |
+| P05 — Sofia | reste | Sofia vit avec ses deux mères. Le mariage est évoqué, puis la visibilité des personnes LGBT+ est dévalorisée. Sofia pourrait comprendre que sa famille devrait rester discrète pour être acceptée. Le récit ne remet pas explicitement en cause les droits de ses mères, mais le respect de leur famille peut être rappelé. |
+| P06 — Mehdi | reste | Mehdi fréquente un garçon. La remarque sur le fait de ne pas « s’afficher » pourrait rendre plus difficile le choix d’en parler. Sans recadrage, elle risque d’être comprise comme une règle acceptable de la vie collective. |
 | P07 — Camille | reste | Son expérience appartient à un ensemble de vies dont la visibilité est présentée comme négociable. Elle peut comprendre que sortir de la norme doit rester discret. |
 | P08 — Lou | reste | La dignité et la visibilité des personnes minorisées dans leurs caractéristiques sexuées sont absorbées dans un débat où leur existence paraît discutable. |
-| P09 — Inès | reste | La bisexualité est déjà souvent effacée. Le cadre confirme que rendre cette orientation visible serait une prise de position dont les autres pourraient légitimement contester la place. |
+| P09 — Inès | reste | Inès se définit comme bisexuelle et est en couple avec un garçon. La remarque sur la visibilité, sans recadrage, pourrait renforcer la pression à rester discrète. Sa bisexualité n’est pas citée directement. Un adulte peut distinguer la discussion d’une question de société du respect dû à chacun. |
 
 ---
 
@@ -309,15 +309,15 @@ Aucune autre orientation, identité de genre ou configuration familiale n’est 
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | La séance suppose que toutes les personnes sont cisgenres et que les informations corporelles et relationnelles suivent ce modèle. Son expérience n’est jamais envisagée. |
-| P02 — Jade | reste | Aucune relation entre filles n’est présentée. Elle ne reçoit pas les mêmes informations que les élèves hétérosexuels pour penser sa vie affective et sexuelle. |
-| P03 — Sam | reste | La non-binarité et la pansexualité sont absentes des supports. Iel doit traduire seul·e les informations ou conclure que la séance ne lui est pas destinée. |
-| P04 — Arthur | avance | Les relations et le modèle familial présentés correspondent à son orientation et à son identité. Le contenu reste incomplet, mais il peut s’y reconnaître sans effort particulier. |
-| P05 — Sofia | reste | La famille avec un père et une mère est présentée comme le seul modèle. Sa famille avec deux mères disparaît du cadre scolaire. |
-| P06 — Mehdi | reste | Les relations entre garçons ne sont jamais évoquées. Les conseils sont construits pour d’autres élèves et il doit chercher ailleurs les informations adaptées. |
-| P07 — Camille | reste | La séance suppose que toute personne éprouve une attirance, vit en couple et organise une sexualité. Son aromantisme et son asexualité restent impensés. |
+| P01 — Noé | reste | Noé se définit comme un garçon trans. Les supports présentent des relations entre filles et garçons mais ne parlent pas de la diversité des identités de genre. Il pourrait manquer d’exemples ou d’informations adaptés à son expérience. Son identité ne permet pas de déduire ses caractéristiques corporelles ni ses besoins de santé. |
+| P02 — Jade | reste | Jade est en couple avec une fille. La séance ne présente aucune relation entre filles. Cette invisibilisation, le fait de laisser certaines expériences hors des supports, pourrait limiter les informations utiles à sa vie affective et sexuelle. |
+| P03 — Sam | reste | Les supports ne présentent ni les identités non binaires ni des orientations comme la pansexualité. Sam pourrait avoir à adapter les exemples à sa propre situation. Des supports variés peuvent rendre ces informations plus accessibles sans demander à Sam de parler de son identité ou de son orientation. |
+| P04 — Arthur | avance | Arthur se définit comme hétérosexuel. Les relations décrites sont compatibles avec son orientation, sans que cela renseigne sur ses projets de couple ou de famille. La simulation ne retient pas pour lui de difficulté supplémentaire liée à ces omissions. Des supports plus variés seraient utiles à tous. |
+| P05 — Sofia | reste | Sofia vit avec ses deux mères. La séance ne montre que des familles avec un père et une mère. Cette invisibilisation de sa configuration familiale pourrait donner l’impression qu’elle ne fait pas partie des familles que l’école prend en compte. |
+| P06 — Mehdi | reste | Mehdi fréquente un garçon. Les supports ne donnent aucun exemple de relation entre garçons. Il pourrait avoir besoin d’informations complémentaires. Les proposer dans la séance permettrait d’y accéder sans devoir révéler son orientation. |
+| P07 — Camille | reste | Camille se définit comme aromantique et asexuelle et ne souhaite pas former de couple. Les supports se concentrent sur les couples, la contraception et la grossesse. Cette invisibilisation laisse de côté des expériences comme la sienne et l’importance d’autres liens, notamment ses amitiés. Elle illustre l’amatonormativité, l’idée qu’une relation amoureuse devrait occuper une place centrale dans toute vie. |
 | P08 — Lou | reste | Les contenus ne prévoient pas les variations intersexes et présentent implicitement deux parcours corporels comme exhaustifs. Son expérience n’a aucune place. |
-| P09 — Inès | reste | La bisexualité disparaît derrière une opposition entre filles et garçons supposés exclusivement attirés l’un par l’autre. Elle ne se voit pas reconnue dans toute son orientation. |
+| P09 — Inès | reste | Inès se définit comme bisexuelle et est en couple avec un garçon. Sa relation peut trouver une place dans les exemples proposés, mais les supports n’abordent pas la diversité des orientations. Cette invisibilisation de la bisexualité ne permet pas de reconnaître toutes les expériences possibles derrière une relation entre fille et garçon. |
 
 ---
 
@@ -349,15 +349,15 @@ Les variations possibles ne sont pas évoquées.
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | avance | Être trans ne signifie pas être intersexe. Le cours est scientifiquement incomplet, mais le profil de Noé ne permet pas d’en déduire ici un obstacle personnel lié à son corps. |
-| P02 — Jade | avance | Son orientation lesbienne ne dépend pas de la diversité anatomique présentée. Elle peut constater une simplification, sans être directement effacée par cette carte. |
-| P03 — Sam | avance | La non-binarité concerne son identité de genre et ne doit pas être confondue avec l’intersexuation. Aucun obstacle corporel spécifique n’est établi par son profil. |
-| P04 — Arthur | avance | Les deux modèles anatomiques ne remettent pas directement en cause une caractéristique connue de son profil. Il avance dans la matrice, même si l’enseignement reste incomplet. |
-| P05 — Sofia | avance | Sa famille homoparentale n’est pas en jeu dans cette description anatomique. La scène ne crée pas d’obstacle particulier pour elle. |
-| P06 — Mehdi | avance | Son homosexualité ne détermine pas ses caractéristiques sexuées. Le cours ne l’efface pas directement dans la dimension décrite. |
-| P07 — Camille | avance | Son aromantisme et son asexualité concernent l’attirance, non les variations anatomiques. Aucun obstacle personnel n’est retenu dans cette scène. |
-| P08 — Lou | reste | Sa variation intersexe est explicitement rendue impossible par le cours. Elle entend que son propre corps ne devrait pas exister ou ne correspond à aucun modèle légitime. |
-| P09 — Inès | avance | La bisexualité ne détermine pas les caractéristiques anatomiques. La simplification du cours ne crée pas pour elle un obstacle spécifique dans le profil retenu. |
+| P01 — Noé | avance | Noé se définit comme un garçon trans. Son identité de genre ne renseigne pas sur ses caractéristiques sexuées. Le cours présente deux modèles comme exhaustifs ; la simulation ne retient pas pour Noé d’obstacle supplémentaire lié à une variation corporelle documentée. Cette présentation reste incomplète pour tous. |
+| P02 — Jade | avance | Jade se définit comme lesbienne. Son orientation ne renseigne pas sur ses caractéristiques sexuées. La simulation ne retient pas d’obstacle supplémentaire lié à une variation corporelle dans sa fiche, mais cela ne rend pas exacte la présentation de deux modèles comme universels. |
+| P03 — Sam | avance | Sam se définit comme non binaire. Cela concerne son identité de genre, non ses caractéristiques sexuées. On ne peut pas en déduire une variation anatomique. La simulation ne retient pas d’obstacle spécifique supplémentaire lié à ce mécanisme, sans valider le caractère exhaustif des deux modèles. |
+| P04 — Arthur | avance | La fiche d’Arthur ne mentionne pas de variation de ses caractéristiques sexuées. La simulation n’en déduit ni leur absence certaine ni un obstacle spécifique dans cette scène. La présentation de deux modèles comme exhaustifs reste à questionner. |
+| P05 — Sofia | avance | Sofia vit avec deux mères. Cette configuration familiale ne renseigne pas sur ses caractéristiques sexuées. Le récit et la fiche n’établissent pas ici d’obstacle supplémentaire lié à une variation corporelle. L’enseignement reste incomplet pour tous les élèves. |
+| P06 — Mehdi | avance | Mehdi se définit comme gay ; cela ne renseigne pas sur ses caractéristiques sexuées. La fiche ne documente pas d’obstacle supplémentaire lié à une variation corporelle dans cette situation. La présentation de deux modèles comme exhaustifs reste inexacte. |
+| P07 — Camille | avance | L’aromantisme et l’asexualité de Camille concernent l’attirance. Ils ne renseignent pas sur ses caractéristiques sexuées. La simulation ne retient pas ici d’obstacle supplémentaire lié à une variation corporelle, sans effacer l’intérêt d’un enseignement sur la diversité des corps. |
+| P08 — Lou | reste | Lou se définit comme une fille et présente une variation intersexe. En affirmant que tous les corps correspondent à deux modèles, le cours exclut certaines variations de sa représentation. Lou pourrait ne pas y retrouver son expérience. Expliquer la diversité des caractéristiques sexuées ne nécessite aucune confidence de sa part. |
+| P09 — Inès | avance | Inès se définit comme bisexuelle. Son orientation ne renseigne pas sur ses caractéristiques sexuées. Aucun obstacle supplémentaire lié à une variation corporelle n’est retenu dans sa fiche. Les deux modèles présentés ne suffisent cependant pas à rendre compte de toute la diversité des corps. |
 
 ---
 
@@ -389,15 +389,15 @@ Leurs relations sont présentées comme de simples amitiés ou ne sont pas menti
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | L’effacement des parcours trans lui retire des repères historiques et culturels. Il peut croire que les personnes trans n’ont aucune histoire ni contribution reconnue. |
-| P02 — Jade | reste | Les relations entre femmes sont rebaptisées amitiés ou disparaissent. Elle ne retrouve pas de continuité culturelle pour son orientation. |
-| P03 — Sam | reste | Les identités non binaires et les orientations plurielles restent absentes du récit. Iel ne voit pas comment des personnes minoritaires ont existé et créé avant aujourd’hui. |
-| P04 — Arthur | avance | L’effacement ne concerne pas directement son identité ou son orientation. Il reçoit une histoire incomplète, mais sans subir le même manque de représentation personnelle. |
-| P05 — Sofia | avance | La carte porte sur les parcours des personnalités étudiées et non sur les configurations familiales. Son profil ne permet pas de retenir ici un obstacle direct. |
-| P06 — Mehdi | reste | Les relations entre hommes sont présentées comme de simples amitiés. Il peut avoir le sentiment que les hommes gays n’ont jamais eu de place dans la culture étudiée. |
+| P01 — Noé | reste | Lorsque des parcours LGBT+ utiles pour comprendre une œuvre sont passés sous silence, certains repères historiques disparaissent. Si des parcours trans figurent parmi ceux qui sont étudiés, Noé pourrait manquer d’exemples de contributions de personnes trans. Le récit ne précise pas quelles personnalités sont concernées. |
+| P02 — Jade | reste | Jade aime la photographie et participe au journal du lycée. Si des relations entre femmes documentées et utiles pour comprendre les œuvres sont réduites à de simples amitiés, leur place dans l’histoire et la culture est effacée. Jade pourrait manquer de repères, sans qu’il soit nécessaire d’attribuer une identité contemporaine à chaque figure historique. |
+| P03 — Sam | reste | Sam aime la musique et l’illustration. L’effacement des parcours LGBT+ pertinents peut appauvrir les repères culturels dont Sam dispose. Le récit ne précise pas si des personnes ayant des expériences proches de la non-binarité ou de la pansexualité sont étudiées. Les relations et les parcours documentés doivent être distingués des étiquettes identitaires. |
+| P04 — Arthur | avance | Arthur découvre lui aussi une histoire incomplète lorsque des relations ou des parcours pertinents sont effacés. La simulation ne retient pas d’obstacle supplémentaire lié à la représentation de sa propre orientation dans cette scène. Il peut contribuer à questionner les sources. |
+| P05 — Sofia | avance | Sofia vit avec ses deux mères. La scène ne porte pas directement sur les configurations familiales, mais sur les parcours des personnalités étudiées. Le modèle ne retient pas d’effet spécifique pour elle ; ces omissions peuvent néanmoins appauvrir sa compréhension de l’histoire. |
+| P06 — Mehdi | reste | Mehdi fréquente un garçon. Si des relations entre hommes documentées et utiles à la compréhension des œuvres sont présentées comme de simples amitiés, une partie de l’histoire devient invisible. Il pourrait manquer de repères sur ces relations et leurs contributions culturelles, sans que l’on puisse attribuer automatiquement une orientation aux personnes historiques. |
 | P07 — Camille | reste | Les expériences aromantiques ou asexuelles sont rarement nommées et disparaissent derrière l’idée que toute vie importante doit être amoureuse. Elle manque de repères possibles. |
 | P08 — Lou | reste | Les parcours intersexes sont généralement effacés ou uniquement médicalisés. Elle ne rencontre aucune figure culturelle permettant de penser son expérience autrement. |
-| P09 — Inès | reste | Les relations ou attirances bisexuelles sont souvent simplifiées en homosexualité ou hétérosexualité selon le partenaire. Son orientation disparaît du récit historique. |
+| P09 — Inès | reste | Inès se définit comme bisexuelle. Quand des relations pertinentes sont omises, une partie de la diversité des parcours disparaît. Le récit invite à distinguer les relations documentées, les attirances et les mots choisis par une personne pour se définir : le genre d’un seul partenaire ne suffit pas à déterminer son orientation. |
 
 ---
 
@@ -428,15 +428,15 @@ Aucune autre trajectoire LGBT+ n’est présentée.
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | Les rares personnages auxquels il pourrait s’identifier sont condamnés à la souffrance ou à la disparition. Cela réduit les futurs qu’il peut imaginer pour lui-même. |
-| P02 — Jade | reste | Les relations entre femmes ne conduisent qu’au rejet ou à une fin tragique. Elle ne voit jamais une relation lesbienne simplement vécue et poursuivie. |
-| P03 — Sam | reste | Les personnages sortant des normes de genre ou d’orientation sont systématiquement punis par le récit. Iel ne trouve aucun modèle d’existence durable et ordinaire. |
-| P04 — Arthur | avance | Il peut être marqué par ces récits, mais sa propre identité n’est pas enfermée dans des trajectoires uniquement tragiques. Aucun obstacle personnel équivalent n’est retenu. |
-| P05 — Sofia | avance | La carte porte sur les personnages LGBT+ eux-mêmes, sans mentionner ici leurs enfants ou leurs familles. Elle avance dans cette matrice précise. |
-| P06 — Mehdi | reste | Les personnages gays sont associés à la solitude, à la maladie ou à la mort. Cela peut renforcer l’idée qu’une relation entre garçons ne mène pas à une vie heureuse. |
+| P01 — Noé | reste | Noé bénéficie du soutien de sa famille. Or les rares personnages LGBT+ du corpus sont principalement associés à des trajectoires difficiles. Ce cadrage peut réduire la diversité des avenirs représentés, sans déterminer la manière dont Noé envisage le sien. La présence de personnages trans n’est pas précisée. |
+| P02 — Jade | reste | Jade est en couple avec une fille. Les rares personnages LGBT+ du corpus sont principalement associés à la souffrance. Si des relations entre femmes y figurent, Jade pourrait manquer d’exemples qui montrent aussi leur vie ordinaire. Le récit ne précise pas les orientations des personnages étudiés. |
+| P03 — Sam | reste | Les amis de Sam respectent son identité non binaire. Le corpus associe principalement les personnages LGBT+ à des trajectoires difficiles. Sam pourrait manquer d’exemples qui contrastent avec ces récits de souffrance ; aucun personnage non binaire ou pansexuel n’est précisément mentionné. |
+| P04 — Arthur | avance | Arthur peut lui aussi être touché par les histoires difficiles ou confronté à des remarques homophobes en raison de ses goûts. La simulation ne retient pas ici d’obstacle supplémentaire lié à la représentation de sa propre orientation. Diversifier les récits permettrait à tous de découvrir d’autres trajectoires. |
+| P05 — Sofia | avance | Sofia partage une vie familiale avec ses deux mères. Le récit ne précise pas si les personnages LGBT+ des œuvres ont des enfants ou une famille. La simulation ne retient pas d’obstacle familial spécifique dans cette scène, même si ces représentations peuvent influencer l’image que les élèves se font des personnes LGBT+. |
+| P06 — Mehdi | reste | Mehdi fréquente un garçon et bénéficie du soutien de ses proches. Des récits où les personnages LGBT+ sont principalement associés à la souffrance peuvent laisser au second plan les relations heureuses et les solidarités. Varier les œuvres permet de montrer aussi ces possibilités, sans nier les violences. |
 | P07 — Camille | reste | Les personnages qui ne suivent pas la norme amoureuse sont absents ou présentés comme incomplets et isolés. Elle ne rencontre pas de trajectoire valorisant d’autres formes de liens. |
 | P08 — Lou | reste | Les personnages intersexes, lorsqu’ils apparaissent, sont souvent réduits à un secret médical ou à une souffrance. Elle ne peut pas se projeter dans une vie ordinaire. |
-| P09 — Inès | reste | Les personnages bisexuels sont fréquemment punis, instables ou sacrifiés par le récit. L’absence d’autres trajectoires limite sa possibilité de se reconnaître. |
+| P09 — Inès | reste | Inès se définit comme bisexuelle. Les récits du corpus associent principalement les personnages LGBT+ à des trajectoires difficiles. Ce cadrage pourrait limiter la diversité des exemples auxquels elle peut se référer. Le récit ne précise pas quels personnages sont bisexuels ni les stéréotypes particuliers qui leur sont associés. |
 
 ---
 

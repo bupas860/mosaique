@@ -96,31 +96,31 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "stay",
-          "explanation": "Les regards peuvent se porter sur les élèves dont l’expression, le prénom ou le parcours suscitent déjà des suppositions. Il doit anticiper qu’une information liée à sa transition puisse être recherchée."
+          "explanation": "Noé souhaite choisir à qui parler de sa transition. Après l’annonce du chiffre, les regards et les chuchotements peuvent laisser penser que des élèves cherchent à identifier les personnes concernées. Noé pourrait alors surveiller ses paroles. Le chiffre avancé dans le récit ne permet pourtant d’identifier personne."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Son orientation n’est connue que de quelques amis. Les regards et les chuchotements transforment une statistique en pression pour identifier les élèves concernés."
+          "explanation": "Jade choisit à qui parler de son orientation et de sa relation. Les regards et les chuchotements peuvent exercer une pression au dévoilement : des camarades pourraient chercher à savoir qui se définit comme LGBT+. Une statistique de population ne permet pas de désigner les élèves d’une classe."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "Iel ne souhaite pas que sa non-binarité soit connue de sa famille ou de tout le lycée. La recherche implicite des personnes LGBT+ augmente le sentiment d’être observé·e et classé·e."
+          "explanation": "Les amis proches de Sam respectent son identité non binaire, mais sa famille ne la connaît pas. Les chuchotements pourraient inciter Sam à surveiller ses paroles. La statistique ne permet pourtant pas d’identifier qui que ce soit."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Il n’est pas directement inclus dans le groupe que les élèves cherchent à identifier. La scène peut le mettre mal à l’aise, mais elle ne crée pas pour lui un risque particulier de dévoilement."
+          "explanation": "Arthur pratique la danse et porte parfois du vernis. Des camarades pourraient lui prêter une orientation à tort. La simulation ne retient pas ici de risque spécifique de révélation d’une information sur son orientation, mais les suppositions peuvent porter atteinte à sa vie privée."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "La statistique porte sur les élèves LGBT+, pas sur les enfants de familles homoparentales. Dans le texte retenu, elle n’est pas directement recherchée ou exposée."
+          "explanation": "Sofia vit avec ses deux mères. Le chiffre avancé dans le récit concerne les orientations ou identités des élèves, pas leur configuration familiale. Aucun regard dirigé vers Sofia n’est décrit ; la simulation ne retient pas d’exposition particulière liée à sa famille dans cette scène."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "Ses coéquipiers ne connaissent pas son orientation. Les regards dans la classe peuvent lui rappeler que la moindre réaction ou attitude risque d’être interprétée."
+          "explanation": "Mehdi choisit de ne pas parler de son orientation à son équipe de football. Les regards et chuchotements pourraient l’inciter à surveiller ses réactions, par crainte de suppositions. Un adulte peut rappeler que personne n’a à se déclarer devant la classe."
         },
         "P07": {
           "decision": "stay",
-          "explanation": "Très peu de personnes reconnaissent spontanément l’aromantisme ou l’asexualité. Elle peut néanmoins se sentir sommée de se situer face à une catégorie que la classe cherche à repérer."
+          "explanation": "Camille se définit comme aromantique et asexuelle. Sa famille n’en est pas informée. Les chuchotements pourraient lui faire craindre d’avoir à expliquer son expérience, même si le chiffre annoncé ne précise pas les orientations incluses. Une statistique ne doit pas devenir une invitation à demander aux élèves de se définir."
         },
         "P08": {
           "decision": "stay",
@@ -128,7 +128,7 @@
         },
         "P09": {
           "decision": "stay",
-          "explanation": "Une seule amie connaît sa bisexualité. Les chuchotements peuvent créer la crainte qu’un détail de sa vie ou une confidence soit utilisé pour l’identifier."
+          "explanation": "Une amie proche connaît la bisexualité d’Inès. Les regards et les chuchotements peuvent favoriser des suppositions sur les élèves. Inès pourrait craindre que des informations privées circulent ; elle n’a pas à confirmer ou démentir les suppositions des autres."
         }
       }
     },
@@ -159,27 +159,27 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "stay",
-          "explanation": "La légitimité des personnes LGBT+ à être visibles est présentée comme une opinion discutable. Il peut comprendre que sa propre place dans l’établissement dépend du bon vouloir des autres."
+          "explanation": "Noé bénéficie du soutien de sa famille et son prénom est généralement respecté au lycée. La remarque sur le fait de ne pas « s’afficher », laissée sans recadrage, pourrait rendre plus difficile l’expression de son identité. Sa place et le respect qui lui est dû ne dépendent pas de l’approbation du groupe."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Le débat transforme sa possibilité de parler de sa relation ou de vivre ouvertement en revendication excessive. Elle peut être incitée à rester invisible pour éviter de « s’afficher »."
+          "explanation": "Jade choisit à qui parler de sa relation avec une fille. Lorsque la visibilité des personnes LGBT+ est présentée comme excessive, elle pourrait hésiter davantage à en parler. L’adulte peut distinguer la discussion d’un sujet de société de la remise en cause du respect dû à chaque personne."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "La reconnaissance des identités minoritaires devient une position parmi d’autres. Iel n’est plus seulement élève : son existence et sa visibilité deviennent implicitement l’objet du débat."
+          "explanation": "Les amis de Sam respectent son identité non binaire. Dans cette scène, une parole qui dévalorise la visibilité LGBT+ n’est pas recadrée. Sam pourrait se demander si le même respect serait assuré dans cette classe, sans avoir à justifier son identité."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Ses droits et sa légitimité ne sont pas directement remis en cause. Il peut désapprouver le cadre, mais ne subit pas le même effet personnel."
+          "explanation": "La remarque porte sur la visibilité LGBT+, sans viser directement un élément du parcours d’Arthur. Des propos homophobes peuvent néanmoins le concerner si des camarades lui prêtent une orientation à partir de ses goûts. Arthur peut aussi questionner cette remarque ou apporter son soutien."
         },
         "P05": {
           "decision": "stay",
-          "explanation": "Les droits de ses mères et la visibilité de sa famille sont traités comme discutables. Elle peut entendre que sa famille devrait rester discrète pour être acceptée."
+          "explanation": "Sofia vit avec ses deux mères. Le mariage est évoqué, puis la visibilité des personnes LGBT+ est dévalorisée. Sofia pourrait comprendre que sa famille devrait rester discrète pour être acceptée. Le récit ne remet pas explicitement en cause les droits de ses mères, mais le respect de leur famille peut être rappelé."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "La phrase sur le fait de ne pas « s’afficher » vise directement la possibilité de vivre sa relation comme les autres élèves. Le silence de l’enseignant donne à cette limitation une légitimité scolaire."
+          "explanation": "Mehdi fréquente un garçon. La remarque sur le fait de ne pas « s’afficher » pourrait rendre plus difficile le choix d’en parler. Sans recadrage, elle risque d’être comprise comme une règle acceptable de la vie collective."
         },
         "P07": {
           "decision": "stay",
@@ -191,7 +191,7 @@
         },
         "P09": {
           "decision": "stay",
-          "explanation": "La bisexualité est déjà souvent effacée. Le cadre confirme que rendre cette orientation visible serait une prise de position dont les autres pourraient légitimement contester la place."
+          "explanation": "Inès se définit comme bisexuelle et est en couple avec un garçon. La remarque sur la visibilité, sans recadrage, pourrait renforcer la pression à rester discrète. Sa bisexualité n’est pas citée directement. Un adulte peut distinguer la discussion d’une question de société du respect dû à chacun."
         }
       }
     },
@@ -222,31 +222,31 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "stay",
-          "explanation": "La séance suppose que toutes les personnes sont cisgenres et que les informations corporelles et relationnelles suivent ce modèle. Son expérience n’est jamais envisagée."
+          "explanation": "Noé se définit comme un garçon trans. Les supports présentent des relations entre filles et garçons mais ne parlent pas de la diversité des identités de genre. Il pourrait manquer d’exemples ou d’informations adaptés à son expérience. Son identité ne permet pas de déduire ses caractéristiques corporelles ni ses besoins de santé."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Aucune relation entre filles n’est présentée. Elle ne reçoit pas les mêmes informations que les élèves hétérosexuels pour penser sa vie affective et sexuelle."
+          "explanation": "Jade est en couple avec une fille. La séance ne présente aucune relation entre filles. Cette invisibilisation, le fait de laisser certaines expériences hors des supports, pourrait limiter les informations utiles à sa vie affective et sexuelle."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "La non-binarité et la pansexualité sont absentes des supports. Iel doit traduire seul·e les informations ou conclure que la séance ne lui est pas destinée."
+          "explanation": "Les supports ne présentent ni les identités non binaires ni des orientations comme la pansexualité. Sam pourrait avoir à adapter les exemples à sa propre situation. Des supports variés peuvent rendre ces informations plus accessibles sans demander à Sam de parler de son identité ou de son orientation."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Les relations et le modèle familial présentés correspondent à son orientation et à son identité. Le contenu reste incomplet, mais il peut s’y reconnaître sans effort particulier."
+          "explanation": "Arthur se définit comme hétérosexuel. Les relations décrites sont compatibles avec son orientation, sans que cela renseigne sur ses projets de couple ou de famille. La simulation ne retient pas pour lui de difficulté supplémentaire liée à ces omissions. Des supports plus variés seraient utiles à tous."
         },
         "P05": {
           "decision": "stay",
-          "explanation": "La famille avec un père et une mère est présentée comme le seul modèle. Sa famille avec deux mères disparaît du cadre scolaire."
+          "explanation": "Sofia vit avec ses deux mères. La séance ne montre que des familles avec un père et une mère. Cette invisibilisation de sa configuration familiale pourrait donner l’impression qu’elle ne fait pas partie des familles que l’école prend en compte."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "Les relations entre garçons ne sont jamais évoquées. Les conseils sont construits pour d’autres élèves et il doit chercher ailleurs les informations adaptées."
+          "explanation": "Mehdi fréquente un garçon. Les supports ne donnent aucun exemple de relation entre garçons. Il pourrait avoir besoin d’informations complémentaires. Les proposer dans la séance permettrait d’y accéder sans devoir révéler son orientation."
         },
         "P07": {
           "decision": "stay",
-          "explanation": "La séance suppose que toute personne éprouve une attirance, vit en couple et organise une sexualité. Son aromantisme et son asexualité restent impensés."
+          "explanation": "Camille se définit comme aromantique et asexuelle et ne souhaite pas former de couple. Les supports se concentrent sur les couples, la contraception et la grossesse. Cette invisibilisation laisse de côté des expériences comme la sienne et l’importance d’autres liens, notamment ses amitiés. Elle illustre l’amatonormativité, l’idée qu’une relation amoureuse devrait occuper une place centrale dans toute vie."
         },
         "P08": {
           "decision": "stay",
@@ -254,7 +254,7 @@
         },
         "P09": {
           "decision": "stay",
-          "explanation": "La bisexualité disparaît derrière une opposition entre filles et garçons supposés exclusivement attirés l’un par l’autre. Elle ne se voit pas reconnue dans toute son orientation."
+          "explanation": "Inès se définit comme bisexuelle et est en couple avec un garçon. Sa relation peut trouver une place dans les exemples proposés, mais les supports n’abordent pas la diversité des orientations. Cette invisibilisation de la bisexualité ne permet pas de reconnaître toutes les expériences possibles derrière une relation entre fille et garçon."
         }
       }
     },
@@ -285,39 +285,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "Être trans ne signifie pas être intersexe. Le cours est scientifiquement incomplet, mais le profil de Noé ne permet pas d’en déduire ici un obstacle personnel lié à son corps."
+          "explanation": "Noé se définit comme un garçon trans. Son identité de genre ne renseigne pas sur ses caractéristiques sexuées. Le cours présente deux modèles comme exhaustifs ; la simulation ne retient pas pour Noé d’obstacle supplémentaire lié à une variation corporelle documentée. Cette présentation reste incomplète pour tous."
         },
         "P02": {
           "decision": "advance",
-          "explanation": "Son orientation lesbienne ne dépend pas de la diversité anatomique présentée. Elle peut constater une simplification, sans être directement effacée par cette carte."
+          "explanation": "Jade se définit comme lesbienne. Son orientation ne renseigne pas sur ses caractéristiques sexuées. La simulation ne retient pas d’obstacle supplémentaire lié à une variation corporelle dans sa fiche, mais cela ne rend pas exacte la présentation de deux modèles comme universels."
         },
         "P03": {
           "decision": "advance",
-          "explanation": "La non-binarité concerne son identité de genre et ne doit pas être confondue avec l’intersexuation. Aucun obstacle corporel spécifique n’est établi par son profil."
+          "explanation": "Sam se définit comme non binaire. Cela concerne son identité de genre, non ses caractéristiques sexuées. On ne peut pas en déduire une variation anatomique. La simulation ne retient pas d’obstacle spécifique supplémentaire lié à ce mécanisme, sans valider le caractère exhaustif des deux modèles."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Les deux modèles anatomiques ne remettent pas directement en cause une caractéristique connue de son profil. Il avance dans la matrice, même si l’enseignement reste incomplet."
+          "explanation": "La fiche d’Arthur ne mentionne pas de variation de ses caractéristiques sexuées. La simulation n’en déduit ni leur absence certaine ni un obstacle spécifique dans cette scène. La présentation de deux modèles comme exhaustifs reste à questionner."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "Sa famille homoparentale n’est pas en jeu dans cette description anatomique. La scène ne crée pas d’obstacle particulier pour elle."
+          "explanation": "Sofia vit avec deux mères. Cette configuration familiale ne renseigne pas sur ses caractéristiques sexuées. Le récit et la fiche n’établissent pas ici d’obstacle supplémentaire lié à une variation corporelle. L’enseignement reste incomplet pour tous les élèves."
         },
         "P06": {
           "decision": "advance",
-          "explanation": "Son homosexualité ne détermine pas ses caractéristiques sexuées. Le cours ne l’efface pas directement dans la dimension décrite."
+          "explanation": "Mehdi se définit comme gay ; cela ne renseigne pas sur ses caractéristiques sexuées. La fiche ne documente pas d’obstacle supplémentaire lié à une variation corporelle dans cette situation. La présentation de deux modèles comme exhaustifs reste inexacte."
         },
         "P07": {
           "decision": "advance",
-          "explanation": "Son aromantisme et son asexualité concernent l’attirance, non les variations anatomiques. Aucun obstacle personnel n’est retenu dans cette scène."
+          "explanation": "L’aromantisme et l’asexualité de Camille concernent l’attirance. Ils ne renseignent pas sur ses caractéristiques sexuées. La simulation ne retient pas ici d’obstacle supplémentaire lié à une variation corporelle, sans effacer l’intérêt d’un enseignement sur la diversité des corps."
         },
         "P08": {
           "decision": "stay",
-          "explanation": "Sa variation intersexe est explicitement rendue impossible par le cours. Elle entend que son propre corps ne devrait pas exister ou ne correspond à aucun modèle légitime."
+          "explanation": "Lou se définit comme une fille et présente une variation intersexe. En affirmant que tous les corps correspondent à deux modèles, le cours exclut certaines variations de sa représentation. Lou pourrait ne pas y retrouver son expérience. Expliquer la diversité des caractéristiques sexuées ne nécessite aucune confidence de sa part."
         },
         "P09": {
           "decision": "advance",
-          "explanation": "La bisexualité ne détermine pas les caractéristiques anatomiques. La simplification du cours ne crée pas pour elle un obstacle spécifique dans le profil retenu."
+          "explanation": "Inès se définit comme bisexuelle. Son orientation ne renseigne pas sur ses caractéristiques sexuées. Aucun obstacle supplémentaire lié à une variation corporelle n’est retenu dans sa fiche. Les deux modèles présentés ne suffisent cependant pas à rendre compte de toute la diversité des corps."
         }
       }
     },
@@ -348,27 +348,27 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "stay",
-          "explanation": "L’effacement des parcours trans lui retire des repères historiques et culturels. Il peut croire que les personnes trans n’ont aucune histoire ni contribution reconnue."
+          "explanation": "Lorsque des parcours LGBT+ utiles pour comprendre une œuvre sont passés sous silence, certains repères historiques disparaissent. Si des parcours trans figurent parmi ceux qui sont étudiés, Noé pourrait manquer d’exemples de contributions de personnes trans. Le récit ne précise pas quelles personnalités sont concernées."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Les relations entre femmes sont rebaptisées amitiés ou disparaissent. Elle ne retrouve pas de continuité culturelle pour son orientation."
+          "explanation": "Jade aime la photographie et participe au journal du lycée. Si des relations entre femmes documentées et utiles pour comprendre les œuvres sont réduites à de simples amitiés, leur place dans l’histoire et la culture est effacée. Jade pourrait manquer de repères, sans qu’il soit nécessaire d’attribuer une identité contemporaine à chaque figure historique."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "Les identités non binaires et les orientations plurielles restent absentes du récit. Iel ne voit pas comment des personnes minoritaires ont existé et créé avant aujourd’hui."
+          "explanation": "Sam aime la musique et l’illustration. L’effacement des parcours LGBT+ pertinents peut appauvrir les repères culturels dont Sam dispose. Le récit ne précise pas si des personnes ayant des expériences proches de la non-binarité ou de la pansexualité sont étudiées. Les relations et les parcours documentés doivent être distingués des étiquettes identitaires."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "L’effacement ne concerne pas directement son identité ou son orientation. Il reçoit une histoire incomplète, mais sans subir le même manque de représentation personnelle."
+          "explanation": "Arthur découvre lui aussi une histoire incomplète lorsque des relations ou des parcours pertinents sont effacés. La simulation ne retient pas d’obstacle supplémentaire lié à la représentation de sa propre orientation dans cette scène. Il peut contribuer à questionner les sources."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "La carte porte sur les parcours des personnalités étudiées et non sur les configurations familiales. Son profil ne permet pas de retenir ici un obstacle direct."
+          "explanation": "Sofia vit avec ses deux mères. La scène ne porte pas directement sur les configurations familiales, mais sur les parcours des personnalités étudiées. Le modèle ne retient pas d’effet spécifique pour elle ; ces omissions peuvent néanmoins appauvrir sa compréhension de l’histoire."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "Les relations entre hommes sont présentées comme de simples amitiés. Il peut avoir le sentiment que les hommes gays n’ont jamais eu de place dans la culture étudiée."
+          "explanation": "Mehdi fréquente un garçon. Si des relations entre hommes documentées et utiles à la compréhension des œuvres sont présentées comme de simples amitiés, une partie de l’histoire devient invisible. Il pourrait manquer de repères sur ces relations et leurs contributions culturelles, sans que l’on puisse attribuer automatiquement une orientation aux personnes historiques."
         },
         "P07": {
           "decision": "stay",
@@ -380,7 +380,7 @@
         },
         "P09": {
           "decision": "stay",
-          "explanation": "Les relations ou attirances bisexuelles sont souvent simplifiées en homosexualité ou hétérosexualité selon le partenaire. Son orientation disparaît du récit historique."
+          "explanation": "Inès se définit comme bisexuelle. Quand des relations pertinentes sont omises, une partie de la diversité des parcours disparaît. Le récit invite à distinguer les relations documentées, les attirances et les mots choisis par une personne pour se définir : le genre d’un seul partenaire ne suffit pas à déterminer son orientation."
         }
       }
     },
@@ -411,27 +411,27 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "stay",
-          "explanation": "Les rares personnages auxquels il pourrait s’identifier sont condamnés à la souffrance ou à la disparition. Cela réduit les futurs qu’il peut imaginer pour lui-même."
+          "explanation": "Noé bénéficie du soutien de sa famille. Or les rares personnages LGBT+ du corpus sont principalement associés à des trajectoires difficiles. Ce cadrage peut réduire la diversité des avenirs représentés, sans déterminer la manière dont Noé envisage le sien. La présence de personnages trans n’est pas précisée."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Les relations entre femmes ne conduisent qu’au rejet ou à une fin tragique. Elle ne voit jamais une relation lesbienne simplement vécue et poursuivie."
+          "explanation": "Jade est en couple avec une fille. Les rares personnages LGBT+ du corpus sont principalement associés à la souffrance. Si des relations entre femmes y figurent, Jade pourrait manquer d’exemples qui montrent aussi leur vie ordinaire. Le récit ne précise pas les orientations des personnages étudiés."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "Les personnages sortant des normes de genre ou d’orientation sont systématiquement punis par le récit. Iel ne trouve aucun modèle d’existence durable et ordinaire."
+          "explanation": "Les amis de Sam respectent son identité non binaire. Le corpus associe principalement les personnages LGBT+ à des trajectoires difficiles. Sam pourrait manquer d’exemples qui contrastent avec ces récits de souffrance ; aucun personnage non binaire ou pansexuel n’est précisément mentionné."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Il peut être marqué par ces récits, mais sa propre identité n’est pas enfermée dans des trajectoires uniquement tragiques. Aucun obstacle personnel équivalent n’est retenu."
+          "explanation": "Arthur peut lui aussi être touché par les histoires difficiles ou confronté à des remarques homophobes en raison de ses goûts. La simulation ne retient pas ici d’obstacle supplémentaire lié à la représentation de sa propre orientation. Diversifier les récits permettrait à tous de découvrir d’autres trajectoires."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "La carte porte sur les personnages LGBT+ eux-mêmes, sans mentionner ici leurs enfants ou leurs familles. Elle avance dans cette matrice précise."
+          "explanation": "Sofia partage une vie familiale avec ses deux mères. Le récit ne précise pas si les personnages LGBT+ des œuvres ont des enfants ou une famille. La simulation ne retient pas d’obstacle familial spécifique dans cette scène, même si ces représentations peuvent influencer l’image que les élèves se font des personnes LGBT+."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "Les personnages gays sont associés à la solitude, à la maladie ou à la mort. Cela peut renforcer l’idée qu’une relation entre garçons ne mène pas à une vie heureuse."
+          "explanation": "Mehdi fréquente un garçon et bénéficie du soutien de ses proches. Des récits où les personnages LGBT+ sont principalement associés à la souffrance peuvent laisser au second plan les relations heureuses et les solidarités. Varier les œuvres permet de montrer aussi ces possibilités, sans nier les violences."
         },
         "P07": {
           "decision": "stay",
@@ -443,7 +443,7 @@
         },
         "P09": {
           "decision": "stay",
-          "explanation": "Les personnages bisexuels sont fréquemment punis, instables ou sacrifiés par le récit. L’absence d’autres trajectoires limite sa possibilité de se reconnaître."
+          "explanation": "Inès se définit comme bisexuelle. Les récits du corpus associent principalement les personnages LGBT+ à des trajectoires difficiles. Ce cadrage pourrait limiter la diversité des exemples auxquels elle peut se référer. Le récit ne précise pas quels personnages sont bisexuels ni les stéréotypes particuliers qui leur sont associés."
         }
       }
     },

@@ -54,6 +54,13 @@ for(const key of ["V09/P01", "V09/P02", "V09/P03", "V09/P04", "V09/P05", "V09/P0
  const other=Object.keys(scene.feedbacksByCharacter).find(id=>id!==cid);
  cases.push(["discovery",sid,cid,other,cases.length%2===0?390:1440]);
 }
+// Lot de rapprochement I02 à I07, hors arbitrages.
+for(const key of ["I02/P01", "I02/P02", "I02/P03", "I02/P04", "I02/P05", "I02/P06", "I02/P07", "I02/P09", "I03/P01", "I03/P02", "I03/P03", "I03/P04", "I03/P05", "I03/P06", "I03/P09", "I04/P01", "I04/P02", "I04/P03", "I04/P04", "I04/P05", "I04/P06", "I04/P07", "I04/P09", "I05/P01", "I05/P02", "I05/P03", "I05/P04", "I05/P05", "I05/P06", "I05/P07", "I05/P08", "I05/P09", "I06/P01", "I06/P02", "I06/P03", "I06/P04", "I06/P05", "I06/P06", "I06/P09", "I07/P01", "I07/P02", "I07/P03", "I07/P04", "I07/P05", "I07/P06", "I07/P09"]){
+ const [sid,cid]=key.split("/");
+ const scene=scenes[sid];
+ const other=Object.keys(scene.feedbacksByCharacter).find(id=>id!==cid);
+ cases.push(["invisible-effects",sid,cid,other,cases.length%2===0?390:1440]);
+}
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
  const start=Number(process.env.FEEDBACK_CASE_START || 0);

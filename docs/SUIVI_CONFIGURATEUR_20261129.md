@@ -158,3 +158,8 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - 43 propositions V09/V10/V11/V14/V16 intégrées, dont 25 adaptations. Distinction intervention protectrice / effet éventuel, confidentialité / circulation, stéréotype / autodétermination. V16/P07 et P08 bloquées par A08.
 - 533 décisions, 61 scènes, règles inchangées ; 440 parties runtime, parité UI/moteur, navigation, Éléa, contrats UI, build, 43 essais Chromium ciblés réussis ; trois captures examinées. 140 cas passés sur les trois versions successives, pas de réexécution intégrale sur le dernier commit.
 - 78/261 candidats V/I intégrés ; 183 restants (110 à relire, 17 à adapter, 56 bloqués). Priorité effets invisibles. Quiz publics supprimés, aucune réintroduction. Registres centraux 32–35. Aucune publication ou validation externe.
+
+## Consolidation — quatrième lot texte seul, 5 décembre
+- 46 propositions I02–I07 intégrées, dont 39 adaptées. Huit cas A10 restent bloqués. Distinction statistiques et identification, neutralité et respect, diversité corporelle et identité, relations documentées et autodétermination, corpus principalement associé à la souffrance. Aucun changement de scénario, aucune décision modifiée.
+- 533 décisions et 61 scènes inchangées ; 440 parties runtime, build, parité UI/moteur, navigation, Éléa, contrats UI et 46 essais Chromium ciblés réussis ; trois captures examinées. 186 cas passés sur quatre versions successives, non rejoués intégralement sur le dernier commit.
+- 124/261 candidats V/I intégrés ; 137 restants (72 à relire, 9 à adapter, 56 bloqués). Priorité I08–I16, puis examen V03/V15. Registres centraux 36–39. Aucun quiz, aucune publication ni validation externe.
