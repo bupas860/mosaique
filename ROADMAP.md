@@ -45,6 +45,8 @@ Chantier prioritaire de la prochaine version. La ressource est un support de sé
 
 **05/12/2026 — lot 8, fiches Situations :** 61 fiches rapprochées des récits, 56 fragments corrigés dans 40 fiches. Sources 139/140 versionnées ; génération contrôlée contre les banques actives. 122 essais Chromium réussis, 61 récits et 533 décisions inchangés. Suite : biographies, arbitrages et recette générale.
 
+**05/12/2026 — lot 9, personnages :** 17 biographies et cinq présentations courtes harmonisées (33 fragments), deux rétroactions rapprochées des besoins documentés. 17 identifiants, 221 rubriques et 533 décisions inchangés. 34 essais des biographies, 442 rubriques vérifiées, deux essais de rétroactions et 440 parties runtime réussis. Registres 57–62. Suite : arbitrages et recette générale.
+
 - [ ] Recentrer la page d’accueil sur les personnels éducatifs, distinguer préparation, exploration et accès à la simulation ; expliciter les usages scolaires accompagnés.
 - [ ] Finaliser, rendre accessible depuis l’application et expérimenter le [guide pédagogique](docs/GUIDE_PEDAGOGIQUE.md) (première version de travail rédigée).
 - [ ] Mettre en évidence la comparaison d’une même situation entre personnages et vérifier les explications de leurs parcours dans une séance configurée.

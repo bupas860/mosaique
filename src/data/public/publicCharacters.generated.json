@@ -20,7 +20,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Noé a 15 ans et est en Seconde. C’est un garçon trans et hétérosexuel."
+                  "text": "Noé a 15 ans et est en Seconde. Il se définit comme un garçon trans et comme hétérosexuel."
                 }
               ]
             },
@@ -390,7 +390,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Dans les groupes de garçons, il peut également ressentir une pression à ne pas paraître trop sensible ou insuffisamment viril. Les plaisanteries homophobes l’affectent même s’il est hétérosexuel, car elles servent souvent à surveiller la manière d’être un garçon."
+                  "text": "Dans les groupes de garçons, il peut également ressentir une pression à ne pas paraître trop sensible ou insuffisamment viril. Les plaisanteries homophobes l’affectent même s’il se définit comme hétérosexuel, car elles peuvent servir à surveiller la manière d’être un garçon."
                 }
               ]
             }
@@ -541,7 +541,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Jade a 16 ans et est en Première. C’est une fille cisgenre et lesbienne."
+                  "text": "Jade a 16 ans et est en Première. Elle se définit comme une fille cisgenre et comme lesbienne."
                 }
               ]
             },
@@ -1040,7 +1040,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Quelques élèves savent que Jade est lesbienne et en couple. La majorité de la classe, sa famille et les professionnels du lycée ne sont pas informés."
+                  "text": "Quelques élèves savent que Jade se définit comme lesbienne et qu’elle est en couple. La majorité de la classe, sa famille et les professionnels du lycée ne sont pas informés."
                 }
               ]
             },
@@ -1075,7 +1075,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Sam a 17 ans et est en Terminale. Sam est une personne non binaire et se définit comme pansexuel·le. Iel utilise le pronom « iel »."
+                  "text": "Sam a 17 ans et est en Terminale. Iel se définit comme une personne non binaire et comme pansexuel·le. Iel utilise le pronom « iel »."
                 }
               ]
             },
@@ -1581,7 +1581,7 @@
       "schoolLevel": "Première",
       "gallery": "general",
       "galleryLabel": "Galerie générale",
-      "shortDescription": "Arthur pratique le théâtre et la danse contemporaine. Il porte parfois du vernis et ne correspond pas toujours à l’image virile attendue par certains garçons de son âge.\n\nIl n’est pas LGBT et les principales procédures scolaires correspondent à sa situation. Il peut néanmoins être visé par des remarques homophobes ou des attentes de genre en raison de son apparence et de ses activités.",
+      "shortDescription": "Arthur pratique le théâtre et la danse contemporaine. Il porte parfois du vernis et ne correspond pas toujours à l’image virile attendue par certains garçons de son âge.\n\nIl se définit comme cisgenre et hétérosexuel ; les principales procédures scolaires correspondent à sa situation. Il peut néanmoins être visé par des remarques homophobes ou des attentes de genre en raison de son apparence et de ses activités.",
       "portraitId": "P04",
       "portraitAlt": "Adolescent de forte carrure, aux cheveux châtain clair ébouriffés, souriant en levant une main comme au milieu d’une discussion. Il porte un cardigan bordeaux, un pantalon sombre, un sac en toile et du vernis foncé visible sur plusieurs ongles.",
       "sections": [
@@ -1593,7 +1593,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Arthur a 16 ans et est en Première. C’est un garçon cisgenre et hétérosexuel."
+                  "text": "Arthur a 16 ans et est en Première. Il se définit comme un garçon cisgenre et comme hétérosexuel."
                 }
               ]
             },
@@ -1609,7 +1609,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Arthur n’est pas LGBT et la plupart des procédures scolaires correspondent à sa situation. Il peut néanmoins être visé par des remarques homophobes, des suppositions sur son orientation ou des injonctions à modifier son apparence."
+                  "text": "Arthur se définit comme cisgenre et hétérosexuel ; la plupart des procédures scolaires correspondent à sa situation. Il peut néanmoins être visé par des remarques homophobes, des suppositions sur son orientation ou des injonctions à modifier son apparence."
                 }
               ]
             }
@@ -1789,7 +1789,7 @@
                 },
                 {
                   "group": "Amis proches",
-                  "currentSituation": "Savent qu’Arthur est hétérosexuel et ne considèrent pas le vernis comme une information à expliquer."
+                  "currentSituation": "Savent qu’Arthur se définit comme hétérosexuel et ne considèrent pas le vernis comme une information à expliquer."
                 },
                 {
                   "group": "Classe",
@@ -2112,7 +2112,7 @@
       "schoolLevel": "Seconde",
       "gallery": "general",
       "galleryLabel": "Galerie générale",
-      "shortDescription": "Sofia vit avec ses deux mères. Pour elle, sa famille est parfaitement ordinaire. Elle remarque cependant que les formulaires, les exercices et les exemples scolaires parlent presque toujours d’un père et d’une mère.\n\nElle n’est pas LGBT, mais elle peut être directement touchée par des propos homophobes ou par des débats qui remettent en cause la légitimité de sa famille.",
+      "shortDescription": "Sofia vit avec ses deux mères. Pour elle, sa famille est parfaitement ordinaire. Elle remarque cependant que les formulaires, les exercices et les exemples scolaires parlent presque toujours d’un père et d’une mère.\n\nElle se définit comme cisgenre et hétérosexuelle, mais elle peut être directement touchée par des propos homophobes ou par des débats qui remettent en cause la légitimité de sa famille.",
       "portraitId": "P05",
       "portraitAlt": "Adolescente à la silhouette ronde, au carré bouclé auburn orné de deux barrettes colorées. Elle sourit franchement, porte un pull lavande à petit motif floral, un jean, un sac à dos et un bracelet de perles, dans la cour du lycée.",
       "sections": [
@@ -2124,7 +2124,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Sofia a 15 ans et est en Seconde. C’est une fille cisgenre et hétérosexuelle."
+                  "text": "Sofia a 15 ans et est en Seconde. Elle se définit comme une fille cisgenre et comme hétérosexuelle."
                 }
               ]
             },
@@ -2140,7 +2140,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Sofia n’est pas LGBT. Elle peut néanmoins être directement atteinte lorsque les relations entre personnes du même genre sont ridiculisées ou lorsque la légitimité des familles homoparentales est remise en cause."
+                  "text": "Sofia peut être directement atteinte lorsque les relations entre personnes du même genre sont ridiculisées ou lorsque la légitimité des familles homoparentales est remise en cause."
                 }
               ]
             }
@@ -2660,7 +2660,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Mehdi a 17 ans et est en Terminale. C’est un garçon cisgenre et gay."
+                  "text": "Mehdi a 17 ans et est en Terminale. Il se définit comme un garçon cisgenre et comme gay."
                 }
               ]
             },
@@ -3188,7 +3188,7 @@
       "schoolLevel": "Première",
       "gallery": "general",
       "galleryLabel": "Galerie générale",
-      "shortDescription": "Camille accorde une grande importance à ses amitiés et ne souhaite pas former de couple. Elle ne ressent ni attirance romantique ni attirance sexuelle.\n\nSes amis proches acceptent sa situation. D’autres personnes considèrent qu’elle est trop jeune pour le savoir, qu’elle a peur des relations ou qu’elle changera lorsqu’elle rencontrera « la bonne personne ».",
+      "shortDescription": "Camille accorde une grande importance à ses amitiés et ne souhaite pas former de couple. Elle se définit comme aromantique et asexuelle : elle ne ressent ni attirance romantique ni attirance sexuelle.\n\nTrois amis proches connaissent son aromantisme et son asexualité et la soutiennent. Sa famille n’est pas informée et imagine qu’elle rencontrera un jour « la bonne personne ». Camille choisit à qui en parler.",
       "portraitId": "P07",
       "portraitAlt": "Grande adolescente noire à la silhouette longiligne, avec de longues tresses relevées en chignon et des lunettes rondes. Elle sourit doucement, porte un pull ample rayé et un jean, serre un livre violet contre elle et garde un sac à dos à l’épaule.",
       "sections": [
@@ -3200,7 +3200,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Camille a 16 ans et est en Première. C’est une fille cisgenre, aromantique et asexuelle."
+                  "text": "Camille a 16 ans et est en Première. Elle se définit comme une fille cisgenre, aromantique et asexuelle."
                 }
               ]
             },
@@ -3728,7 +3728,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Lou a 16 ans et est en Première. C’est une fille cisgenre qui présente une variation intersexe."
+                  "text": "Lou a 16 ans et est en Première. Elle se définit comme une fille cisgenre et présente une variation intersexe."
                 }
               ]
             },
@@ -4260,7 +4260,7 @@
       "schoolLevel": "Terminale",
       "gallery": "general",
       "galleryLabel": "Galerie générale",
-      "shortDescription": "Inès est actuellement en couple avec un garçon. La plupart des personnes la considèrent donc comme hétérosexuelle. Seule une amie proche connaît sa bisexualité.\n\nInès constate que son orientation est souvent effacée selon la personne avec laquelle elle est en couple, ou présentée comme une hésitation avant de « choisir ».",
+      "shortDescription": "Inès est actuellement en couple avec un garçon. La plupart des personnes supposent qu’elle est hétérosexuelle. Seule une amie proche connaît sa bisexualité.\n\nInès constate que son orientation est souvent effacée selon la personne avec laquelle elle est en couple, ou présentée comme une hésitation avant de « choisir ».",
       "portraitId": "P09",
       "portraitAlt": "Grande adolescente à la silhouette généreuse, aux longs cheveux noirs lisses avec frange droite et petites créoles. Elle regarde de côté avec assurance, porte une veste structurée bleu-vert sur un tee-shirt graphique, un pantalon cargo sombre, un sac à dos et tient un téléphone.",
       "sections": [
@@ -4272,7 +4272,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Inès a 17 ans et est en Terminale. C’est une fille cisgenre et bisexuelle."
+                  "text": "Inès a 17 ans et est en Terminale. Elle se définit comme une fille cisgenre et comme bisexuelle."
                 }
               ]
             },
@@ -4808,7 +4808,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Alex a 16 ans et est en Première. C’est une fille trans qui se déplace avec un fauteuil roulant manuel."
+                  "text": "Alex a 16 ans et est en Première. Elle se définit comme une fille trans et se déplace avec un fauteuil roulant manuel."
                 }
               ]
             },
@@ -5398,7 +5398,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Maya a 17 ans et est en Terminale. C’est une fille cisgenre et lesbienne qui utilise un fauteuil roulant manuel."
+                  "text": "Maya a 17 ans et est en Terminale. Elle se définit comme une fille cisgenre et comme lesbienne. Elle utilise un fauteuil roulant manuel."
                 }
               ]
             },
@@ -5955,7 +5955,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Yanis a 17 ans et est en Terminale. C’est un garçon cisgenre et gay, issu d’une famille franco-marocaine."
+                  "text": "Yanis a 17 ans et est en Terminale. Il se définit comme un garçon cisgenre et comme gay. Il est issu d’une famille franco-marocaine."
                 }
               ]
             },
@@ -6488,7 +6488,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Charlie a 16 ans et est en Première. Charlie est une personne non binaire et autiste et utilise le pronom « iel »."
+                  "text": "Charlie a 16 ans et est en Première. Iel se définit comme une personne non binaire, utilise le pronom « iel » et est autiste."
                 }
               ]
             },
@@ -7029,7 +7029,7 @@
       "schoolLevel": "Première",
       "gallery": "intersectional",
       "galleryLabel": "Galerie Intersectionnalités",
-      "shortDescription": "16 ans, Première — fille noire — lesbienne — expression de genre masculine. Elle est en couple avec une fille de son lycée. Elle participe facilement en classe et répond fermement aux remarques injustes.",
+      "shortDescription": "16 ans, Première — fille noire — lesbienne — expression de genre perçue comme masculine. Elle est en couple avec une fille de son lycée. Elle participe facilement en classe et répond fermement aux remarques injustes.",
       "portraitId": "XP05",
       "portraitAlt": "Adolescente noire à la carrure athlétique, aux cheveux crépus très courts, debout les bras croisés avec une expression calme et assurée. Elle porte une veste en jean sur un tee-shirt clair, un pantalon cargo kaki, une montre, une fine chaîne et un sac noir en bandoulière.",
       "sections": [
@@ -7041,7 +7041,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Jade a 16 ans et est en Première. C’est une fille noire et lesbienne dont l’expression de genre est perçue comme masculine."
+                  "text": "Jade a 16 ans et est en Première. Jade est une fille noire qui se définit comme lesbienne. Son expression de genre est perçue comme masculine."
                 }
               ]
             },
@@ -7586,7 +7586,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Sofia a 15 ans et est en Seconde. C’est une fille cisgenre qui vit avec ses deux mères, dont l’une est noire et l’autre blanche."
+                  "text": "Sofia a 15 ans et est en Seconde. Elle se définit comme une fille cisgenre. Elle vit avec ses deux mères, dont l’une est noire et l’autre blanche."
                 }
               ]
             },
@@ -7602,7 +7602,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "L’orientation de Sofia n’est pas définie. Elle n’est engagée dans aucune relation amoureuse."
+                  "text": "La fiche ne précise pas les mots que Sofia utilise pour parler de son orientation. Elle n’est engagée dans aucune relation amoureuse."
                 }
               ]
             }
@@ -8106,7 +8106,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Lou a 16 ans et est en Première. C’est une fille cisgenre et intersexe."
+                  "text": "Lou a 16 ans et est en Première. Elle se définit comme une fille cisgenre et présente une variation intersexe."
                 }
               ]
             },
@@ -8122,7 +8122,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Lou souhaite rester maître des informations médicales qui la concernent. Elle se définit clairement comme une fille et ne veut pas que son corps devienne un cas d’étude."
+                  "text": "Lou souhaite garder la maîtrise des informations médicales qui la concernent. Elle se définit clairement comme une fille et ne veut pas que son corps devienne un cas d’étude."
                 }
               ]
             }
@@ -8160,7 +8160,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Son orientation n’est pas définie. Lou n’est engagée dans aucune relation amoureuse."
+                  "text": "La fiche ne précise pas les mots que Lou utilise pour parler de son orientation. Lou n’est engagée dans aucune relation amoureuse."
                 }
               ]
             }
@@ -8650,7 +8650,7 @@
               "type": "paragraph",
               "content": [
                 {
-                  "text": "Noé a 15 ans et est en Seconde. C’est un garçon trans qui vit en zone rurale et dépend de l’internat pour suivre sa scolarité."
+                  "text": "Noé a 15 ans et est en Seconde. Il se définit comme un garçon trans. Il vit en zone rurale et dépend de l’internat pour suivre sa scolarité."
                 }
               ]
             },

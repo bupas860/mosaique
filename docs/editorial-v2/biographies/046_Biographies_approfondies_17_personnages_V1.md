@@ -75,7 +75,7 @@ jeu.
 
 ###### 1. Identité dans le jeu
 
-Noé a 15 ans et est en Seconde. C’est un garçon trans et hétérosexuel.
+Noé a 15 ans et est en Seconde. Il se définit comme un garçon trans et comme hétérosexuel.
 
 Il aime le basket et les jeux de stratégie. Sa famille connaît son identité et
 soutient son parcours. Au lycée, le prénom Noé est généralement utilisé, mais
@@ -228,7 +228,7 @@ outils du lycée.
 
 Dans les groupes de garçons, il peut également ressentir une pression à ne pas
 paraître trop sensible ou insuffisamment viril. Les plaisanteries homophobes
-l’affectent même s’il est hétérosexuel, car elles servent souvent à surveiller
+l’affectent même s’il se définit comme hétérosexuel, car elles peuvent servir à surveiller
 la manière d’être un garçon.
 
 ###### 11. Expériences positives et ordinaires
@@ -327,7 +327,7 @@ conforme ou une relation amoureuse sans vérifier V03, N10, I12 et I13.
 
 ###### 1. Identité dans le jeu
 
-Jade a 16 ans et est en Première. C’est une fille cisgenre et lesbienne.
+Jade a 16 ans et est en Première. Elle se définit comme une fille cisgenre et comme lesbienne.
 
 Elle aime la photographie et participe au journal du lycée. Elle est en couple
 avec une fille d’une autre classe. Quelques amis connaissent son orientation et
@@ -515,7 +515,7 @@ Elle ne souhaite pas :
 
 ###### 13. Ce que le lycée sait réellement
 
-Quelques élèves savent que Jade est lesbienne et en couple. La majorité de la
+Quelques élèves savent que Jade se définit comme lesbienne et qu’elle est en couple. La majorité de la
 classe, sa famille et les professionnels du lycée ne sont pas informés.
 
 Sa participation au journal et son intérêt pour la photographie sont publics.
@@ -581,8 +581,7 @@ I12 et I13.
 
 ###### 1. Identité dans le jeu
 
-Sam a 17 ans et est en Terminale. Sam est une personne non binaire et se définit
-comme pansexuel·le. Iel utilise le pronom « iel ».
+Sam a 17 ans et est en Terminale. Iel se définit comme une personne non binaire et comme pansexuel·le. Iel utilise le pronom « iel ».
 
 Sam aime la musique et réalise des illustrations numériques. Ses amis proches
 connaissent son identité et emploient son pronom. Sa famille connaît le prénom
@@ -829,13 +828,13 @@ nécessiterait une révision du retour correspondant.
 
 ###### 1. Identité dans le jeu
 
-Arthur a 16 ans et est en Première. C’est un garçon cisgenre et hétérosexuel.
+Arthur a 16 ans et est en Première. Il se définit comme un garçon cisgenre et comme hétérosexuel.
 
 Il pratique le théâtre et la danse contemporaine. Il porte parfois du vernis et
 ne correspond pas toujours à l’image virile attendue par certains garçons de
 son âge.
 
-Arthur n’est pas LGBT et la plupart des procédures scolaires correspondent à
+Arthur se définit comme cisgenre et hétérosexuel ; la plupart des procédures scolaires correspondent à
 sa situation. Il peut néanmoins être visé par des remarques homophobes, des
 suppositions sur son orientation ou des injonctions à modifier son apparence.
 
@@ -917,7 +916,7 @@ place de qui il est.
 |---|---|
 | Famille proche | Connaît ses activités, son goût ponctuel pour le vernis et son orientation. Aucun dévoilement particulier n’a été nécessaire. |
 | Famille élargie | Connaît surtout le théâtre. Quelques personnes font des remarques sur la danse, sans conflit familial durable. |
-| Amis proches | Savent qu’Arthur est hétérosexuel et ne considèrent pas le vernis comme une information à expliquer. |
+| Amis proches | Savent qu’Arthur se définit comme hétérosexuel et ne considèrent pas le vernis comme une information à expliquer. |
 | Classe | Ses activités sont connues. Son orientation est généralement supposée plutôt que discutée. |
 | Théâtre et danse | Espaces dans lesquels son expression est peu commentée et où il est reconnu pour son travail. |
 | Personnels du lycée | Connaissent ses activités lorsqu’elles concernent un projet scolaire. Ils n’ont besoin d’aucune information intime supplémentaire. |
@@ -1091,13 +1090,13 @@ minoritaire.
 
 ###### 1. Identité dans le jeu
 
-Sofia a 15 ans et est en Seconde. C’est une fille cisgenre et hétérosexuelle.
+Sofia a 15 ans et est en Seconde. Elle se définit comme une fille cisgenre et comme hétérosexuelle.
 
 Elle vit avec ses deux mères. Pour Sofia, cette configuration familiale est
 ordinaire : ce sont les formulaires, les exercices ou certaines conversations
 qui la transforment parfois en exception.
 
-Sofia n’est pas LGBT. Elle peut néanmoins être directement atteinte lorsque les
+Sofia peut être directement atteinte lorsque les
 relations entre personnes du même genre sont ridiculisées ou lorsque la
 légitimité des familles homoparentales est remise en cause.
 
@@ -1348,7 +1347,7 @@ personnes distinctes.
 
 ###### 1. Identité dans le jeu
 
-Mehdi a 17 ans et est en Terminale. C’est un garçon cisgenre et gay.
+Mehdi a 17 ans et est en Terminale. Il se définit comme un garçon cisgenre et comme gay.
 
 Il joue au football dans l’équipe du lycée et fréquente un garçon. Ses parents
 et ses amis les plus proches connaissent son orientation et le soutiennent. Il
@@ -1596,8 +1595,7 @@ dans l’équipe sans réexaminer V02, V05, V14, V15, N07, I10, I12 et I13.
 
 ###### 1. Identité dans le jeu
 
-Camille a 16 ans et est en Première. C’est une fille cisgenre, aromantique et
-asexuelle.
+Camille a 16 ans et est en Première. Elle se définit comme une fille cisgenre, aromantique et asexuelle.
 
 Elle ne ressent ni attirance romantique ni attirance sexuelle et ne souhaite
 pas former de couple. Ses amitiés occupent une place centrale dans sa vie.
@@ -1845,8 +1843,7 @@ deux explicitement retenues.
 
 ###### 1. Identité dans le jeu
 
-Lou a 16 ans et est en Première. C’est une fille cisgenre qui présente une
-variation intersexe.
+Lou a 16 ans et est en Première. Elle se définit comme une fille cisgenre et présente une variation intersexe.
 
 Elle se définit clairement comme une fille. Sa variation intersexe appartient à
 son histoire corporelle et médicale ; elle ne détermine ni son identité de genre
@@ -2096,7 +2093,7 @@ genre minoritaire : Lou est une fille cisgenre.
 
 ###### 1. Identité dans le jeu
 
-Inès a 17 ans et est en Terminale. C’est une fille cisgenre et bisexuelle.
+Inès a 17 ans et est en Terminale. Elle se définit comme une fille cisgenre et comme bisexuelle.
 
 Elle est actuellement en couple avec un garçon. La plupart des personnes la
 considèrent donc comme hétérosexuelle. Seule une amie proche connaît sa
@@ -2350,8 +2347,7 @@ attribuer une expression de genre non conforme sans réexaminer V03 et N10.
 
 ###### 1. Identité dans le jeu
 
-Alex a 16 ans et est en Première. C’est une fille trans qui se déplace avec un
-fauteuil roulant manuel.
+Alex a 16 ans et est en Première. Elle se définit comme une fille trans et se déplace avec un fauteuil roulant manuel.
 
 Sa famille la soutient et le prénom Alex est utilisé au lycée. La mention de
 sexe figurant dans ses données administratives n’est pas encore modifiée.
@@ -2635,8 +2631,7 @@ accessible retient seulement l’impossibilité d’assumer cette dépense.
 
 ###### 1. Identité dans le jeu
 
-Maya a 17 ans et est en Terminale. C’est une fille cisgenre et lesbienne qui
-utilise un fauteuil roulant manuel.
+Maya a 17 ans et est en Terminale. Elle se définit comme une fille cisgenre et comme lesbienne. Elle utilise un fauteuil roulant manuel.
 
 Elle est en couple avec une fille de son lycée. Leur relation est connue de
 leurs amis proches et de leurs familles, mais pas nécessairement de toutes les
@@ -2894,8 +2889,7 @@ aux transports ruraux : ces données appartiennent à d’autres profils.
 
 ###### 1. Identité dans le jeu
 
-Yanis a 17 ans et est en Terminale. C’est un garçon cisgenre et gay, issu d’une
-famille franco-marocaine.
+Yanis a 17 ans et est en Terminale. Il se définit comme un garçon cisgenre et comme gay. Il est issu d’une famille franco-marocaine.
 
 Sa famille connaît son orientation et le soutient. Sa pratique religieuse est
 importante pour lui. Yanis ne considère pas qu’il doive choisir entre son
@@ -3147,8 +3141,7 @@ doit rester importante et ne pas être réduite à un signe visuel ou culturel.
 
 ###### 1. Identité dans le jeu
 
-Charlie a 16 ans et est en Première. Charlie est une personne non binaire et
-autiste et utilise le pronom « iel ».
+Charlie a 16 ans et est en Première. Iel se définit comme une personne non binaire, utilise le pronom « iel » et est autiste.
 
 Charlie exprime clairement son identité. Son autisme ne diminue ni sa capacité à
 se connaître, ni la validité de ses mots, ni son droit de décider des
@@ -3408,8 +3401,7 @@ retours associés.
 
 ###### 1. Identité dans le jeu
 
-Jade a 16 ans et est en Première. C’est une fille noire et lesbienne dont
-l’expression de genre est perçue comme masculine.
+Jade a 16 ans et est en Première. Jade est une fille noire qui se définit comme lesbienne. Son expression de genre est perçue comme masculine.
 
 Elle est en couple avec une fille de son lycée. Jade participe facilement en
 classe et répond fermement lorsqu’une remarque sur sa tenue, sa coiffure ou sa
@@ -3656,14 +3648,13 @@ religieuse sans réexaminer les autres situations. Sa racialisation ne doit pas
 
 ###### 1. Identité dans le jeu
 
-Sofia a 15 ans et est en Seconde. C’est une fille cisgenre qui vit avec ses deux
-mères, dont l’une est noire et l’autre blanche.
+Sofia a 15 ans et est en Seconde. Elle se définit comme une fille cisgenre. Elle vit avec ses deux mères, dont l’une est noire et l’autre blanche.
 
 Les deux femmes sont ses parents et occupent une place équivalente dans sa vie.
 La fiche ne précise ni l’apparence de Sofia, ni son lien biologique avec l’une
 ou l’autre, ni le statut juridique détaillé de chaque mère.
 
-L’orientation de Sofia n’est pas définie. Elle n’est engagée dans aucune
+La fiche ne précise pas les mots que Sofia utilise pour parler de son orientation. Elle n’est engagée dans aucune
 relation amoureuse.
 
 ###### 2. Vie quotidienne et centres d’intérêt
@@ -3902,14 +3893,14 @@ confondue avec P05 Sofia.
 
 ###### 1. Identité dans le jeu
 
-Lou a 16 ans et est en Première. C’est une fille cisgenre et intersexe.
+Lou a 16 ans et est en Première. Elle se définit comme une fille cisgenre et présente une variation intersexe.
 
 Elle bénéficie d’un aménagement médical scolaire. Les informations utiles à cet
 aménagement sont limitées à des besoins fonctionnels ; sa variation intersexe et
 les détails concernant son corps n’ont pas à circuler auprès de tous les
 personnels.
 
-Lou souhaite rester maître des informations médicales qui la concernent. Elle
+Lou souhaite garder la maîtrise des informations médicales qui la concernent. Elle
 se définit clairement comme une fille et ne veut pas que son corps devienne un
 cas d’étude.
 
@@ -3928,7 +3919,7 @@ de prendre une décision. Cette prudence n’est pas un manque de capacité : el
 vient en partie de situations où des adultes ont parlé de son dossier sans lui
 expliquer qui recevrait quoi.
 
-Son orientation n’est pas définie. Lou n’est engagée dans aucune relation
+La fiche ne précise pas les mots que Lou utilise pour parler de son orientation. Lou n’est engagée dans aucune relation
 amoureuse.
 
 ###### 3. Histoire de son rapport à soi
@@ -4149,8 +4140,7 @@ aménagement scolaire particulier dans son profil.
 
 ###### 1. Identité dans le jeu
 
-Noé a 15 ans et est en Seconde. C’est un garçon trans qui vit en zone rurale et
-dépend de l’internat pour suivre sa scolarité.
+Noé a 15 ans et est en Seconde. Il se définit comme un garçon trans. Il vit en zone rurale et dépend de l’internat pour suivre sa scolarité.
 
 Son prénom administratif et la mention de sexe figurant sur ses documents ne
 sont pas encore modifiés. Le prénom Noé est utilisé dans la vie scolaire, mais

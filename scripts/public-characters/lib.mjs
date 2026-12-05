@@ -10,22 +10,15 @@ export const EXPECTED_WORD_IDS = [
   "MU-CIN", "MU-COU", "MU-OUT", "MU-TRA", "MU-NBI", "MU-INT", "MU-CONF",
 ];
 
-function documentsRoot() {
-  const candidates = [process.env.MOSAIQUE_IMPORT_DIR, path.resolve(ROOT, "../mosaique-import")].filter(Boolean);
-  const found = candidates.find((candidate) => existsSync(candidate));
-  if (!found) throw new Error("Sources éditoriales introuvables. Définir MOSAIQUE_IMPORT_DIR ou placer mosaique-import à côté du dépôt.");
-  return found;
-}
-
 function readRequired(filename) {
   if (!existsSync(filename)) throw new Error(`Source requise absente : ${filename}`);
   return readFileSync(filename, "utf8").replace(/\r\n/g, "\n");
 }
 
 export function buildPublicJourneyWords() {
-  const docs = documentsRoot();
-  const wordsPath = path.join(docs, "public-lyceen/conception/091_Mosaique_Public_lyceen_Les_mots_utiles_V2.md");
-  const registerPath = path.join(docs, "public-lyceen/conception/092_Mosaique_Public_lyceen_Registre_sources_renvois_et_tracabilite_V2.md");
+  const docs = path.join(ROOT, "docs/editorial-v2/public-reference");
+  const wordsPath = path.join(docs, "091_Mosaique_Public_lyceen_Les_mots_utiles_V2.md");
+  const registerPath = path.join(docs, "092_Mosaique_Public_lyceen_Registre_sources_renvois_et_tracabilite_V2.md");
   const wordsSource = readRequired(wordsPath);
   const registerSource = readRequired(registerPath);
   const subtitle = wordsSource.match(/sous-titrée\s*:\s*\n\n> ([^\n]+)/)?.[1]?.trim();

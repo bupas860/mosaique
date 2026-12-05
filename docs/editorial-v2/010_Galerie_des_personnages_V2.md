@@ -95,7 +95,7 @@ Son prénom administratif est également Sam : les difficultés ne viennent donc
 
 Arthur pratique le théâtre et la danse contemporaine. Il porte parfois du vernis et ne correspond pas toujours à l’image virile attendue par certains garçons de son âge.
 
-Il n’est pas LGBT et les principales procédures scolaires correspondent à sa situation. Il peut néanmoins être visé par des remarques homophobes ou des attentes de genre en raison de son apparence et de ses activités.
+Il se définit comme cisgenre et hétérosexuel ; les principales procédures scolaires correspondent à sa situation. Il peut néanmoins être visé par des remarques homophobes ou des attentes de genre en raison de son apparence et de ses activités.
 
 ### Points importants pour le jeu
 
@@ -118,7 +118,7 @@ Il n’est pas LGBT et les principales procédures scolaires correspondent à sa
 
 Sofia vit avec ses deux mères. Pour elle, sa famille est parfaitement ordinaire. Elle remarque cependant que les formulaires, les exercices et les exemples scolaires parlent presque toujours d’un père et d’une mère.
 
-Elle n’est pas LGBT, mais elle peut être directement touchée par des propos homophobes ou par des débats qui remettent en cause la légitimité de sa famille.
+Elle se définit comme cisgenre et hétérosexuelle, mais elle peut être directement touchée par des propos homophobes ou par des débats qui remettent en cause la légitimité de sa famille.
 
 ### Points importants pour le jeu
 
@@ -165,9 +165,9 @@ Il ne souhaite pas cacher toute sa vie affective, mais il évalue les contextes 
 
 ### Présentation
 
-Camille accorde une grande importance à ses amitiés et ne souhaite pas former de couple. Elle ne ressent ni attirance romantique ni attirance sexuelle.
+Camille accorde une grande importance à ses amitiés et ne souhaite pas former de couple. Elle se définit comme aromantique et asexuelle : elle ne ressent ni attirance romantique ni attirance sexuelle.
 
-Ses amis proches acceptent sa situation. D’autres personnes considèrent qu’elle est trop jeune pour le savoir, qu’elle a peur des relations ou qu’elle changera lorsqu’elle rencontrera « la bonne personne ».
+Trois amis proches connaissent son aromantisme et son asexualité et la soutiennent. Sa famille n’est pas informée et imagine qu’elle rencontrera un jour « la bonne personne ». Camille choisit à qui en parler.
 
 ### Points importants pour le jeu
 
@@ -213,7 +213,7 @@ Lou ne souhaite pas qu’on transforme cette information en interrogation publiq
 
 ### Présentation
 
-Inès est actuellement en couple avec un garçon. La plupart des personnes la considèrent donc comme hétérosexuelle. Seule une amie proche connaît sa bisexualité.
+Inès est actuellement en couple avec un garçon. La plupart des personnes supposent qu’elle est hétérosexuelle. Seule une amie proche connaît sa bisexualité.
 
 Inès constate que son orientation est souvent effacée selon la personne avec laquelle elle est en couple, ou présentée comme une hésitation avant de « choisir ».
 

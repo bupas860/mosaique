@@ -14,7 +14,7 @@ export const publicCharacterTagsV2 = {
   XP02: ["fille cisgenre", "lesbienne", "utilise un fauteuil roulant"],
   XP03: ["garçon cisgenre", "gay", "famille franco-marocaine"],
   XP04: ["personne non binaire", "autiste", "Charlie utilise le pronom « iel » et exprime clairement son identité"],
-  XP05: ["fille noire", "lesbienne", "expression de genre masculine"],
+  XP05: ["fille noire", "lesbienne", "expression de genre perçue comme masculine"],
   XP06: ["fille cisgenre", "vit avec ses deux mères, dont l’une est noire et l’autre blanche"],
   XP07: ["fille cisgenre", "intersexe", "Elle bénéficie d’un aménagement médical et souhaite limiter la circulation des informations sur son corps"],
   XP08: ["garçon trans", "vit en zone rurale et dépend de l’internat", "Son prénom administratif et la mention de sexe sur ses documents administratifs ne sont pas encore modifiés"],

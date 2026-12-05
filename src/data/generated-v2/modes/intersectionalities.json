@@ -39,7 +39,7 @@
         },
         "XP03": {
           "decision": "advance",
-          "explanation": "Yanis avance. Il n’a pas besoin de la chambre accessible et ses documents ne créent pas de conflit de répartition. Cette situation ne lui impose donc pas d’effort particulier."
+          "explanation": "Yanis n’a pas de besoin particulier d’accessibilité décrit dans sa biographie. La scène de la chambre accessible ne fait pas apparaître pour lui le croisement entre besoin d’accès physique et classement administratif inadapté. Cela ne signifie pas que le séjour lui serait accessible sans aucune autre difficulté."
         },
         "XP04": {
           "decision": "advance",
@@ -670,7 +670,7 @@
         },
         "XP04": {
           "decision": "stay",
-          "explanation": "Le bruit et la lumière intense peuvent rendre la participation difficile pour Charlie. Sa fiche mentionne l’autisme, mais les besoins sensoriels varient d’une personne à l’autre : la décision repose ici sur une hypothèse de simulation à discuter avec le groupe."
+          "explanation": "Charlie souhaite participer aux ressources LGBT+ et sa biographie décrit une sensibilité au bruit et à la lumière intense. Les conditions de cette réunion pourraient limiter sa participation. Adapter l’environnement sensoriel ou proposer une autre modalité d’accès pourrait aider. Ces besoins sont propres à Charlie ; ils ne sont pas déduits automatiquement de son autisme."
         },
         "XP05": {
           "decision": "advance",

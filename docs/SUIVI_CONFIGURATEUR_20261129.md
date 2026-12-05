@@ -181,3 +181,8 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 ## Consolidation — lot 8, fiches Situations, 5 décembre
 - 61 fiches contrôlées, 56 fragments corrigés dans 40 fiches et 21 conservées au premier passage. Récit, rôle, illustrations, textes alternatifs, mots associés et renvois préservés. Sources 139/140 versionnées, générateur fondé sur les banques actives. Registres centraux 53–56.
 - Reproductibilité, navigation, Éléa, runtime 440 parties, parité UI/moteur, build et 122 essais Chromium (61 fiches à deux largeurs) réussis. Trois captures examinées. 533 décisions inchangées, 57 candidats réservés. Aucun quiz ni publication, aucune validation scientifique externe. Suite : biographies, arbitrages, recette et dossier DGESCO.
+
+## Consolidation — lot 9, personnages, 5 décembre
+- 17 biographies harmonisées (33 fragments, cinq présentations courtes modifiées), deux rétroactions X01/XP03 et X12/XP04 corrigées sur la base de 046. Aucun changement de récit, décision, portrait, identifiant, attribut opératoire ou volet formateur. 226 rétroactions modifiées au cumul, 57 candidats V/I réservés inchangés.
+- Génération Personnages et Mots et parcours, contrôles publics, navigation, Éléa, 440 parties runtime, parité UI/moteur, build, 34 essais biographiques à deux largeurs et 442 rubriques, deux essais rétroactions réussis. Trois captures examinées ; lien d’évitement en superposition sur une capture longue à vérifier.
+- Registres 57–62. Contrôle ciblé, non nouvelle relecture exhaustive des biographies. N03/P07 et V15/P07 restent à arbitrer. Aucun quiz ni publication, aucune validation scientifique externe.
