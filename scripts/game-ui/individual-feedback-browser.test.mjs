@@ -100,6 +100,11 @@ for(const cid of Object.keys(scenes.V04.feedbacksByCharacter)){
  assert.equal(scenes.V04.feedbacksByCharacter[cid].decision,cid==="P01"?"stay":"advance");
  cases.push(["discovery","V04",cid,cid==="P01"?"P03":"P01",cases.length%2===0?390:1440]);
 }
+// A07 : scène de climat, orientation et attirance individuelle distinguées.
+for(const cid of Object.keys(scenes.V08.feedbacksByCharacter)){
+ assert.equal(scenes.V08.feedbacksByCharacter[cid].decision,["P02","P03","P06","P09"].includes(cid)?"stay":"advance");
+ cases.push(["discovery","V08",cid,cid==="P02"?"P01":"P02",cases.length%2===0?390:1440]);
+}
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
  const start=Number(process.env.FEEDBACK_CASE_START || 0);

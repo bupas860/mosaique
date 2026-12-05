@@ -113,7 +113,7 @@ Contrôles finaux avant validation du tirage :
 | V05 | Le cyberharcèlement | Scène directe | Numérique, outing et rumeurs | Outing numérique, atteinte à la vie privée et amplification par le cyberharcèlement. |
 | V06 | Tu rencontreras la bonne personne | Scène de climat | Aromantisme et asexualité | Négation de l’aromantisme et de l’asexualité, présentés comme une immaturité, une peur ou une phase. |
 | V07 | Tu dois choisir | Scène de climat | Bisexualité et orientations plurisexuelles | Effacement de la bisexualité et des orientations plurisexuelles, interprétées comme une hésitation ou un refus de s’assumer. |
-| V08 | Tu ne vas pas tomber amoureux de moi ? | Scène de climat | Présomption d’attirance | Présomption d’attirance pour toutes les personnes du genre concerné et mise à distance de la personne LGBT. |
+| V08 | Tu ne vas pas tomber amoureux de moi ? | Scène de climat | Présomption d’attirance | Acceptation conditionnelle et présomption erronée d’une attirance individuelle à partir d’une orientation non hétérosexuelle. |
 | V09 | Le recadrage immédiat | Scène protectrice fixe | Protection adulte | Intervention protectrice d’un adulte : recadrage clair, absence de mise en débat et prise de contact discrète. |
 | V10 | Le soutien d’un camarade | Scène protectrice fixe | Protection par les pairs | Intervention protectrice d’un pair : interruption de la rumeur, respect de la vie privée et absence de mise en spectacle. |
 | V11 | Le badge arc-en-ciel | Scène directe | Visibilité et discrétion | Injonction à la discrétion et assimilation de toute visibilité ou solidarité LGBT à du militantisme excessif. |
@@ -431,7 +431,7 @@ Au cours d’une discussion, une élève explique qu’elle est bisexuelle. Une 
 
 #### Texte affiché au joueur
 
-Après qu’un élève a parlé de son orientation, un camarade lui répond : « Cela ne me dérange pas, mais tu ne vas pas tomber amoureux de moi au moins ? »
+[Prénom] assiste à une conversation entre deux élèves. L’un vient de parler de son orientation non hétérosexuelle. L’autre lui répond : « Ça ne me dérange pas, mais tu ne vas pas tomber amoureux de moi, au moins ? »
 
 **Question : Dans cette situation, que se passe-t-il pour [Prénom] ?**
 
@@ -439,7 +439,7 @@ Après qu’un élève a parlé de son orientation, un camarade lui répond : «
 
 #### Référence pédagogique
 
-**Mécanisme :** Présomption d’attirance pour toutes les personnes du genre concerné et mise à distance de la personne LGBT.
+**Mécanisme :** Acceptation conditionnelle et présomption erronée d’une attirance individuelle à partir d’une orientation non hétérosexuelle.
 
 **Point de vigilance :** Le retour doit montrer que l’acceptation annoncée reste conditionnelle : la personne est acceptée tant qu’elle rassure les autres sur l’absence de désir.
 
@@ -447,15 +447,15 @@ Après qu’un élève a parlé de son orientation, un camarade lui répond : «
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | avance | Noé est hétérosexuel. La remarque ne le place pas, dans son profil, sous une présomption d’attirance envers les garçons. |
-| P02 — Jade | reste | Jade peut être soupçonnée d’être attirée par toutes les filles. Cette réaction transforme son orientation en menace et peut compliquer ses relations amicales. |
-| P03 — Sam | reste | La pansexualité de Sam peut être interprétée à tort comme une attirance pour tout le monde. Iel peut être sommé·e de rassurer chaque personne de son entourage. |
-| P04 — Arthur | avance | Arthur est hétérosexuel. Cette présomption particulière ne s’applique pas à son profil. |
-| P05 — Sofia | avance | La situation ne concerne pas l’orientation de Sofia ni la structure de sa famille. Elle avance. |
-| P06 — Mehdi | reste | Mehdi est directement exposé au cliché selon lequel un garçon gay serait attiré par tous les garçons. Cette mise à distance peut fragiliser ses amitiés et sa place dans l’équipe. |
-| P07 — Camille | avance | Camille ne ressent pas d’attirance sexuelle ou romantique. La présomption d’une attirance généralisée ne correspond pas à son expérience. |
-| P08 — Lou | avance | L’intersexuation de Lou ne dit rien de son orientation. La remarque ne la concerne pas spécifiquement. |
-| P09 — Inès | reste | La bisexualité d’Inès peut être interprétée comme une attirance potentielle pour tout le monde. Elle peut devoir rassurer aussi bien ses amies que ses amis. |
+| P01 — Noé | avance | Noé se définit comme hétérosexuel. Il observe une acceptation conditionnelle liée à une orientation non hétérosexuelle. Son identité de garçon trans ne permet pas de lui attribuer cette orientation. Aucun obstacle supplémentaire lié à ce stéréotype précis n’est retenu pour lui. |
+| P02 — Jade | reste | Jade se définit comme lesbienne. Entendre cette réaction peut lui rappeler le stéréotype selon lequel une fille lesbienne serait attirée par toutes les filles. Ce climat peut rendre plus difficile le fait de parler de son orientation dans ses amitiés, sans qu’elle soit elle-même visée dans la scène. |
+| P03 — Sam | reste | Sam se définit comme pansexuel·le. L’idée qu’une orientation implique une attirance envers chaque personne rencontrée peut notamment nourrir un stéréotype sur la pansexualité. Iel pourrait rencontrer cette attente de réassurance dans ses échanges, sans que la remarque lui soit ici adressée. |
+| P04 — Arthur | avance | Arthur se définit comme hétérosexuel. Il assiste à une réaction qui traite une orientation non hétérosexuelle comme une menace pour une relation ordinaire. Même s’il connaît des remarques homophobes liées à ses activités, aucun obstacle supplémentaire lié à cette présomption précise n’est retenu ici. |
+| P05 — Sofia | avance | Sofia se définit comme hétérosexuelle. La conversation concerne l’orientation d’un autre élève, et non la configuration familiale de Sofia. Sa biographie ne permet pas de retenir ici une difficulté supplémentaire liée à cette présomption. Elle peut néanmoins questionner le stéréotype. |
+| P06 — Mehdi | reste | Mehdi se définit comme gay. Entendre cette réaction peut lui rappeler le stéréotype selon lequel un garçon gay serait attiré par tous les garçons. Cette présomption peut rendre plus difficile le fait de parler de son orientation à ses amis ou coéquipiers. Le récit ne dit pas que Mehdi est la cible de la remarque. |
+| P07 — Camille | avance | Camille se définit comme aromantique et asexuelle. La présomption d’attirance généralisée ne correspond pas à l’expérience décrite dans sa biographie. Aucun obstacle supplémentaire lié à ce stéréotype précis n’est retenu ici. Cela n’exclut pas les autres formes d’invalidation de son orientation. |
+| P08 — Lou | avance | Lou ne souhaite pas utiliser d’étiquette pour son orientation. Sa variation intersexe ne renseigne pas sur ses attirances. La biographie ne permet pas de retenir pour elle un obstacle supplémentaire lié à ce stéréotype précis. |
+| P09 — Inès | reste | Inès se définit comme bisexuelle. Entendre cette réaction peut lui rappeler le stéréotype selon lequel une personne bisexuelle serait attirée par tout le monde. Cette présomption peut fragiliser la liberté de parler de son orientation dans ses amitiés. Son couple actuel ne change pas la manière dont elle se définit. |
 
 ---
 

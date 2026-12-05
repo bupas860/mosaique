@@ -89,9 +89,9 @@
     "title": "Tu ne vas pas tomber amoureux de moi ?",
     "sceneType": "climate",
     "subfamily": "Présomption d’attirance",
-    "text": "Après qu’un élève a parlé de son orientation, un camarade lui répond : « Cela ne me dérange pas, mais tu ne vas pas tomber amoureux de moi au moins ? »",
+    "text": "[Prénom] assiste à une conversation entre deux élèves. L’un vient de parler de son orientation non hétérosexuelle. L’autre lui répond : « Ça ne me dérange pas, mais tu ne vas pas tomber amoureux de moi, au moins ? »",
     "question": "Dans cette situation, que se passe-t-il pour [Prénom] ?",
-    "mechanism": "Présomption d’attirance pour toutes les personnes du genre concerné et mise à distance de la personne LGBT.",
+    "mechanism": "Acceptation conditionnelle et présomption erronée d’une attirance individuelle à partir d’une orientation non hétérosexuelle.",
     "caution": "Le retour doit montrer que l’acceptation annoncée reste conditionnelle : la personne est acceptée tant qu’elle rassure les autres sur l’absence de désir.",
     "mandatory": false
   },

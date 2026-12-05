@@ -475,15 +475,15 @@ export const publicSituations = [
     "role": "obstacle",
     "illustrationFile": "v08.webp",
     "altText": "Dans un couloir du lycée, un élève crée une distance en levant les paumes tandis que son camarade reste calme et surpris après leur conversation.",
-    "canonicalText": "Après qu’un élève a parlé de son orientation, un camarade lui répond : « Cela ne me dérange pas, mais tu ne vas pas tomber amoureux de moi au moins ? »",
+    "canonicalText": "[Prénom] assiste à une conversation entre deux élèves. L’un vient de parler de son orientation non hétérosexuelle. L’autre lui répond : « Ça ne me dérange pas, mais tu ne vas pas tomber amoureux de moi, au moins ? »",
     "observe": [
-      "Un élève vient de parler de son orientation. Son camarade affirme d’abord que cela ne le dérange pas, puis lui demande de garantir l’absence d’attirance envers lui. L’échange place immédiatement une distance dans leur relation."
+      "Le personnage assiste à une conversation : un élève vient de parler de son orientation non hétérosexuelle. Son interlocuteur annonce que cela ne le dérange pas, puis lui demande de le rassurer sur une éventuelle attirance. Le personnage n’est pas la cible de la remarque."
     ],
     "focalAnalysis": [
       "La question et la mise à distance sont directement observables. Le mécanisme principal est la présomption qu’une orientation implique une attirance envers son interlocuteur. Le récit ne précise pas le genre de ce dernier. L’acceptation annoncée devient conditionnelle à une réassurance."
     ],
     "whyItMatters": [
-      "L’élève doit rassurer son camarade pour que la relation ordinaire puisse continuer. Son orientation est traitée comme un risque dirigé vers les personnes présentes, alors qu’elle ne permet pas de déduire une attirance pour chacune d’elles. Cette présomption peut limiter la manière de parler de soi ou de maintenir une proximité amicale.",
+      "Le camarade demande à l’élève de le rassurer. Cette attente peut peser sur leur relation et, pour les témoins, rendre plus difficile la confiance dans leurs propres échanges. Son orientation est traitée comme un risque dirigé vers les personnes présentes, alors qu’elle ne permet pas de déduire une attirance pour chacune d’elles. Cette présomption peut limiter la manière de parler de soi ou de maintenir une proximité amicale.",
       "La scène ne permet pas d’attribuer une intention hostile au camarade. Elle montre cependant que la curiosité ou l’inquiétude prend le dessus sur ce que l’élève choisissait de partager."
     ],
     "protectionHeading": "Ce qui pourrait protéger",

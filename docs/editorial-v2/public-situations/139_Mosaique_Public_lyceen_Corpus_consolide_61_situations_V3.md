@@ -457,11 +457,11 @@ Découvrez [V08 — Tu ne vas pas tomber amoureux de moi ?](#v08--tu-ne-vas-pas-
 
 ### La situation présentée dans le jeu
 
-> Après qu’un élève a parlé de son orientation, un camarade lui répond : « Cela ne me dérange pas, mais tu ne vas pas tomber amoureux de moi au moins ? »
+> [Prénom] assiste à une conversation entre deux élèves. L’un vient de parler de son orientation non hétérosexuelle. L’autre lui répond : « Ça ne me dérange pas, mais tu ne vas pas tomber amoureux de moi, au moins ? »
 
 ### Ce qu’il faut observer
 
-Un élève vient de parler de son orientation. Son camarade affirme d’abord que cela ne le dérange pas, puis lui demande de garantir l’absence d’attirance envers lui. L’échange place immédiatement une distance dans leur relation.
+Le personnage assiste à une conversation : un élève vient de parler de son orientation non hétérosexuelle. Son interlocuteur annonce que cela ne le dérange pas, puis lui demande de le rassurer sur une éventuelle attirance. Le personnage n’est pas la cible de la remarque.
 
 ### La focale principale de Mosaïque
 
@@ -469,7 +469,7 @@ La question et la mise à distance sont directement observables. Le mécanisme p
 
 ### Pourquoi cela peut compter
 
-L’élève doit rassurer son camarade pour que la relation ordinaire puisse continuer. Son orientation est traitée comme un risque dirigé vers les personnes présentes, alors qu’elle ne permet pas de déduire une attirance pour chacune d’elles. Cette présomption peut limiter la manière de parler de soi ou de maintenir une proximité amicale.
+Le camarade demande à l’élève de le rassurer. Cette attente peut peser sur leur relation et, pour les témoins, rendre plus difficile la confiance dans leurs propres échanges. Son orientation est traitée comme un risque dirigé vers les personnes présentes, alors qu’elle ne permet pas de déduire une attirance pour chacune d’elles. Cette présomption peut limiter la manière de parler de soi ou de maintenir une proximité amicale.
 
 La scène ne permet pas d’attribuer une intention hostile au camarade. Elle montre cependant que la curiosité ou l’inquiétude prend le dessus sur ce que l’élève choisissait de partager.
 

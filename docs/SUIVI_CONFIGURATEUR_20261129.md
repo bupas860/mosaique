@@ -204,3 +204,6 @@ V15 reste une scène de climat : le personnage entend une rumeur concernant un a
 
 ## 5 décembre — A06 validé par le responsable
 V04 : refus conditionnel à une différence entre le prénom utilisé au lycée et celui de la liste. Neuf rétroactions adaptées ; Noé reste, huit avancent. Fiche publique alignée, illustration explicitement limitée au cas de refus. Les 533 décisions et les règles de sélection restent identiques. 440 parties runtime, sélection, contrôles publics, build réussis. Registres 76–77. A07–A15 réservés.
+
+## 5 décembre — A07 validé par le responsable
+V08 : scène de climat explicitement observée ; orientation non hétérosexuelle et présomption d'attirance individuelle, sans présumer le genre de l'interlocuteur. Neuf rétroactions adaptées, neuf déplacements conservés. Fiche publique et mécanisme alignés. Les 533 décisions et les règles de sélection restent identiques. 440 parties runtime, sélection, contrôles publics et build réussis. Registres 78–79. A08–A15 réservés.
