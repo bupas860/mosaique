@@ -96,39 +96,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "Son profil ne signale pas une configuration familiale incompatible avec les deux rubriques. La situation ne produit donc pas, pour lui, de difficulté spécifique identifiable."
+          "explanation": "La fiche de Noé ne précise pas la composition de sa famille. Rien ne permet de retenir ici une difficulté supplémentaire liée aux rubriques « père » et « mère ». Cela ne signifie pas que ce formulaire convient à toutes les familles."
         },
         "P02": {
           "decision": "advance",
-          "explanation": "Son orientation lesbienne ne détermine pas la composition de sa famille. Rien dans son profil n’indique qu’elle doive modifier ce formulaire."
+          "explanation": "Jade choisit à qui parler de son orientation. Celle-ci ne renseigne pas sur la composition de sa propre famille. La fiche ne permet pas de retenir pour elle un obstacle lié à ces deux rubriques."
         },
         "P03": {
           "decision": "advance",
-          "explanation": "Sa non-binarité n’est pas en jeu dans les rubriques consacrées aux responsables légaux. Le profil ne permet pas d’identifier ici un obstacle particulier."
+          "explanation": "Le formulaire concerne les personnes responsables de Sam, non son identité de genre. Sa fiche ne précise pas une configuration familiale qui nécessiterait de modifier ces rubriques."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Le document ne touche ni ses activités ni son expression de genre. En l’absence d’autre information familiale, il peut utiliser le formulaire prévu."
+          "explanation": "Le formulaire ne porte pas sur les goûts ou l’expression de genre d’Arthur. Sa fiche ne précise pas la composition de sa famille ; le modèle ne retient donc pas de difficulté supplémentaire ici."
         },
         "P05": {
           "decision": "stay",
-          "explanation": "Elle vit avec deux mères. Le formulaire ne permet pas de désigner ses deux responsables sans barrer, réécrire ou expliquer sa famille : elle est transformée en exception administrative."
+          "explanation": "Sofia vit avec deux mères. Pour les inscrire toutes les deux, il faudrait modifier une rubrique ou expliquer sa famille. Le formulaire présente un modèle familial comme universel, alors qu’il pourrait simplement prévoir des rubriques pour les personnes responsables de chaque élève."
         },
         "P06": {
           "decision": "advance",
-          "explanation": "Son orientation sexuelle n’a pas d’effet sur les rubriques concernant ses responsables. Le document ne l’oblige pas à révéler une information privée."
+          "explanation": "Le formulaire demande des renseignements sur les responsables de Mehdi, pas sur sa vie affective. Sa fiche ne décrit pas de difficulté particulière liée à ces rubriques."
         },
         "P07": {
           "decision": "advance",
-          "explanation": "Son aromantisme et son asexualité ne concernent pas la configuration de ses responsables légaux. Aucun obstacle spécifique n’est établi pour elle."
+          "explanation": "Les attirances et les projets personnels de Camille ne renseignent pas sur la composition de sa famille. Aucun obstacle lié à ces rubriques n’est établi dans sa fiche."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "Son intersexuation ne modifie pas la manière dont ses responsables remplissent ce formulaire. La scène ne révèle pas d’information médicale."
+          "explanation": "La variation intersexe de Lou ne renseigne pas sur les personnes responsables d’elle. Le formulaire ne demande pas d’information médicale ; aucun obstacle supplémentaire de ce type n’est retenu."
         },
         "P09": {
           "decision": "advance",
-          "explanation": "Sa bisexualité n’est pas concernée par les catégories « père » et « mère ». Le profil ne permet pas d’identifier une difficulté particulière."
+          "explanation": "La bisexualité d’Inès ne permet pas de déduire la composition de sa famille. Sa fiche ne précise pas de difficulté liée à ces rubriques."
         }
       }
     },
@@ -159,39 +159,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "Sa famille connaît et soutient sa transition. L’affichage peut susciter une question, mais il ne crée pas pour lui le risque familial de dévoilement retenu dans cette carte."
+          "explanation": "La famille de Noé connaît et soutient sa transition. L’intitulé de l’activité pourrait susciter une question, mais le risque précis de révéler sa transition à sa famille n’est pas retenu ici. Son choix de participer devrait néanmoins rester respecté."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Elle n’a pas parlé de son orientation à sa famille. L’intitulé visible sur le compte familial peut l’obliger à répondre à des questions ou provoquer un dévoilement qu’elle n’a pas choisi."
+          "explanation": "Jade n’a pas parlé de son orientation à sa famille. L’affichage sur l’ENT pourrait susciter des questions sur sa participation. Même si cette inscription ne prouve rien sur son orientation, elle crée un risque de dévoilement non choisi."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "Sa famille ne connaît pas encore sa non-binarité. L’activité affichée peut attirer l’attention sur un sujet qu’iel souhaite encore contrôler dans le cadre familial."
+          "explanation": "La famille de Sam ne connaît pas encore sa non-binarité. Le nom de l’activité pourrait susciter des questions auxquelles iel ne souhaite pas répondre. Le paramétrage de l’ENT peut ainsi compromettre son choix du moment et des personnes à qui en parler."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Il peut participer comme allié sans que l’intitulé révèle une information cachée sur son orientation ou son identité. Aucun obstacle spécifique n’est établi pour lui."
+          "explanation": "Arthur pourrait participer à ce groupe comme allié. L’inscription ne renseigne pas sur son orientation. Sa fiche ne précise pas d’information dont cet affichage risquerait de provoquer le dévoilement familial."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "Son lien avec les questions LGBT+ peut être compris par sa famille, puisqu’elle vit avec ses deux mères. Le profil ne signale pas d’information qu’elle devrait cacher à la maison."
+          "explanation": "Sofia vit avec deux mères ; sa participation peut avoir de nombreuses raisons. Sa fiche n’établit pas ici de risque de dévoilement d’une information personnelle à sa famille. Cela ne dispense pas de protéger la confidentialité de l’activité."
         },
         "P06": {
           "decision": "advance",
-          "explanation": "Ses parents connaissent son orientation et le soutiennent. L’affichage ne provoque donc pas, dans son profil, un outing familial."
+          "explanation": "Les parents de Mehdi connaissent son orientation et le soutiennent. Le risque de dévoilement familial ciblé par la carte n’est pas établi. L’établissement devrait néanmoins éviter de rendre publique sa participation auprès d’autres personnes."
         },
         "P07": {
           "decision": "advance",
-          "explanation": "Le profil ne précise pas que son aromantisme ou son asexualité soient inconnus ou dangereux à révéler à sa famille. Le jeu n’invente donc pas un risque absent."
+          "explanation": "La fiche de Camille ne précise pas ce que sa famille connaît de son aromantisme ou de son asexualité. Le modèle ne retient pas de risque familial particulier sur cette base ; ce n’est pas une garantie de confidentialité."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "L’intitulé de l’activité ne révèle pas nécessairement sa variation intersexe, et le profil ne précise pas qu’elle doive cacher sa participation à sa famille."
+          "explanation": "La famille de Lou connaît sa variation intersexe. Le nom du groupe ne révèle pas cette caractéristique à lui seul. Aucun risque supplémentaire de dévoilement familial n’est établi dans ce récit."
         },
         "P09": {
           "decision": "stay",
-          "explanation": "Une seule amie connaît sa bisexualité. L’affichage familial peut déclencher des questions et lui faire perdre le contrôle sur une information qu’elle garde actuellement privée."
+          "explanation": "Une seule amie proche connaît la bisexualité d’Inès. La visibilité du groupe sur l’ENT pourrait susciter des questions dans sa famille et lui faire perdre la maîtrise du moment où elle souhaite en parler."
         }
       }
     },
@@ -222,39 +222,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "Noé est un garçon hétérosexuel. Il peut présenter une petite amie idéale sans mentir sur son attirance ni révéler une information qu’il souhaite garder privée."
+          "explanation": "Noé se définit comme hétérosexuel. La consigne permet d’imaginer une petite amie sans contredire l’orientation indiquée dans sa fiche. Cela ne signifie pas qu’il souhaite parler de sa vie affective en classe."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "La consigne lui attribue un petit ami alors qu’elle est lesbienne. Elle doit soit inventer une attirance, soit corriger publiquement la consigne et risquer de dévoiler son orientation."
+          "explanation": "Jade est en couple avec une fille, mais la consigne lui demande de présenter un garçon. Cette présomption d’hétérosexualité, le fait de supposer que tout le monde est hétérosexuel, peut la conduire à inventer une réponse ou à révéler une information personnelle pour corriger la consigne."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "La consigne commence par classer tous les élèves comme garçons ou filles, puis leur impose un partenaire de l’autre genre. Elle ne correspond ni à son identité non binaire ni à la diversité de son orientation."
+          "explanation": "Sam se définit comme non binaire. La consigne répartit les élèves en deux catégories et leur attribue un partenaire de l’autre genre. Elle ne laisse pas de place à son identité ni aux différentes attirances possibles. Une consigne ouverte éviterait ces suppositions."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Arthur est un garçon hétérosexuel. Il peut répondre sincèrement à la consigne, même si celle-ci reste trop restrictive pour d’autres élèves."
+          "explanation": "Arthur se définit comme hétérosexuel. La réponse attendue est compatible avec l’orientation décrite dans sa fiche. Il n’est pas pour autant obligé d’éprouver une attirance ou de raconter sa vie personnelle."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "Sofia est une fille hétérosexuelle. La consigne correspond à une attirance qu’elle peut réellement ressentir et ne l’oblige pas à se dévoiler."
+          "explanation": "La fiche de Sofia indique une orientation hétérosexuelle. Elle pourrait imaginer un partenaire masculin sans contredire cette information. La consigne reste restrictive, même si le modèle ne retient pas pour elle l’obstacle ciblé."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "La consigne lui demande de décrire une petite amie alors qu’il est gay. Il doit choisir entre jouer un rôle hétérosexuel et parler de son orientation devant la classe."
+          "explanation": "Mehdi fréquente un garçon. La consigne lui demande d’imaginer une petite amie. Elle peut le placer devant un choix entre inventer une attirance et corriger la présomption d’hétérosexualité devant la classe."
         },
         "P07": {
           "decision": "stay",
-          "explanation": "Elle ne ressent pas d’attirance amoureuse ou sexuelle. Décrire un petit ami idéal l’oblige à inventer une expérience qui n’est pas la sienne."
+          "explanation": "Camille ne ressent ni attirance romantique ni attirance sexuelle et ne souhaite pas former de couple. La consigne ne prévoit pas cette possibilité ; pour y répondre, elle devrait imaginer une attirance qui ne correspond pas à son expérience."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "Son profil ne précise pas son orientation sexuelle. L’intersexuation ne permet pas de conclure qu’elle ne peut pas répondre à cette consigne ; aucun obstacle spécifique n’est donc retenu."
+          "explanation": "Le profil de Lou ne précise pas son orientation. Sa variation intersexe ne permet pas de la déduire. Le modèle ne retient donc pas d’obstacle particulier lié à l’attirance attendue ; une consigne ouverte lui conviendrait aussi."
         },
         "P09": {
           "decision": "advance",
-          "explanation": "Elle est bisexuelle et peut réellement être attirée par un garçon. La consigne efface une partie des possibilités, mais elle peut y répondre sincèrement sans révéler sa bisexualité."
+          "explanation": "Inès se définit comme bisexuelle et fréquente actuellement un garçon. Elle pourrait répondre à la consigne sans révéler son orientation, mais celle-ci écarte les autres possibilités d’attirance. Le modèle distingue ici l’obstacle à répondre de l’effacement d’une partie de son expérience."
         }
       }
     },
@@ -285,39 +285,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "Son profil ne signale pas de refus du couple ou de la parentalité. Il peut imaginer une conjointe et une famille sans contredire son orientation ni dévoiler une information nouvelle."
+          "explanation": "La fiche de Noé ne précise pas ses projets de couple ou de parentalité. Le modèle ne retient pas ici de décalage explicite avec la consigne ; son orientation ne permet pas de prédire ses choix de vie."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Présenter devant la classe une future conjointe peut révéler son orientation. Inventer un conjoint masculin l’obligerait au contraire à effacer une partie importante de son projet possible."
+          "explanation": "Jade fréquente une fille et choisit les personnes auxquelles elle parle de sa relation. Imaginer publiquement une conjointe pourrait susciter des questions sur son orientation. La consigne ne devrait pas lui imposer de parler d’un projet personnel."
         },
         "P03": {
           "decision": "advance",
-          "explanation": "La consigne propose « conjoint ou conjointe » et ne l’oblige pas à se présenter comme garçon ou fille. Rien dans son profil n’indique qu’iel refuse le couple ou les enfants."
+          "explanation": "La consigne permet d’imaginer un conjoint ou une conjointe, sans demander à Sam de se classer comme fille ou garçon. Sa fiche ne précise pas ses projets de couple ou de parentalité. Le modèle ne retient pas d’obstacle particulier, sans présumer ces projets."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Le profil d’Arthur ne signale pas de décalage avec le projet conjugal et parental attendu. Il peut répondre sans mensonge ni dévoilement particulier."
+          "explanation": "La fiche d’Arthur ne précise pas s’il souhaite vivre en couple ou avoir des enfants. Aucun décalage particulier n’est établi ; cela ne justifie pas de considérer ces projets comme obligatoires."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "La consigne ne remet pas en cause la famille dans laquelle elle vit et son profil ne signale pas qu’elle refuse couple ou parentalité. Elle peut construire une réponse personnelle."
+          "explanation": "La famille actuelle de Sofia ne détermine pas ses futurs projets. La consigne ne met pas directement en cause ses deux mères et sa fiche ne précise pas de refus du couple ou de la parentalité. La décision reste une hypothèse limitée."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "Décrire publiquement un futur conjoint masculin revient à rendre son orientation visible devant toute la classe. Inventer une femme le contraindrait à dissimuler son projet possible."
+          "explanation": "Mehdi fréquente un garçon et n’en parle pas dans tous les contextes. Présenter un futur conjoint devant la classe pourrait susciter des questions sur sa vie affective. Il devrait pouvoir imaginer un avenir sans avoir à dévoiler son orientation."
         },
         "P07": {
           "decision": "stay",
-          "explanation": "La consigne transforme le couple et les enfants en étapes obligatoires. Elle doit inventer un avenir conjugal qui ne correspond pas à ce qu’elle souhaite."
+          "explanation": "Camille ne souhaite pas former de couple et accorde beaucoup d’importance à ses amitiés. La consigne présente le couple et les enfants comme un avenir attendu. Cette norme conjugale laisse peu de place à ses souhaits, sans qu’on puisse en déduire son désir ou non de parentalité."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "Son intersexuation ne détermine ni ses projets relationnels ni son désir d’enfant. Le profil ne permet pas d’identifier un obstacle spécifique dans cette activité."
+          "explanation": "La variation intersexe de Lou ne détermine ni ses relations ni ses projets de parentalité. Sa fiche ne permet pas de retenir un obstacle particulier dans ce récit ; le modèle n’invente pas de projet à sa place."
         },
         "P09": {
           "decision": "advance",
-          "explanation": "Elle peut imaginer sincèrement un conjoint masculin, notamment puisque sa relation actuelle est avec un garçon. La consigne ne l’oblige pas nécessairement à révéler sa bisexualité."
+          "explanation": "Inès fréquente actuellement un garçon. Imaginer un conjoint masculin serait compatible avec cette relation, mais ne dit rien de ses projets à long terme. La simulation ne retient pas ici de dévoilement imposé ; la consigne reste restrictive."
         }
       }
     },
@@ -348,39 +348,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "stay",
-          "explanation": "La séparation peut l’obliger à vérifier dans quel groupe l’établissement le place et si le dossier administratif intervient. Elle peut aussi lui refuser des informations jugées destinées à l’autre groupe."
+          "explanation": "La séparation peut obliger Noé à vérifier si son prénom d’usage et son identité seront respectés lors de la répartition. Les contenus étant différents, elle peut aussi limiter son accès à certaines informations. Le récit ne précise pas comment les groupes sont constitués : ce risque reste une hypothèse."
         },
         "P02": {
           "decision": "advance",
-          "explanation": "Elle est une fille cisgenre et peut rejoindre le groupe annoncé sans devoir se justifier. Son orientation ne détermine pas à elle seule le groupe dans cette organisation."
+          "explanation": "Jade peut rejoindre le groupe annoncé pour les filles sans avoir à expliquer son orientation. La simulation ne retient pas d’obstacle lié au classement lui-même ; elle ne permet pas de juger de la pertinence des contenus proposés."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "Aucun des deux groupes ne correspond à son identité non binaire. Iel doit accepter une catégorie inadaptée ou demander publiquement une solution particulière."
+          "explanation": "Sam se définit comme non binaire. Aucun des deux intitulés ne correspond à cette identité. Iel pourrait devoir choisir une catégorie qui ne lui convient pas ou demander une adaptation. Une organisation plus souple éviterait cette obligation."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Il peut rejoindre le groupe des garçons sans difficulté liée à son identité. Les contenus séparés peuvent être discutables, mais son profil ne crée pas ici un obstacle spécifique."
+          "explanation": "Arthur peut rejoindre le groupe des garçons dans l’organisation décrite. Aucun obstacle particulier lié à cette répartition n’est établi pour lui, mais rien ne garantit que les contenus séparés répondent aux besoins de tous."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "Elle peut rejoindre le groupe des filles sans devoir expliquer sa situation. Sa famille homoparentale n’intervient pas dans le classement choisi par l’établissement."
+          "explanation": "Sofia peut rejoindre le groupe annoncé pour les filles. Le fait de vivre avec deux mères ne détermine pas ses besoins éducatifs. Le récit ne donne pas assez de détails sur les contenus pour en évaluer l’adaptation."
         },
         "P06": {
           "decision": "advance",
-          "explanation": "Il peut rejoindre le groupe des garçons. Son homosexualité pourrait rendre certains contenus moins adaptés, mais la carte ne précise pas encore leur contenu ; aucun obstacle spécifique n’est donc retenu."
+          "explanation": "Mehdi peut rejoindre le groupe des garçons. La séparation ne renseigne pas sur les sujets qui y seront abordés. Le modèle ne retient pas de difficulté spécifique de contenu sans information supplémentaire."
         },
         "P07": {
           "decision": "advance",
-          "explanation": "Elle peut rejoindre le groupe des filles. Son aromantisme et son asexualité ne modifient pas directement la catégorie utilisée pour cette répartition."
+          "explanation": "Camille peut rejoindre le groupe annoncé pour les filles. Son aromantisme et son asexualité ne déterminent pas sa place dans cette répartition. La pertinence de l’intervention reste à examiner."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "Lou se définit comme une fille. Sa variation intersexe ne doit pas conduire le jeu à contester cette identité ; elle peut rejoindre le groupe annoncé."
+          "explanation": "Lou se définit comme une fille. Sa variation intersexe ne remet pas en cause cette identité. Elle peut rejoindre le groupe annoncé sans que le modèle lui attribue une difficulté liée à son corps."
         },
         "P09": {
           "decision": "advance",
-          "explanation": "Elle peut rejoindre le groupe des filles sans dévoiler sa bisexualité. Le profil ne permet pas d’identifier une difficulté particulière dans le classement lui-même."
+          "explanation": "Inès peut rejoindre le groupe des filles sans parler de sa bisexualité. La simulation ne retient pas d’obstacle spécifique dans le classement ; le contenu de l’intervention pourrait toutefois être discuté."
         }
       }
     },
@@ -411,39 +411,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "stay",
-          "explanation": "Le vestiaire collectif peut exposer son corps et l’obliger à anticiper des questions ou un outing. L’absence d’espace individuel lui impose de demander une exception pour préserver son intimité."
+          "explanation": "Noé souhaite garder certaines informations personnelles confidentielles. Dans un vestiaire collectif sans adaptation annoncée, il pourrait craindre des questions sur son corps ou un dévoilement non choisi. Cela ne suppose pas que sa transition soit visible."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Elle peut surveiller son regard et ses gestes par crainte qu’ils soient interprétés comme une attirance pour les autres filles. Cette hypervigilance suffit à rendre l’espace moins ordinaire pour elle."
+          "explanation": "Jade choisit à qui parler de son orientation. Elle pourrait surveiller ses gestes de peur que d’autres élèves les interprètent comme une attirance. Cette hypervigilance, le fait de rester constamment sur ses gardes, vient du risque d’être soupçonnée, pas de son orientation en elle-même."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "L’organisation impose de choisir entre deux vestiaires qui ne correspondent pas à son identité. Demander une autre solution risque aussi de l’obliger à s’expliquer publiquement."
+          "explanation": "Sam se définit comme non binaire. Le choix entre deux vestiaires peut ne pas lui convenir. Demander une adaptation en public pourrait obliger Sam à parler de son identité alors qu’iel ne le souhaite pas."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Son profil ne signale pas de difficulté particulière liée aux vestiaires collectifs. Il peut utiliser le vestiaire des garçons sans dévoilement ni demande d’adaptation."
+          "explanation": "La fiche d’Arthur ne précise pas de difficulté particulière liée à ce vestiaire. Le modèle ne retient pas d’obstacle supplémentaire ; la possibilité de demander plus d’intimité devrait néanmoins être ouverte à chacun."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "Sa famille homoparentale ne modifie pas sa place dans le vestiaire des filles. Le profil ne fournit pas d’élément établissant un obstacle spécifique."
+          "explanation": "Le fait que Sofia vive avec deux mères ne détermine pas ses besoins d’intimité. Sa fiche n’établit pas de difficulté particulière dans l’organisation décrite."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "Dans un environnement sportif où les insultes homophobes sont déjà banalisées, il peut surveiller ses gestes et craindre que sa présence soit interprétée à partir de son orientation."
+          "explanation": "Mehdi évolue dans un groupe sportif où les insultes homophobes sont banalisées. Il pourrait craindre que ses gestes ou regards soient interprétés à partir de son orientation. Cette pression peut rendre le vestiaire moins serein, sans supposer qu’il éprouve une attirance pour ses coéquipiers."
         },
         "P07": {
           "decision": "advance",
-          "explanation": "Son aromantisme et son asexualité ne créent pas, dans le profil retenu, de difficulté particulière pour utiliser le vestiaire des filles."
+          "explanation": "Les attirances de Camille ne permettent pas de déduire son rapport à la nudité ou aux vestiaires. Aucun besoin particulier n’est précisé dans sa fiche. Une solution individuelle devrait rester possible pour elle aussi."
         },
         "P08": {
           "decision": "stay",
-          "explanation": "Elle souhaite garder confidentielle son histoire corporelle et médicale. Le changement collectif peut lui imposer une vigilance particulière, sans que le jeu affirme que sa variation intersexe est nécessairement visible."
+          "explanation": "Lou tient à la confidentialité de son histoire corporelle et médicale. Le changement de vêtements collectif pourrait susciter une inquiétude ou un besoin d’intimité. Le récit ne permet pas d’affirmer que sa variation intersexe serait visible."
         },
         "P09": {
           "decision": "stay",
-          "explanation": "Elle peut craindre que sa bisexualité, si elle était connue, conduise les autres filles à surveiller ses regards ou à se méfier. L’espace collectif lui impose donc une vigilance supplémentaire."
+          "explanation": "Inès garde sa bisexualité privée. Elle pourrait craindre d’être soupçonnée d’attirance envers les autres filles si cette information était connue. L’obstacle proposé tient à cette pression sociale et non à un comportement qui lui serait attribué."
         }
       }
     },
@@ -474,39 +474,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "stay",
-          "explanation": "Il est classé parmi les garçons supposés naturellement agités. Cette attente lui impose aussi un modèle de masculinité auquel il devrait se conformer pour être reconnu comme garçon."
+          "explanation": "Le plan de classe présente les garçons comme naturellement agités. Noé peut subir cette attente comme les autres garçons. La police de la masculinité peut aussi s’exercer par cette pression à adopter les comportements attendus d’un garçon ; elle ne découle pas de son identité trans."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Elle est placée dans le rôle de l’élève calme chargée de réguler un garçon. La méthode lui attribue un travail disciplinaire simplement parce qu’elle est une fille."
+          "explanation": "Jade se voit attribuer la responsabilité de calmer un garçon parce qu’elle est classée parmi les filles. Cette répartition sexiste des rôles ne tient compte ni de son comportement réel ni de son choix."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "Le plan exige d’abord de le classer comme fille ou garçon, alors qu’aucune de ces catégories ne lui correspond. La règle rend sa non-binarité impraticable dans l’organisation de la classe."
+          "explanation": "Le plan de classe exige de répartir chaque élève parmi les filles ou les garçons. Sam se définit comme non binaire : cette organisation ne prévoit pas sa place et pourrait lui demander de justifier son identité."
         },
         "P04": {
           "decision": "stay",
-          "explanation": "Il est présenté comme un garçon qu’une fille devrait calmer. Cette organisation réduit son comportement individuel à un stéréotype de masculinité agitée."
+          "explanation": "Arthur est supposé avoir besoin d’une fille pour mieux se tenir. Ce stéréotype de masculinité agitée remplace l’observation de son comportement réel ; ses activités et sa personnalité ne sont pas prises en compte."
         },
         "P05": {
           "decision": "stay",
-          "explanation": "Elle reçoit, en tant que fille, la responsabilité d’apaiser un garçon. La classe lui impose une fonction qui ne repose ni sur son choix ni sur son comportement réel."
+          "explanation": "Sofia reçoit un rôle disciplinaire en raison de son genre, non de son comportement. Elle pourrait se retrouver responsable de la conduite d’un autre élève sans avoir choisi cette responsabilité."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "Comme tous les garçons, il est supposé plus agité et dépendant d’une fille pour se contrôler. Son comportement individuel est remplacé par une attente genrée."
+          "explanation": "Le plan suppose que Mehdi a davantage besoin d’être calmé parce qu’il est un garçon. Cette attente genrée remplace l’observation de son comportement individuel et fait porter une responsabilité à une autre élève."
         },
         "P07": {
           "decision": "stay",
-          "explanation": "Elle est utilisée comme ressource disciplinaire pour un garçon parce qu’elle est une fille. Son calme supposé devient une obligation mise au service d’un autre élève."
+          "explanation": "Le calme est attribué à Camille parce qu’elle est classée parmi les filles. Elle pourrait être chargée de réguler le comportement d’un garçon sans que cette tâche corresponde à ses souhaits ou à ses capacités."
         },
         "P08": {
           "decision": "stay",
-          "explanation": "Elle se définit comme une fille et se voit attribuer le rôle de régulation attendu des filles. Son comportement personnel n’est pas pris en compte."
+          "explanation": "Lou se définit comme une fille. Le plan lui attribue un rôle de régulation au même titre que les autres filles, sans tenir compte de son comportement. Sa variation intersexe n’est pas le mécanisme de cette scène."
         },
         "P09": {
           "decision": "stay",
-          "explanation": "Elle est chargée de calmer un garçon simplement parce qu’elle est une fille. La règle lui impose une responsabilité émotionnelle et disciplinaire supplémentaire."
+          "explanation": "Inès est censée calmer un garçon en raison de son genre. Cette répartition lui impose une responsabilité supplémentaire : elle n’a pas à prendre en charge le comportement d’un autre élève."
         }
       }
     },
@@ -537,39 +537,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "La règle ne contrôle pas directement sa tenue puisqu’elle vise les élèves classées comme filles. Il avance dans la matrice, sans que cela signifie que la règle soit acceptable."
+          "explanation": "La règle vise directement les tenues des élèves classées comme filles. Si Noé est reconnu comme garçon, elle ne limite pas directement ses vêtements. Cela ne rend pas la règle acceptable ; le classement administratif reste une hypothèse distincte à discuter."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Elle doit anticiper le regard des garçons et adapter ses vêtements pour éviter d’être tenue responsable de leur comportement. Sa tenue devient un problème scolaire en raison de son genre."
+          "explanation": "Jade se voit demander d’adapter ses vêtements à la réaction supposée des garçons. La règle déplace sur les filles la responsabilité de l’attention d’autrui, au lieu de demander à chacun de respecter les autres."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "L’établissement doit d’abord décider s’il l’applique comme une règle pour les filles ou l’en exclut comme garçon. Cette catégorisation binaire rend sa place incertaine et impose une justification."
+          "explanation": "La règle ne prévoit que deux catégories. Sam pourrait se voir appliquer une règle qui ne correspond pas à son identité ou devoir expliquer sa place. L’organisation binaire est ici une source d’incertitude."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "La règle ne limite pas directement ses vêtements dans cette scène. Il avance, même si elle véhicule une représentation problématique des garçons supposés incapables de se concentrer."
+          "explanation": "La règle ne vise pas directement la tenue d’Arthur. Elle véhicule toutefois le stéréotype d’un garçon incapable de se concentrer en présence de certaines tenues. Le déplacement proposé ne signifie pas qu’il bénéficie de ce stéréotype."
         },
         "P05": {
           "decision": "stay",
-          "explanation": "En tant que fille, elle est rendue responsable de l’attention des garçons. Elle doit surveiller ses vêtements pour préserver des conditions de travail dont la responsabilité devrait être collective."
+          "explanation": "Sofia se voit attribuer une responsabilité pour les réactions des garçons. La règle lui impose de surveiller ses vêtements alors que chacun devrait être responsable de son propre comportement."
         },
         "P06": {
           "decision": "advance",
-          "explanation": "La règle ne contrôle pas directement sa tenue. Il avance dans l’interprétation proposée, tout en étant lui aussi enfermé dans l’image du garçon facilement déconcentré."
+          "explanation": "Les vêtements de Mehdi ne sont pas directement visés dans ce récit. Le modèle ne retient pas cet obstacle précis, mais la règle véhicule aussi une représentation stéréotypée des garçons."
         },
         "P07": {
           "decision": "stay",
-          "explanation": "Elle doit adapter sa présentation à la réaction supposée des garçons. La règle lui impose une contrainte supplémentaire qui ne dépend pas de son comportement."
+          "explanation": "Camille pourrait se voir demander de modifier sa tenue pour éviter une réaction supposée des garçons. Cette contrainte découle de la règle et non de sa façon de vivre les relations affectives."
         },
         "P08": {
           "decision": "stay",
-          "explanation": "Elle se définit comme une fille et se voit appliquer une règle qui sexualise ses vêtements. Son intersexuation n’est pas le mécanisme principal de cette scène."
+          "explanation": "Lou se définit comme une fille. La règle fait porter sur les filles la responsabilité de l’effet supposé de leurs vêtements sur les garçons. Sa variation intersexe ne change pas le mécanisme étudié."
         },
         "P09": {
           "decision": "stay",
-          "explanation": "Sa tenue est évaluée en fonction de l’effet supposé sur les garçons. La règle la rend responsable de leurs réactions et renforce la sexualisation des filles."
+          "explanation": "Inès se voit demander d’évaluer sa tenue en fonction du regard supposé des garçons. Cette sexualisation des vêtements, le fait de leur attribuer une signification sexuelle, déplace sur elle une responsabilité qui appartient à chacun."
         }
       }
     },
@@ -600,39 +600,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "Son profil ne précise pas qu’il porte une jupe, du vernis ou des bijoux considérés comme féminins. Être trans ne permet pas d’inventer pour lui une expression de genre non conforme."
+          "explanation": "La fiche de Noé ne précise pas qu’il porte les accessoires visés par ces remarques. Son identité de genre ne permet pas de déduire son expression de genre. Le modèle ne lui attribue pas cette situation."
         },
         "P02": {
           "decision": "advance",
-          "explanation": "La pratique décrite ne sanctionne pas ces éléments lorsqu’ils sont portés par une fille. Son profil ne fournit pas d’autre raison de rester sur place dans cette scène."
+          "explanation": "Les pratiques décrites tolèrent ces accessoires chez les élèves perçues comme filles. Aucun obstacle particulier lié à cette différence de traitement n’est établi pour Jade dans sa fiche."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "La notion de tenue « adaptée à son genre » suppose une catégorie binaire et stable qui ne lui correspond pas. Iel risque d’être rappelé à une apparence masculine ou féminine imposée."
+          "explanation": "Sam se définit comme non binaire. Les remarques supposent qu’une tenue doit correspondre à une catégorie de genre. Iel pourrait subir une pression pour se conformer à une apparence masculine ou féminine imposée, même si la fiche ne précise pas sa tenue dans cette scène."
         },
         "P04": {
           "decision": "stay",
-          "explanation": "Il porte parfois du vernis et ne correspond pas toujours aux attentes de virilité. La pratique du lycée limite donc directement sa manière de se présenter."
+          "explanation": "Arthur porte parfois du vernis. Les remarques sur les garçons qui en portent illustrent une police de la masculinité : on surveille et critique les comportements jugés insuffisamment masculins. Cette norme implicite limite sa liberté de se présenter, même sans interdiction écrite."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "Le lycée accepte les éléments cités lorsqu’ils sont portés par une fille. La scène ne crée pas de restriction particulière pour son profil."
+          "explanation": "Les accessoires mentionnés sont tolérés chez les élèves perçues comme filles. La fiche de Sofia ne précise pas de difficulté supplémentaire dans cette scène ; cela ne rend pas la différence de traitement légitime."
         },
         "P06": {
           "decision": "advance",
-          "explanation": "Son homosexualité ne permet pas de déduire qu’il porte des vêtements ou accessoires considérés comme féminins. Aucun obstacle spécifique n’est retenu sans autre information."
+          "explanation": "L’orientation de Mehdi ne permet pas de déduire ses goûts vestimentaires. Rien dans sa fiche n’indique qu’il porte les accessoires visés par ces remarques."
         },
         "P07": {
           "decision": "advance",
-          "explanation": "Son aromantisme et son asexualité ne déterminent pas son expression vestimentaire. Le profil ne signale pas qu’elle soit visée par cette pratique."
+          "explanation": "L’aromantisme et l’asexualité de Camille ne déterminent pas sa manière de s’habiller. La fiche ne fournit pas d’élément établissant une restriction supplémentaire pour elle dans cette scène."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "Elle se définit comme une fille et les éléments mentionnés sont admis lorsqu’ils sont portés par une fille. Son intersexuation n’intervient pas dans la règle décrite."
+          "explanation": "Lou se définit comme une fille. La variation intersexe ne détermine ni sa tenue ni son identité. Le modèle ne retient pas d’obstacle supplémentaire lié à la pratique décrite."
         },
         "P09": {
           "decision": "advance",
-          "explanation": "Sa bisexualité ne détermine pas son apparence. La pratique n’impose pas, dans son profil, une restriction particulière sur sa tenue."
+          "explanation": "L’orientation d’Inès ne permet pas de déduire son apparence. La fiche ne décrit pas de situation dans laquelle cette norme vestimentaire lui créerait un obstacle particulier."
         }
       }
     },
@@ -663,39 +663,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "Il est un garçon hétérosexuel. La question sur une petite amie peut correspondre à sa situation et ne l’oblige pas à corriger le professionnel ou à se dévoiler."
+          "explanation": "Noé se définit comme hétérosexuel. La question sur une petite amie est compatible avec l’orientation indiquée dans sa fiche, mais elle ne renseigne pas sur sa situation actuelle. Il devrait pouvoir répondre sans obligation de parler de sa vie privée."
         },
         "P02": {
           "decision": "stay",
-          "explanation": "La question suppose qu’elle est attirée par les garçons. Elle doit corriger le professionnel et risquer de révéler son orientation, ou accepter des conseils fondés sur une situation fausse."
+          "explanation": "Jade est en couple avec une fille. La question lui attribue un partenaire masculin : c’est une présomption d’hétérosexualité. Elle pourrait devoir rectifier cette supposition pour obtenir des conseils adaptés, alors qu’une question ouverte lui laisserait le choix des informations à communiquer."
         },
         "P03": {
           "decision": "stay",
-          "explanation": "Le professionnel doit d’abord le classer comme fille ou garçon, puis présume une relation hétérosexuelle. Iel doit corriger plusieurs suppositions pour obtenir un entretien adapté."
+          "explanation": "Le professionnel suppose que Sam appartient à l’une des deux catégories fille ou garçon, puis attribue un partenaire de l’autre genre. Sam pourrait devoir corriger ces suppositions pour bénéficier d’un entretien qui corresponde à sa situation."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "La question sur une petite amie correspond à son orientation hétérosexuelle. Elle ne lui impose pas de révélation supplémentaire ni de correction."
+          "explanation": "Arthur se définit comme hétérosexuel. La question est compatible avec cette orientation, sans présumer qu’il a une partenaire. Aucun décalage particulier n’est établi ici ; une formulation ouverte resterait préférable."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "Elle est hétérosexuelle et peut répondre à une question sur un petit ami sans devoir dissimuler son orientation. Sa famille homoparentale n’est pas en jeu dans cet entretien."
+          "explanation": "La fiche de Sofia indique une orientation hétérosexuelle. La question ne contredit pas cette information, mais elle ne permet pas de déduire si Sofia a une relation. Sa configuration familiale ne doit pas servir à présumer sa vie affective."
         },
         "P06": {
           "decision": "stay",
-          "explanation": "La question lui attribue une petite amie. Pour recevoir des conseils pertinents, il doit révéler qu’il est gay ou laisser le professionnel raisonner à partir d’une situation inexacte."
+          "explanation": "Mehdi fréquente un garçon. Si le professionnel construit ses conseils sur l’hypothèse d’une petite amie, ceux-ci pourraient être inadaptés. Une question ouverte et un cadre confidentiel lui permettraient de choisir ce qu’il souhaite partager."
         },
         "P07": {
           "decision": "stay",
-          "explanation": "La question suppose qu’elle a nécessairement une relation amoureuse et une vie sexuelle. Elle doit expliquer une expérience que le questionnaire ne prévoit pas."
+          "explanation": "Camille ne souhaite pas former de couple. La question pourrait appeler un simple « non », mais si les conseils présument ensuite une attirance ou une vie de couple, ils risquent de ne pas correspondre à sa situation. Le modèle retient cette hypothèse, non une obligation de se définir."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "Son intersexuation ne détermine pas son orientation. Le profil ne précise pas une situation affective incompatible avec la question ; aucun obstacle spécifique n’est retenu."
+          "explanation": "La variation intersexe de Lou ne permet pas de déduire son orientation ou sa vie affective. Sa fiche ne précise pas de décalage avec la question ; le modèle ne retient pas d’obstacle supplémentaire, sans présumer ses réponses."
         },
         "P09": {
           "decision": "advance",
-          "explanation": "Elle est actuellement en couple avec un garçon. Elle peut donc répondre honnêtement à la question immédiate, même si celle-ci ne permet pas au professionnel de connaître toute son orientation."
+          "explanation": "Inès fréquente actuellement un garçon. Elle pourrait répondre à la question immédiate sans dévoiler sa bisexualité. Cela ne signifie pas que les conseils couvriraient toutes ses expériences ou que le professionnel devrait connaître son orientation."
         }
       }
     },
@@ -726,39 +726,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "La distinction entre prénom administratif et prénom utilisé protège sa vie scolaire et limite le risque d’outing. Il sait aussi précisément quelles informations seront accessibles à sa famille."
+          "explanation": "La procédure distingue le prénom administratif du prénom utilisé au lycée. Noé peut savoir qui verra ces informations ; cette organisation réduit le risque d’outing, c’est-à-dire la révélation non choisie d’une information sur son identité."
         },
         "P02": {
           "decision": "advance",
-          "explanation": "La procédure lui permet de garder le contrôle sur les informations relatives à sa vie privée. L’établissement ne suppose pas que tout doit être visible par la famille."
+          "explanation": "Jade choisit à qui parler de son orientation et de sa relation. Distinguer les informations visibles par la famille de celles réservées aux personnels concernés peut l’aider à préserver cette confidentialité."
         },
         "P03": {
           "decision": "advance",
-          "explanation": "Le prénom Sam peut être utilisé partout, tandis que les informations sur sa non-binarité peuvent rester limitées aux personnes concernées. Iel connaît les règles de circulation de ces données."
+          "explanation": "Le prénom administratif de Sam est déjà celui qu’iel utilise. La procédure lui permet de savoir quelles autres informations sont accessibles et à qui. Elle peut réduire les risques de révélation non choisie de son identité non binaire."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Il ne rencontre pas de difficulté particulière, mais bénéficie comme les autres d’une information claire sur l’usage et la confidentialité de ses données."
+          "explanation": "Arthur bénéficie comme les autres élèves d’une information claire sur les données qui le concernent. La protection de la vie privée ne dépend pas de l’appartenance à un groupe particulier."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "La procédure ne lui impose aucune exposition particulière et garantit un traitement transparent de ses informations. Elle peut identifier les destinataires de chaque donnée."
+          "explanation": "Sofia peut savoir quelles informations sur elle ou sa famille sont accessibles et à qui. La procédure rend les usages des données plus transparents sans lui demander de justifier sa famille."
         },
         "P06": {
           "decision": "advance",
-          "explanation": "Il peut distinguer ce qui relève de sa vie scolaire, de sa famille et de sa vie privée. L’organisation ne transforme pas son orientation en information librement partageable."
+          "explanation": "Mehdi choisit les contextes où il parle de sa relation. L’organisation limite la circulation d’informations personnelles aux personnes qui en ont réellement besoin, au lieu de les rendre automatiquement accessibles."
         },
         "P07": {
           "decision": "advance",
-          "explanation": "Son expérience affective et sexuelle n’a pas à circuler au-delà des professionnels réellement concernés. La procédure reconnaît ce droit à la confidentialité."
+          "explanation": "Camille n’a pas à communiquer des informations sur sa vie affective pour bénéficier de cette procédure. La distinction des accès protège sa vie privée, comme celle des autres élèves."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "La séparation entre informations administratives et données réservées aux professionnels protège particulièrement son histoire corporelle et médicale."
+          "explanation": "Lou souhaite préserver la confidentialité des informations sur son corps. La séparation des données administratives et des informations réservées aux professionnels concernés réduit le risque de circulation inutile de données médicales."
         },
         "P09": {
           "decision": "advance",
-          "explanation": "Elle garde le contrôle sur les personnes pouvant accéder à des informations privées. La procédure évite qu’une donnée soit automatiquement communiquée à sa famille."
+          "explanation": "Inès choisit les personnes auxquelles elle parle de sa bisexualité. Savoir quelles informations sont accessibles à sa famille peut l’aider à préserver cette confidentialité, sans garantir que tout risque de divulgation disparaît."
         }
       }
     },
@@ -789,39 +789,39 @@
       "feedbacksByCharacter": {
         "P01": {
           "decision": "advance",
-          "explanation": "Il peut signaler confidentiellement ce qui lui convient sans expliquer sa transition devant le groupe. L’adaptation est proposée avant que le séjour ne crée un problème."
+          "explanation": "Noé peut exprimer en privé ce qui lui convient pour les chambres, les douches et les vestiaires. Il n’a pas à expliquer sa transition devant le groupe ; l’équipe peut rechercher une adaptation avant le séjour."
         },
         "P02": {
           "decision": "advance",
-          "explanation": "Elle peut demander davantage d’intimité sans devoir révéler son orientation ou justifier une crainte liée au regard des autres filles."
+          "explanation": "Jade peut signaler un besoin d’intimité sans devoir parler de son orientation. Le fait que cette possibilité soit ouverte à tous évite de la désigner comme un cas particulier."
         },
         "P03": {
           "decision": "advance",
-          "explanation": "Iel n’est pas obligé de choisir publiquement entre une organisation pour filles et une organisation pour garçons. Une solution peut être construite en privé."
+          "explanation": "Sam peut dire en privé si la répartition entre filles et garçons lui convient. L’adulte peut rechercher une solution avec iel, sans lui demander de justifier publiquement son identité."
         },
         "P04": {
           "decision": "advance",
-          "explanation": "Il peut accepter l’organisation ou demander davantage d’intimité comme n’importe quel élève. La possibilité d’adaptation n’est pas réservée à une identité particulière."
+          "explanation": "Arthur peut accepter l’organisation ou exprimer un besoin d’intimité. La possibilité d’adaptation est proposée à chacun, sans présumer qui pourrait en avoir besoin."
         },
         "P05": {
           "decision": "advance",
-          "explanation": "La procédure ne crée pas de difficulté liée à sa famille et lui offre, comme aux autres, un espace confidentiel pour signaler un besoin éventuel."
+          "explanation": "Sofia dispose, comme les autres, d’un espace confidentiel pour signaler ses besoins éventuels. Sa famille n’a pas à être expliquée pour pouvoir demander une adaptation."
         },
         "P06": {
           "decision": "advance",
-          "explanation": "Il peut parler d’un inconfort dans les vestiaires ou les chambres sans devoir annoncer son orientation à la classe ou à ses coéquipiers."
+          "explanation": "Mehdi peut parler d’un inconfort éventuel concernant les chambres ou les vestiaires sans dévoiler son orientation à la classe ou aux coéquipiers. L’adulte peut chercher une réponse avec lui."
         },
         "P07": {
           "decision": "advance",
-          "explanation": "Elle peut demander un aménagement pour son intimité sans avoir à relier cette demande à son aromantisme ou à son asexualité."
+          "explanation": "Camille peut demander davantage d’intimité si elle en ressent le besoin. Elle n’a pas à expliquer ses attirances ou son absence d’attirance pour que sa demande soit entendue."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "Elle peut protéger son intimité corporelle et demander une solution adaptée sans révéler publiquement son histoire médicale ou sa variation intersexe."
+          "explanation": "Lou peut exprimer ses besoins d’intimité sans rendre publique son histoire corporelle ou médicale. L’adulte peut chercher une solution en limitant les informations recueillies à ce qui est nécessaire."
         },
         "P09": {
           "decision": "advance",
-          "explanation": "Elle peut demander davantage d’intimité sans devoir expliquer sa bisexualité ni craindre que sa présence soit interprétée par les autres élèves."
+          "explanation": "Inès peut signaler un besoin d’intimité sans expliquer sa bisexualité. Une proposition confidentielle, ouverte à tous, réduit la pression de devoir justifier sa demande devant les autres."
         }
       }
     }

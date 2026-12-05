@@ -131,3 +131,8 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - Concepts sociologiques conservés et expliqués, autodétermination et distinction entre identité, contexte établi et hypothèse. Neuf points d’arbitrage documentés séparément sur Atlas, sans modification de matrice. Sources scientifiques et mécanismes à contrôler ultérieurement.
 - Parité structurelle : 61 scènes, 533 décisions et règles inchangées. Build, runtime V2 (440 parties), parité UI/moteur et 212 conversions de liens réussis. Script de recette des rétroactions étendu : 26 essais réussis dont toutes les nouvelles scènes ; lectures concordantes et différentes, détails, reprise, bilan, absence de débordement à 320/390/1440 px. Trois captures examinées.
 - Restent la relecture des 369 retours généraux, la revue scientifique, l’expérimentation et la recette globale. Aucune fusion main ni publication Forge.
+
+## Troisième lot éditorial — Normes ordinaires, 5 décembre
+- 108 rétroactions N02–N13 révisées dans la source Markdown et importées. Bilan central 272/533, dont 263 reformulées et 9 conservées ; 32 situations relues. Parité intégrale des 533 décisions et 61 scènes.
+- Build, 440 parties runtime, 212 conversions de liens, parité UI/moteur et 42 essais Chromium réussis ; trois captures examinées. Six arbitrages supplémentaires consignés sans changement de décision.
+- Coordination : 135 propositions V avec identifiants, décisions et textes de départ contrôlés ; 126 textes I présents en trois lots bruts (registre avant/après attendu). Aucun de ces textes n’est intégré à ce stade. Le chantier scientifique dispose de registres de 61 situations, 174 références, 68 entrées de glossaire et 42 concepts ; vérifications documentaires à poursuivre.

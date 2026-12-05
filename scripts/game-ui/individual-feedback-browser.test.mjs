@@ -21,6 +21,16 @@ for(const sid of [...Array.from({length:15},(_,i)=>"X"+String(i+2).padStart(2,"0
  const other=ids.find(id=>id!==cid&&scene.feedbacksByCharacter[id].decision==="advance")||ids.find(id=>id!==cid);
  cases.push([scene.modeId,sid,cid,other,cases.length%2===0?390:1440]);
 }
+// Vérifier une rétroaction de chacune des situations restantes de Normes ordinaires.
+for(const sid of Array.from({length:12},(_,i)=>"N"+String(i+2).padStart(2,"0"))){
+ const scene=scenes[sid];
+ const ids=Object.keys(scene.feedbacksByCharacter);
+ const cid=ids.find(id=>scene.feedbacksByCharacter[id].decision==="stay")||ids[0];
+ const other=ids.find(id=>id!==cid&&scene.feedbacksByCharacter[id].decision==="advance")||ids.find(id=>id!==cid);
+ cases.push([scene.modeId,sid,cid,other,cases.length%2===0?390:1440]);
+}
+// Contrôler les nuances liées à l'autodétermination, à l'orientation et à l'intimité.
+cases.push(["ordinary-norms","N04","P03","P04",320],["ordinary-norms","N07","P08","P04",390],["ordinary-norms","N10","P04","P01",390],["ordinary-norms","N11","P07","P02",320]);
 // Contrôler aussi les hypothèses explicitement signalées pour Charlie et Noé.
 cases.push(["intersectionalities","X12","XP04","XP03",320],["intersectionalities","X12","XP08","XP03",390]);
 const b=await chromium.launch({args:["--no-sandbox"]});
