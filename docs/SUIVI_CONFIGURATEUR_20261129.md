@@ -201,3 +201,6 @@ N03/P07 : avance → reste ; la famille de Camille ne connaît pas son aromantis
 
 ## 5 décembre — A05 validé par le responsable
 V15 reste une scène de climat : le personnage entend une rumeur concernant un autre élève, portant éventuellement sur son intimité corporelle. Camille reste désormais ; Sofia avance. Neuf rétroactions individualisées, une décision modifiée. Récit et fiche publique alignés. 1156 lots communs valides, de quatre à huit situations différenciées et deux protections fixes. Règles inchangées ; références numériques de sélection actualisées. Comparaison des 533 décisions, 440 parties runtime, sélection, contrôles publics, build et neuf essais Chromium réussis. Registres 73–75. A06–A15 réservés.
+
+## 5 décembre — A06 validé par le responsable
+V04 : refus conditionnel à une différence entre le prénom utilisé au lycée et celui de la liste. Neuf rétroactions adaptées ; Noé reste, huit avancent. Fiche publique alignée, illustration explicitement limitée au cas de refus. Les 533 décisions et les règles de sélection restent identiques. 440 parties runtime, sélection, contrôles publics, build réussis. Registres 76–77. A07–A15 réservés.

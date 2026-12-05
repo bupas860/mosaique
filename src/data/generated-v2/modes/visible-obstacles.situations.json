@@ -41,7 +41,7 @@
     "title": "Le prénom refusé",
     "sceneType": "direct",
     "subfamily": "Reconnaissance de l’identité",
-    "text": "[Prénom] indique à un adulte le prénom utilisé au lycée. L’adulte répond : « Sur ma liste, ce n’est pas ce prénom. J’utiliserai le prénom officiel. »",
+    "text": "Un adulte demande à [Prénom] quel prénom utiliser au lycée. Si ce prénom diffère de celui inscrit sur sa liste, il refuse de l’utiliser et déclare : « J’utiliserai uniquement le prénom qui figure sur ma liste. »",
     "question": "Dans cette situation, que se passe-t-il pour [Prénom] ?",
     "mechanism": "Refus explicite de reconnaître le prénom d’usage malgré la demande de l’élève.",
     "caution": "Cette carte doit rester distincte d’un affichage automatique erroné. Ici, l’obstacle vient de la décision de l’adulte, pas seulement de l’outil administratif.",

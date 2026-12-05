@@ -165,55 +165,55 @@
     "situationId": "V04",
     "characterId": "P01",
     "decision": "stay",
-    "explanation": "Le prénom administratif de Noé apparaît encore sur certains documents. Le refus de l’adulte invalide sa demande et peut révéler sa transidentité devant la classe."
+    "explanation": "Le prénom administratif de Noé apparaît encore sur certains documents et diffère de celui qu’il utilise au lycée. Dans ce cas, l’adulte refuse son prénom d’usage. Ce refus peut aussi attirer l’attention sur sa transition si d’autres personnes assistent à l’échange. Noé n’a pas à expliquer son parcours pour être appelé par son prénom."
   },
   {
     "situationId": "V04",
     "characterId": "P02",
     "decision": "advance",
-    "explanation": "Jade utilise le même prénom dans les documents et dans la vie quotidienne. Cette situation ne crée pas de difficulté particulière pour elle."
+    "explanation": "Jade utilise le même prénom dans les documents et dans la vie quotidienne. Dans son cas, les deux prénoms concordent : le refus prévu par le scénario ne se produit pas. Cela ne préjuge pas des autres difficultés qu’elle pourrait rencontrer."
   },
   {
     "situationId": "V04",
     "characterId": "P03",
     "decision": "advance",
-    "explanation": "Sam est également son prénom administratif. L’adulte n’a donc pas, dans cette situation, de prénom différent à lui imposer."
+    "explanation": "Sam utilise le même prénom dans la vie quotidienne et sur les documents administratifs. Le refus conditionnel ne se produit donc pas dans son cas. Le fait qu’iel se définisse comme une personne non binaire n’implique pas l’usage d’un prénom différent."
   },
   {
     "situationId": "V04",
     "characterId": "P04",
     "decision": "advance",
-    "explanation": "Arthur utilise son prénom administratif. La scène ne l’expose pas à un refus de reconnaissance."
+    "explanation": "Arthur utilise son prénom administratif au lycée. Les deux prénoms concordent ; la condition qui déclenche le refus n’est pas remplie. Cela ne signifie pas qu’il ne rencontre aucune autre difficulté."
   },
   {
     "situationId": "V04",
     "characterId": "P05",
     "decision": "advance",
-    "explanation": "Sofia utilise le même prénom dans tous les contextes. Aucun obstacle spécifique n’apparaît pour elle."
+    "explanation": "Sofia utilise le même prénom sur les documents et dans la vie quotidienne. Dans son cas, l’adulte n’a pas de prénom différent à refuser ; l’obstacle étudié n’est pas retenu."
   },
   {
     "situationId": "V04",
     "characterId": "P06",
     "decision": "advance",
-    "explanation": "Mehdi n’utilise pas de prénom différent de celui inscrit sur la liste. Il avance."
+    "explanation": "Mehdi utilise le même prénom au lycée et sur les documents administratifs. Le refus prévu en cas d’écart entre les prénoms ne se produit pas dans son cas."
   },
   {
     "situationId": "V04",
     "characterId": "P07",
     "decision": "advance",
-    "explanation": "Camille utilise son prénom administratif. Le mécanisme décrit ne la freine pas."
+    "explanation": "Camille utilise son prénom administratif au lycée. Les deux prénoms concordent : la condition du refus n’est pas remplie. Son aromantisme et son asexualité ne déterminent pas le prénom qu’elle utilise."
   },
   {
     "situationId": "V04",
     "characterId": "P08",
     "decision": "advance",
-    "explanation": "Lou utilise son prénom administratif. La scène ne remet pas en cause son identité de fille."
+    "explanation": "Lou utilise son prénom administratif au lycée. Le refus conditionnel ne se produit donc pas dans son cas. Sa variation intersexe ne permet pas de déduire qu’elle utilise un autre prénom."
   },
   {
     "situationId": "V04",
     "characterId": "P09",
     "decision": "advance",
-    "explanation": "Inès utilise son prénom administratif. Elle ne rencontre pas l’obstacle décrit."
+    "explanation": "Inès utilise le même prénom au lycée et sur ses documents administratifs. L’écart qui déclenche le refus n’est pas présent dans sa situation ; cet obstacle particulier n’est pas retenu."
   },
   {
     "situationId": "V05",

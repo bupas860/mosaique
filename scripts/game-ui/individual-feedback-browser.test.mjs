@@ -95,6 +95,11 @@ for(const cid of Object.keys(scenes.V15.feedbacksByCharacter)){
  assert.equal(scenes.V15.feedbacksByCharacter[cid].decision,cid==="P05"?"advance":"stay");
  cases.push(["discovery","V15",cid,cid==="P05"?"P07":"P05",cases.length%2===0?390:1440]);
 }
+// A06 : refus du prénom uniquement en cas d’écart avec la liste.
+for(const cid of Object.keys(scenes.V04.feedbacksByCharacter)){
+ assert.equal(scenes.V04.feedbacksByCharacter[cid].decision,cid==="P01"?"stay":"advance");
+ cases.push(["discovery","V04",cid,cid==="P01"?"P03":"P01",cases.length%2===0?390:1440]);
+}
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
  const start=Number(process.env.FEEDBACK_CASE_START || 0);

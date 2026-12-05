@@ -287,7 +287,7 @@ Pendant un match organisé au lycée, des joueurs ou des supporters reprennent d
 
 #### Texte affiché au joueur
 
-[Prénom] indique à un adulte le prénom utilisé au lycée. L’adulte répond : « Sur ma liste, ce n’est pas ce prénom. J’utiliserai le prénom officiel. »
+Un adulte demande à [Prénom] quel prénom utiliser au lycée. Si ce prénom diffère de celui inscrit sur sa liste, il refuse de l’utiliser et déclare : « J’utiliserai uniquement le prénom qui figure sur ma liste. »
 
 **Question : Dans cette situation, que se passe-t-il pour [Prénom] ?**
 
@@ -303,15 +303,15 @@ Pendant un match organisé au lycée, des joueurs ou des supporters reprennent d
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | Le prénom administratif de Noé apparaît encore sur certains documents. Le refus de l’adulte invalide sa demande et peut révéler sa transidentité devant la classe. |
-| P02 — Jade | avance | Jade utilise le même prénom dans les documents et dans la vie quotidienne. Cette situation ne crée pas de difficulté particulière pour elle. |
-| P03 — Sam | avance | Sam est également son prénom administratif. L’adulte n’a donc pas, dans cette situation, de prénom différent à lui imposer. |
-| P04 — Arthur | avance | Arthur utilise son prénom administratif. La scène ne l’expose pas à un refus de reconnaissance. |
-| P05 — Sofia | avance | Sofia utilise le même prénom dans tous les contextes. Aucun obstacle spécifique n’apparaît pour elle. |
-| P06 — Mehdi | avance | Mehdi n’utilise pas de prénom différent de celui inscrit sur la liste. Il avance. |
-| P07 — Camille | avance | Camille utilise son prénom administratif. Le mécanisme décrit ne la freine pas. |
-| P08 — Lou | avance | Lou utilise son prénom administratif. La scène ne remet pas en cause son identité de fille. |
-| P09 — Inès | avance | Inès utilise son prénom administratif. Elle ne rencontre pas l’obstacle décrit. |
+| P01 — Noé | reste | Le prénom administratif de Noé apparaît encore sur certains documents et diffère de celui qu’il utilise au lycée. Dans ce cas, l’adulte refuse son prénom d’usage. Ce refus peut aussi attirer l’attention sur sa transition si d’autres personnes assistent à l’échange. Noé n’a pas à expliquer son parcours pour être appelé par son prénom. |
+| P02 — Jade | avance | Jade utilise le même prénom dans les documents et dans la vie quotidienne. Dans son cas, les deux prénoms concordent : le refus prévu par le scénario ne se produit pas. Cela ne préjuge pas des autres difficultés qu’elle pourrait rencontrer. |
+| P03 — Sam | avance | Sam utilise le même prénom dans la vie quotidienne et sur les documents administratifs. Le refus conditionnel ne se produit donc pas dans son cas. Le fait qu’iel se définisse comme une personne non binaire n’implique pas l’usage d’un prénom différent. |
+| P04 — Arthur | avance | Arthur utilise son prénom administratif au lycée. Les deux prénoms concordent ; la condition qui déclenche le refus n’est pas remplie. Cela ne signifie pas qu’il ne rencontre aucune autre difficulté. |
+| P05 — Sofia | avance | Sofia utilise le même prénom sur les documents et dans la vie quotidienne. Dans son cas, l’adulte n’a pas de prénom différent à refuser ; l’obstacle étudié n’est pas retenu. |
+| P06 — Mehdi | avance | Mehdi utilise le même prénom au lycée et sur les documents administratifs. Le refus prévu en cas d’écart entre les prénoms ne se produit pas dans son cas. |
+| P07 — Camille | avance | Camille utilise son prénom administratif au lycée. Les deux prénoms concordent : la condition du refus n’est pas remplie. Son aromantisme et son asexualité ne déterminent pas le prénom qu’elle utilise. |
+| P08 — Lou | avance | Lou utilise son prénom administratif au lycée. Le refus conditionnel ne se produit donc pas dans son cas. Sa variation intersexe ne permet pas de déduire qu’elle utilise un autre prénom. |
+| P09 — Inès | avance | Inès utilise le même prénom au lycée et sur ses documents administratifs. L’écart qui déclenche le refus n’est pas présent dans sa situation ; cet obstacle particulier n’est pas retenu. |
 
 ---
 

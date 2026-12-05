@@ -239,19 +239,19 @@ Découvrez [V04 — Le prénom refusé](#v04--le-prénom-refusé), où une deman
 
 ### La situation présentée dans le jeu
 
-> [Prénom] indique à un adulte le prénom utilisé au lycée. L’adulte répond : « Sur ma liste, ce n’est pas ce prénom. J’utiliserai le prénom officiel. »
+> Un adulte demande à [Prénom] quel prénom utiliser au lycée. Si ce prénom diffère de celui inscrit sur sa liste, il refuse de l’utiliser et déclare : « J’utiliserai uniquement le prénom qui figure sur ma liste. »
 
 ### Ce qu’il faut observer
 
-L’élève indique le prénom utilisé au lycée. L’adulte consulte une liste et annonce qu’il refusera cette demande. Le désaccord ne vient pas seulement d’une information affichée par l’outil : l’adulte formule une décision.
+L’adulte demande le prénom utilisé au lycée. Le refus ne se produit que si ce prénom diffère de celui de la liste. L’illustration représente ce cas de figure, pas une situation vécue par tous les personnages.
 
 ### La focale principale de Mosaïque
 
-Le refus est explicite et directement perceptible. Le mécanisme principal est le refus de reconnaître le prénom d’usage malgré la demande de l’élève. La présence d’une liste administrative sert ici à justifier cette décision.
+Lorsqu’il y a un écart entre les prénoms, le refus est explicite et directement perceptible. Le mécanisme principal est le refus de reconnaître le prénom d’usage malgré la demande de l’élève. La présence d’une liste administrative sert ici à justifier cette décision.
 
 ### Pourquoi cela peut compter
 
-Dans cet échange, l’adulte refuse d’utiliser le prénom indiqué par l’élève. Selon le contexte, l’emploi d’un autre prénom peut aussi rendre visible une différence entre les documents et la vie quotidienne. L’effet dépend de la situation : la fiche n’affirme pas que toute personne utilisant un prénom d’usage rencontre exactement les mêmes conséquences.
+Lorsque les prénoms diffèrent, l’adulte refuse d’utiliser le prénom indiqué par l’élève. Lorsqu’ils concordent, cet obstacle précis ne se produit pas. Selon le contexte, l’emploi d’un autre prénom peut aussi rendre visible une différence entre les documents et la vie quotidienne. L’effet dépend de la situation : la fiche n’affirme pas que toute personne utilisant un prénom d’usage rencontre exactement les mêmes conséquences.
 
 Une information administrative nécessaire dans un contexte précis n’a pas à devenir automatiquement la manière de s’adresser publiquement à une personne. L’identité de l’élève ne dépend pas de la décision de l’adulte ni de la liste qu’il consulte.
 
