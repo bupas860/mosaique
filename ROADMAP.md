@@ -39,6 +39,8 @@ Chantier prioritaire de la prochaine version. La ressource est un support de sé
 
 **05/12/2026 — consolidation, lot 5 :** 67 propositions I08/I09/I10/I12–I16 intégrées (38 adaptées), cinq cas réservés. Total : 211 rétroactions modifiées depuis le début de la consolidation scientifique (20 + 35 + 43 + 46 + 67), 191/261 candidats V/I intégrés, 70 restants (14 à examiner, 56 arbitrages). 533 décisions et 61 scènes inchangées, 440 parties runtime, build et 67 essais Chromium ciblés réussis. Aucun quiz réintroduit.
 
+**05/12/2026 — consolidation, lot 6 :** 13 propositions V03/V15 intégrées. V15/P08 réservée à A05 : portée de la rumeur. Total : 224 rétroactions modifiées depuis le début de la consolidation scientifique, 204/261 candidats V/I intégrés, 57 réservés en huit groupes. 533 décisions et 61 scènes inchangées, 440 parties runtime, build et 13 essais Chromium ciblés réussis. Suite : harmoniser les ressources publiques hors arbitrages. Aucun quiz réintroduit.
+
 - [ ] Recentrer la page d’accueil sur les personnels éducatifs, distinguer préparation, exploration et accès à la simulation ; expliciter les usages scolaires accompagnés.
 - [ ] Finaliser, rendre accessible depuis l’application et expérimenter le [guide pédagogique](docs/GUIDE_PEDAGOGIQUE.md) (première version de travail rédigée).
 - [ ] Mettre en évidence la comparaison d’une même situation entre personnages et vérifier les explications de leurs parcours dans une séance configurée.

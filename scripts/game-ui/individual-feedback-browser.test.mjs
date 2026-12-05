@@ -68,6 +68,13 @@ for(const key of ["I08/P01", "I08/P02", "I08/P04", "I08/P05", "I08/P06", "I08/P0
  const other=Object.keys(scene.feedbacksByCharacter).find(id=>id!==cid);
  cases.push(["invisible-effects",sid,cid,other,cases.length%2===0?390:1440]);
 }
+// Lot V03/V15 : corrections textuelles indépendantes des décisions.
+for(const key of ["V03/P02", "V03/P04", "V03/P05", "V03/P06", "V03/P07", "V03/P08", "V03/P09", "V15/P01", "V15/P02", "V15/P03", "V15/P04", "V15/P06", "V15/P09"]){
+ const [sid,cid]=key.split("/");
+ const scene=scenes[sid];
+ const other=Object.keys(scene.feedbacksByCharacter).find(id=>id!==cid);
+ cases.push(["discovery",sid,cid,other,cases.length%2===0?390:1440]);
+}
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
  const start=Number(process.env.FEEDBACK_CASE_START || 0);

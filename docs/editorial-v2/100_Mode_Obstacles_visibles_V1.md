@@ -268,14 +268,14 @@ Pendant un match organisé au lycée, des joueurs ou des supporters reprennent d
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
 | P01 — Noé | avance | Le profil de Noé ne mentionne pas une expression vestimentaire non conforme aux attentes masculines. Dans cette scène précise, aucun obstacle spécifique n’est identifié pour lui. |
-| P02 — Jade | avance | L’expression de genre de Jade n’est pas décrite comme particulièrement éloignée des attentes adressées aux filles. La situation ne crée donc pas, dans son profil actuel, de difficulté spécifique. |
+| P02 — Jade | avance | La remarque vise un élève dont la tenue est jugée inhabituelle pour son genre. La fiche de Jade ne décrit pas de difficulté vestimentaire comparable. Aucun obstacle supplémentaire lié à ce mécanisme n’est retenu pour elle. Son orientation ne renseigne pas sur sa façon de s’habiller. |
 | P03 — Sam | reste | Sam ne se reconnaît pas dans une organisation strictement binaire du genre. Une remarque imposant une tenue conforme au sexe supposé lui signifie que son expression doit être corrigée pour rester acceptable. |
-| P04 — Arthur | reste | Arthur porte parfois du vernis et pratique des activités jugées peu viriles. La remarque peut le viser directement et lui demander de renoncer à une part de son expression pour éviter les moqueries. |
-| P05 — Sofia | avance | Le profil de Sofia ne fait pas apparaître de difficulté particulière liée à son expression vestimentaire. Elle n’est pas directement freinée par cette scène. |
-| P06 — Mehdi | avance | Mehdi ne présente pas, dans son profil, une expression de genre particulièrement sanctionnée. L’obstacle ne lui est pas spécifique dans cette situation. |
-| P07 — Camille | avance | La situation ne porte pas sur l’aromantisme ou l’asexualité de Camille et son expression de genre n’est pas décrite comme non conforme. Elle avance. |
-| P08 — Lou | avance | Lou se définit comme une fille et son profil ne mentionne pas de tenue faisant l’objet d’un contrôle particulier. La situation ne l’expose pas spécifiquement. |
-| P09 — Inès | avance | L’expression vestimentaire d’Inès n’est pas identifiée comme un point de tension. Elle n’est pas directement concernée par l’injonction décrite. |
+| P04 — Arthur | reste | Arthur porte parfois du vernis. Il pourrait être l’élève visé par cette remarque : au lieu de recadrer les réactions hostiles, l’adulte lui conseillerait de modifier son apparence. Cette injonction à la conformité de genre peut servir de police de la masculinité, en rappelant aux garçons comment ils sont censés se présenter. |
+| P05 — Sofia | avance | La remarque impose des attentes vestimentaires liées au genre. La fiche de Sofia ne décrit pas de situation comparable. Aucun obstacle supplémentaire lié à cette forme de contrôle n’est retenu pour elle, sans exclure que les filles puissent aussi subir des injonctions vestimentaires. |
+| P06 — Mehdi | avance | La fiche de Mehdi ne décrit pas de difficulté liée à une tenue comparable. Se définir comme gay ne dit rien de la façon de s’habiller. Les attentes de virilité peuvent le concerner dans d’autres situations, mais aucun obstacle vestimentaire spécifique n’est retenu ici. |
+| P07 — Camille | avance | La remarque porte sur l’apparence de l’élève, non sur ses attirances. La fiche de Camille ne décrit pas de difficulté vestimentaire comparable. Aucun obstacle supplémentaire lié à ce mécanisme n’est retenu, sans présumer de ses goûts ni de sa réaction. |
+| P08 — Lou | avance | Lou se définit comme une fille et présente une variation intersexe. Cette caractéristique ne renseigne pas sur ses choix vestimentaires. Sa fiche ne décrit pas de difficulté comparable à celle du récit ; aucun obstacle supplémentaire lié à ce mécanisme n’est retenu. |
+| P09 — Inès | avance | Inès se définit comme bisexuelle. Cela ne renseigne pas sur ses choix vestimentaires. Sa fiche ne décrit pas de situation où sa tenue serait jugée inhabituelle pour son genre ; aucun obstacle supplémentaire lié à ce mécanisme n’est retenu ici. |
 
 ---
 
@@ -699,15 +699,15 @@ Une rumeur circule au lycée sur la relation amoureuse, la sexualité ou l’ide
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | Une rumeur peut révéler ou inventer des éléments sur la transition de Noé. Même inexacte, elle peut l’obliger à se justifier et attirer l’attention sur son corps ou ses documents. |
-| P02 — Jade | reste | La rumeur peut provoquer un outing ou rendre ses relations amicales suspectes. Jade perd le choix de parler elle-même de son orientation. |
-| P03 — Sam | reste | Une affirmation sur la non-binarité ou la pansexualité de Sam peut se propager sans que sa parole soit recherchée. Iel peut devoir corriger, confirmer ou se protéger. |
-| P04 — Arthur | reste | Une rumeur sur l’orientation d’Arthur peut partir de ses goûts et se répandre comme une vérité. Elle renforce la surveillance de sa masculinité. |
+| P01 — Noé | reste | Une rumeur pourrait porter sur la transition de Noé ou inventer des informations à son sujet. Même fausse, elle pourrait attirer une attention intrusive sur sa vie privée et créer une pression à se justifier. Noé n’a pas à confirmer ou démentir une information pour que les autres cessent de la relayer. |
+| P02 — Jade | reste | Jade n’a parlé de sa relation qu’à certaines personnes. Une rumeur pourrait révéler cette relation sans son accord ou déformer ce que les autres croient savoir. S’il s’agit d’une information vraie dévoilée sans son accord, on peut parler d’outing. Chaque personne qui la répète contribue à sa circulation ; Jade peut demander du soutien sans devoir s’expliquer devant le groupe. |
+| P03 — Sam | reste | La famille de Sam ne connaît pas sa non-binarité. Une rumeur sur son identité ou sa pansexualité pourrait circuler sans que Sam ait choisi d’en parler. Qu’elle soit exacte ou non, iel n’a pas à la confirmer ni à répondre à la curiosité des autres. |
+| P04 — Arthur | reste | Les activités et le vernis d’Arthur peuvent être utilisés à tort pour supposer son orientation. Si cette supposition est répétée comme une information, elle devient une rumeur. Cette forme de police de la masculinité peut renforcer la surveillance des comportements des garçons. Arthur n’a pas à prouver son orientation pour que la rumeur cesse. |
 | P05 — Sofia | avance | La carte porte ici sur la vie affective, sexuelle ou identitaire de l’élève lui-même. Le profil de Sofia ne fait pas apparaître une information particulière susceptible de constituer cet obstacle. |
-| P06 — Mehdi | reste | Une rumeur peut atteindre son équipe avant qu’il ait choisi d’y faire son coming out. Elle menace sa place dans le groupe et le contrôle de sa vie privée. |
+| P06 — Mehdi | reste | Mehdi n’a pas parlé de son orientation à ses coéquipiers. Une rumeur à ce sujet pourrait leur parvenir sans qu’il ait choisi de partager cette information. La répétition par plusieurs personnes rend la circulation plus difficile à maîtriser ; ses proches peuvent lui apporter du soutien. |
 | P07 — Camille | avance | La rumeur décrite vise principalement une orientation ou une identité supposée. Dans son profil actuel, Camille n’est pas directement placée sous cette forme particulière de rumeur. |
 | P08 — Lou | reste | Une rumeur sur le corps, le sexe ou l’intersexuation de Lou pourrait transformer une information médicale en curiosité collective. Elle porterait directement atteinte à son intimité. |
-| P09 — Inès | reste | Une rumeur sur sa bisexualité peut l’outer, sexualiser son orientation ou fragiliser son couple. La répétition par d’autres étend rapidement l’atteinte. |
+| P09 — Inès | reste | Une seule amie connaît la bisexualité d’Inès. Une rumeur à ce sujet pourrait révéler une information vraie sans son accord ou véhiculer des clichés sur sa sexualité. La répétition par d’autres peut étendre l’atteinte à sa vie privée. Ni son couple ni ses amitiés ne l’obligent à répondre. |
 
 ---
 

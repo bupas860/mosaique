@@ -168,3 +168,8 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - 67 propositions I08/I09/I10/I12–I16 intégrées, dont 38 adaptées. Cinq nouveaux cas réservés : I08/P03, I09/P03, I10/P08, I13/P09, I16/P03. Aucun changement de scénario, aucune décision modifiée. Les treize candidats I restants dépendent des arbitrages.
 - 533 décisions et 61 scènes inchangées ; 440 parties runtime, build, parité UI/moteur, navigation, Éléa, contrats UI et 67 essais Chromium ciblés réussis ; trois captures examinées. 253 cas passés sur cinq versions successives, non rejoués intégralement sur le dernier commit.
 - 191/261 candidats V/I intégrés ; 70 restants (8 à relire, 6 à adapter, 56 bloqués). Examiner les dépendances des 14 candidats V03/V15 avant intégration. Registres centraux 40–44. Aucun quiz, aucune publication ni validation externe.
+
+## Consolidation — sixième lot texte seul, 5 décembre
+- 13 propositions V03/V15 intégrées ; V15/P08 réservée à A05 (caractéristiques sexuées/données médicales non explicitement comprises dans la rumeur). 204/261 candidats V/I intégrés, 57 réservés en huit groupes ; registre 47. Ne pas confondre ces 57 clés avec tous les arbitrages transversaux.
+- 533 décisions, 61 scènes, règles inchangées ; 440 parties runtime, build, parité UI/moteur, navigation, Éléa, contrats UI et 13 essais Chromium ciblés réussis ; deux captures examinées. 266 cas réussis sur six versions successives, non rejoués intégralement sur le dernier commit.
+- Suite hors arbitrage : Repères et Mots utiles, puis fiches Situations. Aucun quiz, aucune publication ni validation externe.
