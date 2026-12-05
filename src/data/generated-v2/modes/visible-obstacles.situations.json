@@ -173,7 +173,7 @@
     "title": "La rumeur",
     "sceneType": "climate",
     "subfamily": "Numérique, outing et rumeurs",
-    "text": "Une rumeur circule au lycée sur la relation amoureuse, la sexualité ou l’identité d’un élève. Chaque personne qui la transmet affirme ne faire que répéter ce qu’elle a entendu.",
+    "text": "[Prénom] entend circuler au lycée une rumeur concernant la relation amoureuse, l’orientation sexuelle, l’identité de genre ou l’intimité corporelle d’un autre élève. Chaque personne qui la transmet affirme ne faire que répéter ce qu’elle a entendu.",
     "question": "Dans cette situation, que se passe-t-il pour [Prénom] ?",
     "mechanism": "Diffusion d’informations intimes, atteinte à la réputation et dilution de la responsabilité dans la chaîne de transmission.",
     "caution": "Cette carte se distingue de V14 : V14 porte sur la recherche et la supposition ; V15 porte sur la circulation d’une affirmation présentée comme établie.",

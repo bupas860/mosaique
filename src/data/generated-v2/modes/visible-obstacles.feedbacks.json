@@ -759,55 +759,55 @@
     "situationId": "V15",
     "characterId": "P01",
     "decision": "stay",
-    "explanation": "Une rumeur pourrait porter sur la transition de Noé ou inventer des informations à son sujet. Même fausse, elle pourrait attirer une attention intrusive sur sa vie privée et créer une pression à se justifier. Noé n’a pas à confirmer ou démentir une information pour que les autres cessent de la relayer."
+    "explanation": "En entendant cette rumeur, Noé observe que des informations intimes peuvent circuler sans l’accord de la personne concernée. Comme il choisit à qui parler de sa transition, ce climat pourrait rendre plus difficile la confiance dans la confidentialité des échanges. Rien ne dit qu’une rumeur le vise lui-même."
   },
   {
     "situationId": "V15",
     "characterId": "P02",
     "decision": "stay",
-    "explanation": "Jade n’a parlé de sa relation qu’à certaines personnes. Une rumeur pourrait révéler cette relation sans son accord ou déformer ce que les autres croient savoir. S’il s’agit d’une information vraie dévoilée sans son accord, on peut parler d’outing. Chaque personne qui la répète contribue à sa circulation ; Jade peut demander du soutien sans devoir s’expliquer devant le groupe."
+    "explanation": "Jade n’a parlé de sa relation qu’à certaines personnes. Entendre une rumeur concernant un autre élève peut lui faire mesurer le risque que sa propre relation soit révélée ou déformée. Il ne s’agit pas d’un outing de Jade dans cette scène, mais d’un climat qui peut limiter sa liberté de se confier."
   },
   {
     "situationId": "V15",
     "characterId": "P03",
     "decision": "stay",
-    "explanation": "La famille de Sam ne connaît pas sa non-binarité. Une rumeur sur son identité ou sa pansexualité pourrait circuler sans que Sam ait choisi d’en parler. Qu’elle soit exacte ou non, iel n’a pas à la confirmer ni à répondre à la curiosité des autres."
+    "explanation": "La famille de Sam ne connaît pas sa non-binarité. Entendre une rumeur intime sur un autre élève pourrait rendre plus incertaine la confidentialité de ses propres échanges. Iel n’a pas à confirmer ou démentir une information personnelle pour être respecté·e."
   },
   {
     "situationId": "V15",
     "characterId": "P04",
     "decision": "stay",
-    "explanation": "Les activités et le vernis d’Arthur peuvent être utilisés à tort pour supposer son orientation. Si cette supposition est répétée comme une information, elle devient une rumeur. Cette forme de police de la masculinité peut renforcer la surveillance des comportements des garçons. Arthur n’a pas à prouver son orientation pour que la rumeur cesse."
+    "explanation": "Arthur connaît les remarques homophobes liées à ses activités ou à son apparence. La circulation d’une rumeur intime sur un autre élève peut renforcer la pression liée aux suppositions sur sa propre orientation. Cette pression relève notamment de la police de la masculinité lorsque les rumeurs sanctionnent des façons d’être garçon jugées non conformes."
   },
   {
     "situationId": "V15",
     "characterId": "P05",
     "decision": "advance",
-    "explanation": "La carte porte ici sur la vie affective, sexuelle ou identitaire de l’élève lui-même. Le profil de Sofia ne fait pas apparaître une information particulière susceptible de constituer cet obstacle."
+    "explanation": "Sofia entend également une rumeur concernant un autre élève. Sa biographie ne permet pas de retenir ici un risque particulier lié à la confidentialité de sa propre orientation, de son identité de genre ou de son intimité corporelle. Elle peut refuser de relayer la rumeur. Avancer ne signifie pas qu’elle serait à l’abri de toute rumeur."
   },
   {
     "situationId": "V15",
     "characterId": "P06",
     "decision": "stay",
-    "explanation": "Mehdi n’a pas parlé de son orientation à ses coéquipiers. Une rumeur à ce sujet pourrait leur parvenir sans qu’il ait choisi de partager cette information. La répétition par plusieurs personnes rend la circulation plus difficile à maîtriser ; ses proches peuvent lui apporter du soutien."
+    "explanation": "Mehdi n’a pas parlé de son orientation à ses coéquipiers. Entendre circuler une rumeur intime sur un autre élève pourrait rendre plus incertaine sa maîtrise de cette information auprès de son équipe. Le récit ne dit pas que la rumeur le concerne directement."
   },
   {
     "situationId": "V15",
     "characterId": "P07",
-    "decision": "advance",
-    "explanation": "La rumeur décrite vise principalement une orientation ou une identité supposée. Dans son profil actuel, Camille n’est pas directement placée sous cette forme particulière de rumeur."
+    "decision": "stay",
+    "explanation": "Camille se définit comme aromantique et asexuelle ; sa famille n’en est pas informée. Entendre une rumeur intime sur un autre élève pourrait lui rappeler que des informations ou des suppositions peuvent circuler sans son accord. Ce climat peut fragiliser sa liberté de choisir à qui en parler, sans qu’une rumeur la vise effectivement."
   },
   {
     "situationId": "V15",
     "characterId": "P08",
     "decision": "stay",
-    "explanation": "Une rumeur sur le corps, le sexe ou l’intersexuation de Lou pourrait transformer une information médicale en curiosité collective. Elle porterait directement atteinte à son intimité."
+    "explanation": "Lou souhaite préserver la confidentialité de sa variation intersexe. La circulation d’une rumeur concernant l’intimité corporelle d’un autre élève pourrait rendre plus difficile la confiance dans la confidentialité de ses propres informations. Rien n’indique que les autres connaissent sa variation ni qu’une rumeur porte sur elle."
   },
   {
     "situationId": "V15",
     "characterId": "P09",
     "decision": "stay",
-    "explanation": "Une seule amie connaît la bisexualité d’Inès. Une rumeur à ce sujet pourrait révéler une information vraie sans son accord ou véhiculer des clichés sur sa sexualité. La répétition par d’autres peut étendre l’atteinte à sa vie privée. Ni son couple ni ses amitiés ne l’obligent à répondre."
+    "explanation": "Une seule amie proche connaît la bisexualité d’Inès. Entendre une rumeur intime sur un autre élève pourrait lui rappeler que des informations vraies ou des suppositions peuvent circuler sans son accord. Cela peut limiter sa liberté de choisir à qui parler de son orientation, sans que la rumeur la concerne directement."
   },
   {
     "situationId": "V16",

@@ -198,3 +198,6 @@ V13 devient une scène directe : la confidence du personnage est transmise à sa
 
 ## 5 décembre — A04 validé par le responsable
 N03/P07 : avance → reste ; la famille de Camille ne connaît pas son aromantisme et son asexualité. L'affichage sur l'ENT peut susciter des questions, sans révéler en lui-même une orientation. Une décision et une rétroaction modifiées, 532 autres préservées, récits et règles inchangés. Référence combinatoire historique Découverte/P07 recalculée (3963928). 440 parties runtime, sélection, contrôles publics et build réussis. Registres 71–72. A05–A15 réservés.
+
+## 5 décembre — A05 validé par le responsable
+V15 reste une scène de climat : le personnage entend une rumeur concernant un autre élève, portant éventuellement sur son intimité corporelle. Camille reste désormais ; Sofia avance. Neuf rétroactions individualisées, une décision modifiée. Récit et fiche publique alignés. 1156 lots communs valides, de quatre à huit situations différenciées et deux protections fixes. Règles inchangées ; références numériques de sélection actualisées. Comparaison des 533 décisions, 440 parties runtime, sélection, contrôles publics, build et neuf essais Chromium réussis. Registres 73–75. A06–A15 réservés.

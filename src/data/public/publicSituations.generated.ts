@@ -854,12 +854,12 @@ export const publicSituations = [
     "role": "obstacle",
     "illustrationFile": "v15.webp",
     "altText": "Dans un long couloir du lycée, une information est chuchotée puis répétée successivement à plusieurs groupes, formant une chaîne de transmission.",
-    "canonicalText": "Une rumeur circule au lycée sur la relation amoureuse, la sexualité ou l’identité d’un élève. Chaque personne qui la transmet affirme ne faire que répéter ce qu’elle a entendu.",
+    "canonicalText": "[Prénom] entend circuler au lycée une rumeur concernant la relation amoureuse, l’orientation sexuelle, l’identité de genre ou l’intimité corporelle d’un autre élève. Chaque personne qui la transmet affirme ne faire que répéter ce qu’elle a entendu.",
     "observe": [
-      "Une affirmation concernant une information intime passe d’une personne à une autre. Chaque relais présente son propre geste comme une simple répétition. La personne concernée n’est pas maîtresse de cette chaîne de transmission."
+      "Le personnage entend une affirmation concernant l’intimité d’un autre élève passer d’une personne à une autre. Chaque relais présente son propre geste comme une simple répétition. La personne concernée n’est pas maîtresse de cette chaîne de transmission."
     ],
     "focalAnalysis": [
-      "La circulation de la rumeur est directement observable. Le mécanisme principal associe diffusion d’informations intimes, atteinte à la réputation et dilution de la responsabilité. V15 se distingue de V14 : l’affirmation est ici répétée comme si elle était déjà établie."
+      "La circulation de la rumeur est directement observable. Le personnage n’en est pas la cible dans le récit ; la focale examine aussi ce que cette circulation peut changer dans la confiance envers son environnement. Le mécanisme principal associe diffusion d’informations intimes, atteinte à la réputation et dilution de la responsabilité. V15 se distingue de V14 : l’affirmation est ici répétée comme si elle était déjà établie."
     ],
     "whyItMatters": [
       "Chaque transmission peut élargir le cercle des destinataires et rend l’information plus difficile à reprendre. La rumeur peut être vraie, fausse ou déformée. Dans tous les cas, la personne peut être poussée à confirmer, démentir ou expliquer une relation, une sexualité ou une identité qu’elle n’avait pas choisi de rendre publique.",

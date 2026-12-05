@@ -90,6 +90,11 @@ for(const cid of Object.keys(scenes.V13.feedbacksByCharacter)){
 // A04 : cohérence de la confidentialité familiale de Camille.
 assert.equal(scenes.N03.feedbacksByCharacter.P07.decision,"stay");
 cases.push(["ordinary-norms","N03","P07","P04",390]);
+// A05 : exposition indirecte à la rumeur, interprétation différenciée.
+for(const cid of Object.keys(scenes.V15.feedbacksByCharacter)){
+ assert.equal(scenes.V15.feedbacksByCharacter[cid].decision,cid==="P05"?"advance":"stay");
+ cases.push(["discovery","V15",cid,cid==="P05"?"P07":"P05",cases.length%2===0?390:1440]);
+}
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
  const start=Number(process.env.FEEDBACK_CASE_START || 0);

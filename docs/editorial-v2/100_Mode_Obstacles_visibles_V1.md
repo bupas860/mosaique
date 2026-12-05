@@ -150,7 +150,7 @@ R = reste sur place ; A = avance. La matrice est une interprétation pédagogiqu
 | V12 — Mais tu es un garçon ou une fille ? | R | R | R | R | R | R | R | R | R |
 | V13 — La confidence transmise à la famille | R | R | R | R | R | R | R | R | R |
 | V14 — Ils cherchent à deviner | R | R | R | R | A | R | A | A | R |
-| V15 — La rumeur | R | R | R | R | A | R | A | R | R |
+| V15 — La rumeur | R | R | R | R | A | R | R | R | R |
 | V16 — L’insulte directe | R | R | R | R | R | R | A | R | R |
 
 ### Nombre de situations où chaque personnage reste sur place dans la banque complète
@@ -163,7 +163,7 @@ R = reste sur place ; A = avance. La matrice est une interprétation pédagogiqu
 | P04 — Arthur | 10 sur 16 | Exposition intermédiaire |
 | P05 — Sofia | 7 sur 16 | Exposition ciblée |
 | P06 — Mehdi | 10 sur 16 | Exposition intermédiaire |
-| P07 — Camille | 5 sur 16 | Exposition ciblée |
+| P07 — Camille | 6 sur 16 | Exposition ciblée |
 | P08 — Lou | 6 sur 16 | Exposition ciblée |
 | P09 — Inès | 11 sur 16 | Exposition forte dans ce mode |
 
@@ -683,7 +683,7 @@ Des élèves observent les vêtements, la voix, les amis ou les activités d’u
 
 #### Texte affiché au joueur
 
-Une rumeur circule au lycée sur la relation amoureuse, la sexualité ou l’identité d’un élève. Chaque personne qui la transmet affirme ne faire que répéter ce qu’elle a entendu.
+[Prénom] entend circuler au lycée une rumeur concernant la relation amoureuse, l’orientation sexuelle, l’identité de genre ou l’intimité corporelle d’un autre élève. Chaque personne qui la transmet affirme ne faire que répéter ce qu’elle a entendu.
 
 **Question : Dans cette situation, que se passe-t-il pour [Prénom] ?**
 
@@ -699,15 +699,15 @@ Une rumeur circule au lycée sur la relation amoureuse, la sexualité ou l’ide
 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
-| P01 — Noé | reste | Une rumeur pourrait porter sur la transition de Noé ou inventer des informations à son sujet. Même fausse, elle pourrait attirer une attention intrusive sur sa vie privée et créer une pression à se justifier. Noé n’a pas à confirmer ou démentir une information pour que les autres cessent de la relayer. |
-| P02 — Jade | reste | Jade n’a parlé de sa relation qu’à certaines personnes. Une rumeur pourrait révéler cette relation sans son accord ou déformer ce que les autres croient savoir. S’il s’agit d’une information vraie dévoilée sans son accord, on peut parler d’outing. Chaque personne qui la répète contribue à sa circulation ; Jade peut demander du soutien sans devoir s’expliquer devant le groupe. |
-| P03 — Sam | reste | La famille de Sam ne connaît pas sa non-binarité. Une rumeur sur son identité ou sa pansexualité pourrait circuler sans que Sam ait choisi d’en parler. Qu’elle soit exacte ou non, iel n’a pas à la confirmer ni à répondre à la curiosité des autres. |
-| P04 — Arthur | reste | Les activités et le vernis d’Arthur peuvent être utilisés à tort pour supposer son orientation. Si cette supposition est répétée comme une information, elle devient une rumeur. Cette forme de police de la masculinité peut renforcer la surveillance des comportements des garçons. Arthur n’a pas à prouver son orientation pour que la rumeur cesse. |
-| P05 — Sofia | avance | La carte porte ici sur la vie affective, sexuelle ou identitaire de l’élève lui-même. Le profil de Sofia ne fait pas apparaître une information particulière susceptible de constituer cet obstacle. |
-| P06 — Mehdi | reste | Mehdi n’a pas parlé de son orientation à ses coéquipiers. Une rumeur à ce sujet pourrait leur parvenir sans qu’il ait choisi de partager cette information. La répétition par plusieurs personnes rend la circulation plus difficile à maîtriser ; ses proches peuvent lui apporter du soutien. |
-| P07 — Camille | avance | La rumeur décrite vise principalement une orientation ou une identité supposée. Dans son profil actuel, Camille n’est pas directement placée sous cette forme particulière de rumeur. |
-| P08 — Lou | reste | Une rumeur sur le corps, le sexe ou l’intersexuation de Lou pourrait transformer une information médicale en curiosité collective. Elle porterait directement atteinte à son intimité. |
-| P09 — Inès | reste | Une seule amie connaît la bisexualité d’Inès. Une rumeur à ce sujet pourrait révéler une information vraie sans son accord ou véhiculer des clichés sur sa sexualité. La répétition par d’autres peut étendre l’atteinte à sa vie privée. Ni son couple ni ses amitiés ne l’obligent à répondre. |
+| P01 — Noé | reste | En entendant cette rumeur, Noé observe que des informations intimes peuvent circuler sans l’accord de la personne concernée. Comme il choisit à qui parler de sa transition, ce climat pourrait rendre plus difficile la confiance dans la confidentialité des échanges. Rien ne dit qu’une rumeur le vise lui-même. |
+| P02 — Jade | reste | Jade n’a parlé de sa relation qu’à certaines personnes. Entendre une rumeur concernant un autre élève peut lui faire mesurer le risque que sa propre relation soit révélée ou déformée. Il ne s’agit pas d’un outing de Jade dans cette scène, mais d’un climat qui peut limiter sa liberté de se confier. |
+| P03 — Sam | reste | La famille de Sam ne connaît pas sa non-binarité. Entendre une rumeur intime sur un autre élève pourrait rendre plus incertaine la confidentialité de ses propres échanges. Iel n’a pas à confirmer ou démentir une information personnelle pour être respecté·e. |
+| P04 — Arthur | reste | Arthur connaît les remarques homophobes liées à ses activités ou à son apparence. La circulation d’une rumeur intime sur un autre élève peut renforcer la pression liée aux suppositions sur sa propre orientation. Cette pression relève notamment de la police de la masculinité lorsque les rumeurs sanctionnent des façons d’être garçon jugées non conformes. |
+| P05 — Sofia | avance | Sofia entend également une rumeur concernant un autre élève. Sa biographie ne permet pas de retenir ici un risque particulier lié à la confidentialité de sa propre orientation, de son identité de genre ou de son intimité corporelle. Elle peut refuser de relayer la rumeur. Avancer ne signifie pas qu’elle serait à l’abri de toute rumeur. |
+| P06 — Mehdi | reste | Mehdi n’a pas parlé de son orientation à ses coéquipiers. Entendre circuler une rumeur intime sur un autre élève pourrait rendre plus incertaine sa maîtrise de cette information auprès de son équipe. Le récit ne dit pas que la rumeur le concerne directement. |
+| P07 — Camille | reste | Camille se définit comme aromantique et asexuelle ; sa famille n’en est pas informée. Entendre une rumeur intime sur un autre élève pourrait lui rappeler que des informations ou des suppositions peuvent circuler sans son accord. Ce climat peut fragiliser sa liberté de choisir à qui en parler, sans qu’une rumeur la vise effectivement. |
+| P08 — Lou | reste | Lou souhaite préserver la confidentialité de sa variation intersexe. La circulation d’une rumeur concernant l’intimité corporelle d’un autre élève pourrait rendre plus difficile la confiance dans la confidentialité de ses propres informations. Rien n’indique que les autres connaissent sa variation ni qu’une rumeur porte sur elle. |
+| P09 — Inès | reste | Une seule amie proche connaît la bisexualité d’Inès. Entendre une rumeur intime sur un autre élève pourrait lui rappeler que des informations vraies ou des suppositions peuvent circuler sans son accord. Cela peut limiter sa liberté de choisir à qui parler de son orientation, sans que la rumeur la concerne directement. |
 
 ---
 

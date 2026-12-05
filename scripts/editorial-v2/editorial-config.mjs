@@ -143,9 +143,9 @@ export const SOURCE_FILES = [
 ];
 
 export const EXPECTED_SELECTION_COUNTS = {
-  "visible-obstacles": { thematic: 1300, allCharacters: 1150 },
+  "visible-obstacles": { thematic: 1300, allCharacters: 1156 },
   "ordinary-norms": { thematic: 63, P01: 63, P02: 63, P03: 63, P04: 60, P05: 63, P06: 63, P07: 63, P08: 63, P09: 63 },
   "invisible-effects": { thematic: 1148, P01: 1148, P02: 1118, P03: 1148, P04: 803, P05: 1138, P06: 968, P07: 1148, P08: 1148, P09: 1148 },
   intersectionalities: { XP01: 1839, XP02: 1838, XP03: 895, XP04: 917, XP05: 895, XP06: 895, XP07: 889, XP08: 1811 },
-  discovery: { P01: 27302144, P02: 11600200, P03: 36676512, P04: 3690720, P05: 15124060, P06: 9856524, P07: 3963928, P08: 17196360, P09: 27975472 },
+  discovery: { P01: 27302144, P02: 11600200, P03: 36676512, P04: 3690720, P05: 15124060, P06: 9856524, P07: 4454280, P08: 17196360, P09: 27975472 },
 };
