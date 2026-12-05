@@ -717,20 +717,7 @@
             "content": [
               {
                 "type": "text",
-                "text": "Une notice atteste un mémoire de DIU de Patrick Papazian intitulé "
-              },
-              {
-                "type": "emphasis",
-                "children": [
-                  {
-                    "type": "text",
-                    "text": "Coming-in : prise de conscience d’une orientation homosexuelle : affects associés, conséquences sur la sexualité"
-                  }
-                ]
-              },
-              {
-                "type": "text",
-                "text": " (2005). Le texte intégral n’a pas été retrouvé dans une archive universitaire publique lors de la recherche. Le titre et la date sont documentés ; une première occurrence absolue ou une « invention » ne le sont pas."
+                "text": "Une référence secondaire signale un mémoire de Patrick Papazian portant le terme « coming-in » dans son titre, daté de 2005. La notice et le mémoire n’ont pas pu être vérifiés lors du contrôle documentaire. L’origine du terme reste donc non établie."
               }
             ]
           },
@@ -775,7 +762,7 @@
                 [
                   {
                     "type": "text",
-                    "text": "Un mémoire de 2005 portant « coming-in » dans son titre est bibliographiquement attesté ; les travaux de Chetcuti-Osorovitz documentent l’autonomination."
+                    "text": "Les travaux de Chetcuti-Osorovitz documentent l’autonomination ; l’attribution du mémoire de 2005 reste à vérifier."
                   }
                 ]
               ],
@@ -1961,7 +1948,7 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "Papazian, P. (2005). "
+                      "text": "Papazian, P. (2005, date signalée). "
                     },
                     {
                       "type": "emphasis",
@@ -1974,7 +1961,7 @@
                     },
                     {
                       "type": "text",
-                      "text": ". Mémoire de DIU de sexologie, 91 p. Notice : https://catalogue.bigtata.org/cgi-bin/koha/opac-detail.pl?biblionumber=3282"
+                      "text": ". Référence secondaire, notice et mémoire non vérifiés ; piste de recherche : https://catalogue.bigtata.org/cgi-bin/koha/opac-detail.pl?biblionumber=3282"
                     }
                   ]
                 }
@@ -2973,7 +2960,7 @@
             "content": [
               {
                 "type": "text",
-                "text": "Papazian, P. (2005). "
+                "text": "Papazian, P. (2005, date signalée). "
               },
               {
                 "type": "emphasis",
@@ -2986,7 +2973,7 @@
               },
               {
                 "type": "text",
-                "text": ". Mémoire de DIU de sexologie, 91 p. Notice : https://catalogue.bigtata.org/cgi-bin/koha/opac-detail.pl?biblionumber=3282"
+                "text": ". Référence secondaire, notice et mémoire non vérifiés ; piste de recherche : https://catalogue.bigtata.org/cgi-bin/koha/opac-detail.pl?biblionumber=3282"
               }
             ]
           }
@@ -3327,5 +3314,5 @@
       "Effets invisibles"
     ]
   },
-  "contentHash": "6b2a1ab6589633961e3e23663f7e0cc16dc775b5c77bd915587f64d95b33d4ba"
+  "contentHash": "49645205ba7cc780679ea873908b4062b1d1b3872f5161c9d801ef1640f6038e"
 }

@@ -15,7 +15,7 @@
     "situationId": "V01",
     "characterId": "P03",
     "decision": "stay",
-    "explanation": "Les amis de Sam respectent son identité non binaire. Mais dans cette cour, le jeu utilise une identité LGBT+ pour se moquer. Sam pourrait craindre que d’autres identités soient également tournées en ridicule."
+    "explanation": "Les amis de Sam respectent son identité non binaire. Dans cette cour, l'homosexualité sert de motif de moquerie. Sam pourrait craindre que d'autres orientations ou identités soient également tournées en ridicule."
   },
   {
     "situationId": "V01",
@@ -45,7 +45,7 @@
     "situationId": "V01",
     "characterId": "P08",
     "decision": "advance",
-    "explanation": "Lou est une fille intersexe et souhaite garder cette information privée. Le jeu ne parle pas de cette caractéristique et ne la révèle pas. Dans ce scénario, aucun obstacle supplémentaire n’est retenu pour elle, sans que cela rende la plaisanterie acceptable."
+    "explanation": "Lou se définit comme une fille. Elle présente une variation intersexe et souhaite garder cette information privée. Le jeu ne mentionne pas cette caractéristique. Aucun obstacle spécifique supplémentaire n’est retenu pour elle dans cette scène ; cela ne rend pas la plaisanterie acceptable."
   },
   {
     "situationId": "V01",

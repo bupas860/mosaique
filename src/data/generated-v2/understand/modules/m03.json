@@ -362,7 +362,7 @@
           },
           {
             "type": "text",
-            "text": " est une garantie due à tous. Une "
+            "text": " est une prérogative ou une garantie reconnue par un cadre juridique, dont le champ et les conditions d’exercice peuvent varier. Une "
           },
           {
             "type": "strong",
@@ -1156,7 +1156,7 @@
             "content": [
               {
                 "type": "text",
-                "text": "N12 sépare nom et prénom administratifs, prénom de la vie scolaire, informations accessibles à la famille et informations réservées. Tous les personnages avancent. La protection est anticipée, transparente et non conditionnée à une confession. Elle montre comment une organisation peut redistribuer la capacité d’agir."
+                "text": "N12 sépare nom et prénom administratifs, prénom de la vie scolaire, informations accessibles à la famille et informations réservées. Tous les personnages avancent. La procédure décrite anticipe la circulation des informations et ne demande aucune confidence personnelle. Elle peut rendre les accès plus prévisibles et illustre comment une organisation peut redistribuer la capacité d’agir. Les habilitations effectives restent à vérifier dans une situation réelle."
               }
             ]
           },
@@ -3140,5 +3140,5 @@
       "Normes ordinaires"
     ]
   },
-  "contentHash": "5b851dfe80fc86741a172cd03c7d9d81a89d4707d334e2cf9671710cdf727464"
+  "contentHash": "82bb53e08241e44a154d2dbcd01f90ff43bc6a6aa9e7fe48cd6b5ad3129a50ec"
 }

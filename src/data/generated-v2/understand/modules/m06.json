@@ -944,7 +944,7 @@
             "content": [
               {
                 "type": "text",
-                "text": "L’ENT partage un intitulé avec le compte familial. La situation varie selon les informations déjà connues dans le profil. Le levier consiste à examiner finalité, destinataires, nécessité et options de visibilité, non à promettre une confidentialité absolue."
+                "text": "L’ENT partage un intitulé avec le compte familial. L’intitulé révèle une participation à l’activité, non une orientation ou une identité certaine. Les risques diffèrent selon les informations connues de la famille et les souhaits du personnage ; une information déjà connue ne vaut pas accord pour toute nouvelle transmission. Le levier consiste à examiner finalité, destinataires, nécessité et options de visibilité, non à promettre une confidentialité absolue."
               }
             ]
           },
@@ -984,7 +984,7 @@
             "content": [
               {
                 "type": "text",
-                "text": "La protection repose sur la distinction des données, les habilitations et l’information de l’élève. Elle illustre la minimisation et la prévisibilité. Elle ne vaut pas audit de sécurité informatique."
+                "text": "La procédure distingue les données et les catégories de destinataires et informe l’élève. Elle vise une meilleure maîtrise de la circulation des informations ; elle ne démontre pas à elle seule que les habilitations techniques sont correctement configurées. Elle illustre la minimisation et la prévisibilité. Elle ne vaut pas audit de sécurité informatique."
               }
             ]
           },
@@ -3116,5 +3116,5 @@
       "Normes ordinaires"
     ]
   },
-  "contentHash": "0d92c760b05f67fa164c4bb1376ea355b2169171f1120400764da171588fc3ea"
+  "contentHash": "fdb08b3fec57eabc06d068e4f663714b2ad435c43c2d033de304943f4a0f1316"
 }

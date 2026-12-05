@@ -44,7 +44,7 @@ Il peut être indirect, diffus ou médié par des représentations et des antici
 
 ### I01 — Sensibiliser par la peur
 
-Une séance présente longuement le harcèlement, les agressions, les discriminations, la souffrance psychologique et le risque suicidaire, sans exemple de relation heureuse, de soutien, de réussite ou de vie ordinaire. L’intention de sensibiliser aux violences est légitime. Cependant, le cadrage exclusivement misérabiliste peut laisser entendre qu’une vie LGBT+ est nécessairement définie par la peur et l’échec.
+Une séance présente longuement le harcèlement, les agressions, les discriminations, la souffrance psychologique et le risque suicidaire, sans exemple de relation heureuse, de soutien, de réussite ou de vie ordinaire. Sensibiliser aux violences est un objectif légitime ; le récit ne permet pas de connaître précisément l’intention de l’enseignant. Cependant, le cadrage exclusivement misérabiliste peut laisser entendre qu’une vie LGBT+ est nécessairement définie par la peur et l’échec.
 
 L’analyse ne demande donc pas de taire les violences. Elle demande quelles autres ressources narratives accompagnent leur étude.
 
@@ -189,7 +189,7 @@ La séance équilibrée n’efface pas les violences. Elle les replace parmi des
 
 ### I16 — pluraliser la masculinité
 
-Les supports valorisent presque toujours des garçons virils, compétitifs, sportifs, sûrs d’eux et attirés par les filles. Les garçons sensibles, créatifs ou peu compétitifs sont faibles ou comiques. La carte permet à Arthur de rencontrer un obstacle réel sans lui attribuer une identité LGBT+. Elle montre que la position face à une norme n’est pas réductible à une identité de groupe.
+Les supports valorisent presque toujours des garçons virils, compétitifs, sportifs, sûrs d’eux et attirés par les filles. Les garçons sensibles, créatifs ou peu compétitifs sont rarement représentés autrement que comme faibles ou comiques. La carte retient un obstacle pour Arthur sans lui attribuer une identité LGBT+ : la police de la masculinité, c’est-à-dire la pression exercée pour que les garçons correspondent à un modèle attendu. Elle montre que la position face à une norme n’est pas réductible à une identité de groupe.
 
 ### Frontières entre les modes
 
@@ -223,7 +223,7 @@ Présenter des personnes minoritaires dans des rôles multiples : protagonistes 
 
 ### Articuler risques et capacité d’agir
 
-Les violences doivent être nommées avec des ressources, des protections, des personnes de soutien et des possibilités d’action. Une telle articulation n’édulcore pas le problème ; elle empêche le fatalisme et clarifie les réponses disponibles.
+Les violences doivent être nommées avec des ressources, des protections, des personnes de soutien et des possibilités d’action. Une telle articulation n’édulcore pas le problème ; elle vise à limiter un cadrage fataliste et clarifie les réponses disponibles.
 
 ### Protéger le contrôle de l’information
 
@@ -247,7 +247,7 @@ Une révision professionnelle peut partir de formulations telles que : « ce sup
 |---|---|---|---|
 | Moscovici, *La psychanalyse, son image et son public* (1961). | Texte original | Représentations socialement élaborées et partagées. | Ne réduit pas la représentation à une image privée. |
 | Goffman, *Frame Analysis* (1974) ; Entman, [1993](https://doi.org/10.1111/j.1460-2466.1993.tb01304.x). | Monographie et article théorique | Cadres, sélection et saillance. | Ne mesurent pas seuls l’effet d’un support scolaire. |
-| Tuchman, [1978](https://doi.org/10.1007/978-1-349-62397-6_9). | Chapitre de recherche | Absence, trivialisation et condamnation des femmes dans les médias. | Extension à d’autres objets annoncée et prudente. |
+| Tuchman, 1978 ([réédition 2000](https://doi.org/10.1007/978-1-349-62397-6_9)). | Chapitre de recherche | Absence, trivialisation et condamnation des femmes dans les médias. | Extension à d’autres objets annoncée et prudente. |
 | Kanter, *Men and Women of the Corporation* (1977). | Monographie organisationnelle | Visibilité et isolement dans des configurations déséquilibrées. | Le tokenisme ne désigne pas toute présence unique. |
 | Meyer, [2003](https://doi.org/10.1037/0033-2909.129.5.674). | Revue théorique et empirique | Anticipation et dissimulation dans le stress minoritaire. | Modèle initial LGB ; aucun diagnostic individuel. |
 | Schiappa, Gregg et Hewes, [2005](https://doi.org/10.1080/0363775052000342544) ; Gomillion et Giuliano, [2011](https://doi.org/10.1080/00918369.2011.546729). | Études sur les médias | Effets possibles sur attitudes et trajectoires perçues. | Ne valident ni un curriculum entier ni Mosaïque. |

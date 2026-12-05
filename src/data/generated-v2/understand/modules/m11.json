@@ -1021,7 +1021,7 @@
             "content": [
               {
                 "type": "text",
-                "text": "Toute pédagogie sélectionne des contenus et des critères. Une approche critique devient dogmatique si elle impose la conclusion, disqualifie toute question ou dissimule sa propre position. Elle s’en distingue en rendant visibles son cadre, ses sources, ses limites et les conditions d’un désaccord argumenté. Elle n’impose aucun engagement militant personnel. Les droits et faits établis ne sont cependant pas soumis à un vote de préférence."
+                "text": "Toute pédagogie sélectionne des contenus et des critères. Une approche critique devient dogmatique si elle impose la conclusion, disqualifie toute question ou dissimule sa propre position. Elle s’en distingue en rendant visibles son cadre, ses sources, ses limites et les conditions d’un désaccord argumenté. Elle n’impose aucun engagement militant personnel. Le droit positif peut être étudié et discuté comme objet juridique ; les faits doivent être examinés à partir de sources. La dignité et le respect dus aux personnes ne sont pas soumis à un vote."
               }
             ]
           },
@@ -3249,5 +3249,5 @@
       "Les quatre focales"
     ]
   },
-  "contentHash": "12c427cbefb2486b16e729e36cd8c11398f0ad32c5762092e6b36e385ad6be54"
+  "contentHash": "0d4d6630db15749eca6f9a5a437834799557b4a6abe63f954996566071e26e4f"
 }

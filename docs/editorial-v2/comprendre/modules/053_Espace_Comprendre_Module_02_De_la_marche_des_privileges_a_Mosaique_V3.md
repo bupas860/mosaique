@@ -92,9 +92,9 @@ La question n’est donc pas seulement : « l’exercice suscite-t-il une prise 
 
 ### Un Power Shuffle publié au début des années 1990
 
-Une source bibliographique identifiable atteste un chapitre intitulé **Power Shuffle**, crédité à Harrison Simms, Hugh Vasquez et Ricky Sherover dans l’ouvrage d’Allan Creighton et Paul Kivel, *Helping Teens Stop Violence*. L’édition vérifiée est généralement datée de 1992, même si certains manuels ultérieurs citent 1990.
+Des références bibliographiques et des textes ultérieurs signalent un chapitre intitulé **Power Shuffle**, attribué à Harrison Simms, Hugh Vasquez et Ricky Sherover dans l’ouvrage d’Allan Creighton et Paul Kivel, *Helping Teens Stop Violence*. L’édition de 1992 est signalée par des notices historiques ; l’attribution du chapitre n’a pas été vérifiée sur l’édition originale.
 
-Le protocole décrit dans des publications universitaires n’est pas la marche cumulative la plus connue aujourd’hui. Les personnes correspondant à une catégorie traversent la salle, se tournent vers celles restées de l’autre côté, observent silencieusement la composition des deux groupes, puis reviennent avant l’énoncé suivant. L’activité montre successivement des appartenances, des positions d’initié ou d’extérieur et des relations de pouvoir ([Kivel & Kivel, 1999](https://www.nrpa.org/globalassets/journals/schole/1999/schole-volume-14-pp-69-89.pdf) ; [Acevedo et al., 2015](https://integral-review.org/issues/vol_11_no_1_acevedo_et_al_positionality_as_knowledge.pdf)).
+Le protocole décrit dans des publications universitaires n’est pas la marche cumulative la plus connue aujourd’hui. Les personnes correspondant à une catégorie traversent la salle, se tournent vers celles restées de l’autre côté, observent silencieusement la composition des deux groupes, puis reviennent avant l’énoncé suivant. L’activité montre successivement des appartenances, des positions d’initié ou d’extérieur et des relations de pouvoir ([Kivel & Yaffee, 1999](https://www.nrpa.org/globalassets/journals/schole/1999/schole-volume-14-pp-69-89.pdf) ; [Acevedo et al., 2015](https://integral-review.org/issues/vol_11_no_1_acevedo_et_al_positionality_as_knowledge.pdf)).
 
 ### Une origine antérieure plausible, mais non démontrée
 
@@ -114,7 +114,7 @@ Ses formulations ont largement circulé. De nombreuses marches reprennent des th
 
 ### Power Walk, rôles fictifs et autres branches
 
-Le terme **Power Walk** désigne parfois une variante à personnages fictifs. Des participants reçoivent des cartes de rôle, puis avancent selon l’accès attribué à des droits, des ressources ou des décisions. Des ressources de l’ONUDC recommandent explicitement cette méthode pour éviter l’embarras lié aux informations personnelles ([ONUDC](https://www.unodc.org/e4j/fr/integrity-ethics/module-9/exercises.html)). D’autres manuels l’emploient pour analyser genre, handicap, statut social ou vulnérabilité climatique ([JLI, 2019](https://jliflc.com/wp-content/uploads/2019/06/Power-Walk.pdf)).
+Le terme **Power Walk** désigne parfois une variante à personnages fictifs. Des participants reçoivent des cartes de rôle, puis avancent selon l’accès attribué à des droits, des ressources ou des décisions. Un guide de l’ONUDC destiné à l’enseignement supérieur propose cette méthode pour limiter la gêne liée aux informations personnelles ([ONUDC](https://www.unodc.org/e4j/fr/integrity-ethics/module-9/exercises.html)). D’autres manuels l’emploient pour analyser genre, handicap, statut social ou vulnérabilité climatique ([Episcopal Relief & Development, sans date indiquée](https://jliflc.com/wp-content/uploads/2019/06/Power-Walk.pdf)).
 
 Cette branche partage avec Mosaïque le recours à la fiction. Elle n’autorise pas à présenter le jeu comme son adaptation directe : les généalogies restent incertaines et les modes d’interaction diffèrent.
 
@@ -122,7 +122,7 @@ Cette branche partage avec Mosaïque le recours à la fiction. Elle n’autorise
 
 Les marches cherchent généralement à rendre des privilèges perceptibles, soutenir l’auto-réflexion, montrer la diversité d’un groupe et introduire une discussion sur le pouvoir. Plusieurs études rapportent des effets jugés positifs, mais leur portée doit être calibrée.
 
-Une étude brésilienne de 2022 porte sur quatorze lycéens. Elle observe une relation entre leur position finale, leur estimation préalable et leur auto-perception sociale ; les auteurs décrivent aussi des émotions et des réflexions sur les inégalités ([Macedo et al., 2022](https://www.scielo.br/j/edreal/a/YqSYvz3rWTfC9R3qMpmNZwF/?format=pdf&lang=en)). Une étude pilote de 2017 recueille les réponses de dix-huit étudiants en pharmacie sur vingt-trois et rapporte une hausse de la conscience du privilège et de l’empathie déclarée ([Jacob et al., 2017](https://doi.org/10.1002/jppr.1322)). Une étude d’amélioration de qualité publiée en 2024 mesure, auprès de vingt et un étudiants en pré-santé, une évolution de la conscience déclarée de certains privilèges après une marche modifiée ([Brown et al., 2024](https://scholarworks.iu.edu/journals/index.php/josotl/article/view/35597)).
+Une étude brésilienne de 2022 porte sur quatorze lycéens. Les auteurs comparent les positions finales et les estimations préalables ; ils rapportent une association entre l’estimation préalable de la position et l’auto-perception sociale, ainsi que des émotions et des réflexions sur les inégalités ([Macedo et al., 2022](https://www.scielo.br/j/edreal/a/YqSYvz3rWTfC9R3qMpmNZwF/?format=pdf&lang=en)). Dans une étude pilote de 2017, dix-huit étudiants en pharmacie sur vingt-trois répondent à un questionnaire après la marche. Certains déclarent mieux comprendre les différences de privilèges et anticipent une amélioration de leurs interactions professionnelles ; il ne s’agit pas d’une mesure indépendante d’une progression de l’empathie ([Jacob et al., 2017](https://doi.org/10.1002/jppr.1322)). Une étude pilote pré/post immédiat publiée en 2024 auprès de vingt et un étudiants du supérieur rapporte des changements dans certaines perceptions déclarées après une activité de comparaison de scores, une discussion et un apport théorique. Une incohérence entre le résumé et un tableau des résultats invite à ne pas retenir une conclusion de significativité pour la comparaison concernée ([Brown et al., 2024](https://scholarworks.iu.edu/journals/index.php/josotl/article/view/35597)).
 
 Ces travaux montrent qu’une activité peut déclencher attention, surprise ou réévaluation. Ils ne démontrent pas un changement professionnel durable. Les échantillons sont petits, les contextes particuliers, les mesures souvent immédiates et déclaratives.
 
@@ -136,11 +136,11 @@ Cette conclusion ne vaut pas automatiquement pour toute marche, tout public ou t
 
 Dans une marche autobiographique, le corps devient une réponse publique. Les énoncés peuvent porter sur l’orientation sexuelle, les violences, la pauvreté, le handicap, l’addiction familiale ou la santé mentale. Même lorsqu’un participant peut rester immobile, son choix est contraint : bouger peut dévoiler ; ne pas bouger peut obliger à dissimuler.
 
-Le guide de l’University of British Columbia reconnaît ce risque et réserve la variante corporelle aux groupes disposant d’une confiance suffisante. Il avertit aussi que honte, culpabilité, peur et colère peuvent apparaître et que la position finale ne restitue pas la complexité intersectionnelle des vies ([UBC, variation 1](https://timeandplace.ubc.ca/user-guide/theme-ii/privilege-walk-version-1/)). Sa variation 2 utilise des réponses individuelles et une distribution anonyme des scores. Elle réduit l’exposition, mais conserve une échelle globale et reconnaît que les réactions émotionnelles subsistent.
+Le guide de l’University of British Columbia reconnaît ce risque et réserve la variante corporelle aux groupes disposant d’une confiance suffisante. Il avertit aussi que honte, culpabilité, peur et colère peuvent apparaître et que la position finale ne restitue pas la complexité intersectionnelle des vies ([UBC, variation 1](https://timeandplace.ubc.ca/user-guide/theme-ii/privilege-walk-version-1/)). Sa variation 2 utilise des réponses individuelles et une distribution anonyme des scores. Elle vise à limiter l’exposition directe, mais conserve une échelle globale et reconnaît que les réactions émotionnelles subsistent. Ce guide ne démontre ni l’efficacité ni la sécurité de Mosaïque.
 
 ### Personnes transformées en supports pédagogiques
 
-Lorsque les positions finales deviennent visibles, les participants placés à l’arrière peuvent être observés comme les représentants de la marginalisation. Une critique de praticienne souligne que leurs histoires servent alors à l’apprentissage des personnes situées à l’avant, sans qu’ils aient nécessairement choisi ce rôle ([Bolger, 2020](https://medium.com/@MegB/why-i-dont-won-t-facilitate-privilege-walks-anymore-and-what-i-do-instead-380c95490e10)). Ce retour ne permet pas de mesurer une fréquence, mais décrit un risque éthique cohérent avec le protocole.
+Lorsque les positions finales deviennent visibles, les participants placés à l’arrière peuvent être observés comme les représentants de la marginalisation. Une critique de praticienne souligne que leurs histoires servent alors à l’apprentissage des personnes situées à l’avant, sans qu’ils aient nécessairement choisi ce rôle ([Bolger, 2018](https://medium.com/@MegB/why-i-dont-won-t-facilitate-privilege-walks-anymore-and-what-i-do-instead-380c95490e10)). Ce retour ne permet pas de mesurer une fréquence, mais décrit un risque éthique cohérent avec le protocole.
 
 ### Addition et aplatissement
 
@@ -154,7 +154,7 @@ Dundon et ses collègues parlent de **slippage** lorsque des rapports historique
 
 ### Simulation et empathie
 
-Les variantes à rôles fictifs évitent le dévoilement autobiographique, mais certaines promettent de « ressentir ce que vit » une autre personne. Cette promesse est excessive. Un rôle condense quelques informations sélectionnées par des auteurs ; le participant les interprète avec son propre cadre. L’exercice peut soutenir une prise de perspective, pas reproduire un vécu.
+Les variantes à rôles fictifs ne demandent pas aux participants de répondre à partir de leur propre histoire. Elles visent à limiter les risques de dévoilement, sans exclure une projection personnelle ou une confidence spontanée. Certaines promettent toutefois de « ressentir ce que vit » une autre personne. Cette promesse est excessive. Un rôle condense quelques informations sélectionnées par des auteurs ; le participant les interprète avec son propre cadre. L’exercice peut soutenir une prise de perspective, pas reproduire un vécu.
 
 Mosaïque adopte la même prudence : le joueur suit un parcours fictif et enquête sur des effets possibles. L’empathie peut apparaître ; elle reste subordonnée à l’analyse et à l’action.
 
@@ -241,34 +241,34 @@ Le formateur doit accueillir le désaccord sans ramener la discussion à une com
 
 ## Textes originaux et premières traces
 
-- Creighton, A. & Kivel, P. (dir.) (1992). *Helping Teens Stop Violence: A Practical Guide for Counselors, Educators, and Parents*. Hunter House. Chapitre « Power Shuffle » crédité à H. Simms, H. Vasquez et R. Sherover.
+- Creighton, A. & Kivel, P. (1992). *Helping Teens Stop Violence: A Practical Guide for Counselors, Educators, and Parents*. Hunter House. Chapitre « Power Shuffle » attribué à H. Simms, H. Vasquez et R. Sherover dans des références ultérieures ; édition originale du chapitre non vérifiée.
 - McIntosh, P. (1988). [White Privilege and Male Privilege: A Personal Account of Coming to See Correspondences Through Work in Women’s Studies](https://www.nationalseedproject.org/Key-SEED-Texts/white-privilege-and-male-privilege). Working Paper 189, Wellesley Centers for Women.
 - McIntosh, P. (1989). [White Privilege: Unpacking the Invisible Knapsack](https://www.nationalseedproject.org/key-seed-texts/white-privilege-unpacking-the-invisible-knapsack). *Peace and Freedom*.
 
 ## Recherches scientifiques et universitaires
 
 - Acevedo, S. M. et al. (2015). [Positionality as Knowledge: From Pedagogy to Praxis](https://integral-review.org/issues/vol_11_no_1_acevedo_et_al_positionality_as_knowledge.pdf). *Integral Review*, 11(1).
-- Brown, E. A., Anspach, G. B., Vaught, E., Brigham, L. A. & White, B. (2024). [Educating Students about Personal Privilege through an Interactive Modified Privilege Walk](https://scholarworks.iu.edu/journals/index.php/josotl/article/view/35597). *Journal of the Scholarship of Teaching and Learning*, 24(3).
+- Brown, E. A., Anspach, G. B., Vaught, E., Brigham, L. A. & White, B. (2024). [Educating Students about Personal Privilege as a Social Determinant of Health through an Interactive Modified Privilege Walk: A Pilot and Quality Improvement Study](https://scholarworks.iu.edu/journals/index.php/josotl/article/view/35597). *Journal of the Scholarship of Teaching and Learning*, 24(3).
 - Dundon, A., Stoddard, E., Pfeifer, G. & Noyola, N. (2024). [The Limits of White Privilege Pedagogy: A Reflective Essay on Using Privilege Walks in the College Classroom](https://files.eric.ed.gov/fulltext/EJ1425151.pdf). *Journal of the Scholarship of Teaching and Learning*, 24(1), 76–100. DOI: [10.14434/josotl.v24i1.34707](https://doi.org/10.14434/josotl.v24i1.34707).
 - Jacob, S. A., Palanisamy, U. D. & Chung, C. M. C. (2017). Perception of a Privilege Walk Activity and Its Impact on Pharmacy Students’ Views on Social Justice in a Service Learning Elective: A Pilot Study. *Journal of Pharmacy Practice and Research*, 47(6), 449–456. DOI: [10.1002/jppr.1322](https://doi.org/10.1002/jppr.1322).
-- Kivel, B. D. & Kivel, P. (1999). [Critical Thinking and Empathy as Necessary Components of Social Responsibility](https://www.nrpa.org/globalassets/journals/schole/1999/schole-volume-14-pp-69-89.pdf). *Schole*, 14, 69–89.
+- Kivel, B., & Yaffee, R. (1999). [Social Responsibility Revisited: Critical Thinking and Empathy as Necessary Components of Social Change](https://www.nrpa.org/globalassets/journals/schole/1999/schole-volume-14-pp-69-89.pdf). *Schole*, 14(1), 69–89. DOI : https://doi.org/10.1080/1937156X.1999.11949441.
 - Macedo, A. R. de et al. (2022). [High School Students’ Emotion and Perception on the Privilege Walk](https://www.scielo.br/j/edreal/a/YqSYvz3rWTfC9R3qMpmNZwF/?format=pdf&lang=en). *Educação & Realidade*, 47, e108437. DOI: [10.1590/2175-6236108437vs02](https://doi.org/10.1590/2175-6236108437vs02).
 - Siliman, S. & Kearns, K. (2020). [Intersectional Approaches to Teaching about Privileges](https://radicalteacher.library.pitt.edu/ojs/radicalteacher/article/view/695). *Radical Teacher*, 116, 47–54. DOI: [10.5195/rt.2020.695](https://doi.org/10.5195/rt.2020.695).
 
 ## Sources institutionnelles et guides de facilitation
 
-- Joint Learning Initiative on Faith & Local Communities (2019). [Power Walk](https://jliflc.com/wp-content/uploads/2019/06/Power-Walk.pdf).
+- Episcopal Relief & Development (sans date indiquée). [Power Walk](https://jliflc.com/wp-content/uploads/2019/06/Power-Walk.pdf).
 - Office des Nations unies contre la drogue et le crime. [Role Play: The Power Walk](https://www.unodc.org/e4j/fr/integrity-ethics/module-9/exercises.html).
 - Patel, P. & Kutac, J. (2024). [Implementation of a Privilege and Resilience Walk in Health Professions Education](https://journals.sagepub.com/doi/10.1177/23821205241275354). *Journal of Medical Education and Curricular Development*, 11.
 - University of British Columbia. [Privilege Walk: Variation 1](https://timeandplace.ubc.ca/user-guide/theme-ii/privilege-walk-version-1/) et [Variation 2](https://timeandplace.ubc.ca/user-guide/theme-ii/activity-a-variation-2/).
 
 ## Critiques et retours de pratique
 
-- Bolger, M. (2020). [Why I Don’t Facilitate Privilege Walks Anymore and What I Do Instead](https://medium.com/@MegB/why-i-dont-won-t-facilitate-privilege-walks-anymore-and-what-i-do-instead-380c95490e10). Retour de pratique individuel.
+- Bolger, M. (2018, 16 février). [Why I Don’t Facilitate Privilege Walks Anymore and What I Do Instead](https://medium.com/@MegB/why-i-dont-won-t-facilitate-privilege-walks-anymore-and-what-i-do-instead-380c95490e10). Retour de pratique individuel.
 - Parenti, C. (2021). [The First Privilege Walk](https://nonsite.org/the-first-privilege-walk/). Enquête secondaire polémique utilisée uniquement comme piste historique.
 
 ---
 
 # Note sur les incertitudes historiques
 
-Au 31 juillet 2026, la recherche permet d’attester le Power Shuffle au début des années 1990 et l’influence majeure des textes de McIntosh sur la pédagogie du privilège. Elle ne permet pas d’établir une origine unique de toutes les privilege walks, une date certaine de première création, ni une transition linéaire entre Power Shuffle, marche cumulative et Power Walk à rôles fictifs. Toute formulation publique doit préserver cette incertitude.
+Le contrôle documentaire permet de repérer des traces du Power Shuffle au début des années 1990 et l’influence des textes de McIntosh sur la pédagogie du privilège ; l’édition originale du chapitre reste à vérifier. Elle ne permet pas d’établir une origine unique de toutes les privilege walks, une date certaine de première création, ni une transition linéaire entre Power Shuffle, marche cumulative et Power Walk à rôles fictifs. Toute formulation publique doit préserver cette incertitude.

@@ -47,15 +47,15 @@
         },
         "XP05": {
           "decision": "advance",
-          "explanation": "Jade avance. Elle n’a pas besoin de la chambre accessible et ne rencontre pas ici de difficulté spécifique liée à son profil."
+          "explanation": "La fiche de Jade ne mentionne pas de besoin de chambre accessible ni de conflit de répartition administrative. La simulation ne retient pas ce croisement précis pour elle."
         },
         "XP06": {
           "decision": "advance",
-          "explanation": "Sofia avance. La localisation de la chambre accessible et le classement administratif ne créent pas pour elle d’obstacle particulier."
+          "explanation": "La fiche de Sofia ne décrit pas le conflit entre accès à une chambre adaptée et classement administratif. Ce mécanisme précis n'est pas retenu pour elle dans la simulation."
         },
         "XP07": {
           "decision": "advance",
-          "explanation": "Lou souhaite préserver la confidentialité des informations sur son corps. Dans cette scène, elle ne dépend pas de la chambre accessible et aucun renseignement médical la concernant n’est révélé."
+          "explanation": "Lou souhaite préserver la confidentialité des informations sur son corps. Sa fiche ne précise pas de besoin de chambre accessible; la scène ne décrit pas de transmission de données médicales. Le croisement précis n'est pas retenu."
         },
         "XP08": {
           "decision": "advance",
@@ -153,7 +153,7 @@
         },
         "XP03": {
           "decision": "stay",
-          "explanation": "La famille de Yanis connaît son orientation et le soutient. L’adulte suppose pourtant une réaction hostile à partir de son origine et de sa religion. Ce stéréotype, une idée toute faite sur un groupe, peut l’éloigner de soutiens qui existent réellement. Il serait préférable de l’écouter."
+          "explanation": "La famille de Yanis connaît son orientation et le soutient. Pourtant, l’adulte suppose une réaction hostile à partir de sa culture et de sa religion, sans l’interroger. Ce stéréotype, une idée toute faite sur un groupe, peut conduire à méconnaître les soutiens dont il dispose déjà."
         },
         "XP04": {
           "decision": "advance",
@@ -206,7 +206,7 @@
         },
         "XP02": {
           "decision": "advance",
-          "explanation": "Maya utilise un fauteuil et pourrait subir du validisme, c’est-à-dire des traitements inégaux liés au handicap. La scène cible une forme particulière de validisme : attribuer une identité de genre à l’autisme. Ce croisement n’est pas établi pour Maya."
+          "explanation": "Maya utilise un fauteuil et pourrait subir du validisme : des normes ou pratiques qui désavantagent une personne en raison de son handicap. Ici, l'adulte utilise l'autisme pour mettre en doute l'identité exprimée. Ce croisement n'est pas établi pour Maya."
         },
         "XP03": {
           "decision": "advance",
@@ -662,7 +662,7 @@
         },
         "XP02": {
           "decision": "stay",
-          "explanation": "Maya utilise un fauteuil. L’absence d’ascenseur l’empêche d’accéder de manière autonome à la salle. Le soutien annoncé ne lui est donc pas accessible dans ces conditions."
+          "explanation": "Maya utilise un fauteuil. La salle à l'étage sans ascenseur crée un obstacle à son accès autonome; aucune modalité accessible ni à distance n'est prévue dans la scène."
         },
         "XP03": {
           "decision": "advance",
@@ -678,7 +678,7 @@
         },
         "XP06": {
           "decision": "advance",
-          "explanation": "Sofia pourrait souhaiter participer, notamment comme enfant de deux mères ou alliée. Sa fiche ne précise pas de contrainte d’accès correspondant à celles décrites."
+          "explanation": "Sofia pourrait souhaiter participer, mais la réunion est annoncée pour les élèves LGBT+ et sa fiche ne précise pas si elle est concernée par ce public. Aucun obstacle d'accès de ce type n'est retenu pour elle."
         },
         "XP07": {
           "decision": "advance",

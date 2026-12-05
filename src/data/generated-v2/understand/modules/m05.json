@@ -1386,7 +1386,7 @@
                 [
                   {
                     "type": "text",
-                    "text": "Cadre du prénom choisi et validation contentieuse."
+                    "text": "Cadre du prénom choisi et rejet des recours contre le refus d’abroger la circulaire."
                   }
                 ],
                 [
@@ -1748,7 +1748,7 @@
                     },
                     {
                       "type": "text",
-                      "text": ", 113(3), 2016, p. 566–571 ; voir les corrections publiées sur l’estimation."
+                      "text": ", 113(3), 2016, p. 566–571 ; voir le correctif de 2018 sur l’estimation (https://doi.org/10.1073/pnas.1804429115) et celui de 2019 sur le financement (https://doi.org/10.1073/pnas.1821346116). Ces travaux portent sur une intervention en réseau scolaire, non sur Mosaïque."
                     }
                   ]
                 }
@@ -2371,7 +2371,7 @@
           [
             {
               "type": "text",
-              "text": "Cadre du prénom choisi et validation contentieuse."
+              "text": "Cadre du prénom choisi et rejet des recours contre le refus d’abroger la circulaire."
             }
           ],
           [
@@ -2727,7 +2727,7 @@
               },
               {
                 "type": "text",
-                "text": ", 113(3), 2016, p. 566–571 ; voir les corrections publiées sur l’estimation."
+                "text": ", 113(3), 2016, p. 566–571 ; voir le correctif de 2018 sur l’estimation (https://doi.org/10.1073/pnas.1804429115) et celui de 2019 sur le financement (https://doi.org/10.1073/pnas.1821346116). Ces travaux portent sur une intervention en réseau scolaire, non sur Mosaïque."
               }
             ]
           }
@@ -3050,5 +3050,5 @@
       "Obstacles visibles"
     ]
   },
-  "contentHash": "4eafaa41c6a6417f54024ce48c2bcada3357f6c41dd31a4b5b4047d9834cb214"
+  "contentHash": "83888b549ff14f3c426c985945dd0cc1a3ba678d1b7c498a70b8cb5c9826d3d4"
 }

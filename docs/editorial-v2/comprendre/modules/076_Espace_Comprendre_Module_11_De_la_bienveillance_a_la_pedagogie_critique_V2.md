@@ -15,7 +15,7 @@
 | Dépendances | Modules 01 à 10, en particulier les modules 01, 02, 08 et 09 |
 | Situations Mosaïque utilisées | V04 — Le prénom refusé ; N02 — Le formulaire « Père — Mère » ; N12 — Les informations confidentielles ; I14 — Une histoire ordinaire ; X13 — Une adaptation coordonnée ; X14 — Un accompagnement sans présupposé |
 | Notions principales | Bienveillance ; empathie ; pédagogie critique ; problématisation ; réflexivité ; praxis ; savoir situé ; pouvoir |
-| Contenus datés éventuels | Aucun contenu juridique nouveau ; renvoi aux modules validés pour les cadres datés |
+| Contenus datés éventuels | Aucun contenu juridique nouveau ; renvoi aux modules documentés et en cours de contrôle pour les cadres datés |
 | Références centrales | Paulo Freire, 1968/2000 ; bell hooks, 1994 ; Elizabeth Ellsworth, 1989 ; Donna Haraway, 1988 |
 
 # L’essentiel
@@ -148,7 +148,7 @@ Cette réflexivité ne cherche pas une identité morale parfaite. Elle peut port
 
 ### Pédagogie critique et endoctrinement
 
-Toute pédagogie sélectionne des contenus et des critères. Une approche critique devient dogmatique si elle impose la conclusion, disqualifie toute question ou dissimule sa propre position. Elle s’en distingue en rendant visibles son cadre, ses sources, ses limites et les conditions d’un désaccord argumenté. Elle n’impose aucun engagement militant personnel. Les droits et faits établis ne sont cependant pas soumis à un vote de préférence.
+Toute pédagogie sélectionne des contenus et des critères. Une approche critique devient dogmatique si elle impose la conclusion, disqualifie toute question ou dissimule sa propre position. Elle s’en distingue en rendant visibles son cadre, ses sources, ses limites et les conditions d’un désaccord argumenté. Elle n’impose aucun engagement militant personnel. Le droit positif peut être étudié et discuté comme objet juridique ; les faits doivent être examinés à partir de sources. La dignité et le respect dus aux personnes ne sont pas soumis à un vote.
 
 ### Dialogue, neutralité et impartialité
 

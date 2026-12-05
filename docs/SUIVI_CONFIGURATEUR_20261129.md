@@ -136,3 +136,9 @@ Une seule conversation de développement à la fois sur cette copie de travail, 
 - 108 rétroactions N02–N13 révisées dans la source Markdown et importées. Bilan central 272/533, dont 263 reformulées et 9 conservées ; 32 situations relues. Parité intégrale des 533 décisions et 61 scènes.
 - Build, 440 parties runtime, 212 conversions de liens, parité UI/moteur et 42 essais Chromium réussis ; trois captures examinées. Six arbitrages supplémentaires consignés sans changement de décision.
 - Coordination : 135 propositions V avec identifiants, décisions et textes de départ contrôlés ; 126 textes I présents en trois lots bruts (registre avant/après attendu). Aucun de ces textes n’est intégré à ce stade. Le chantier scientifique dispose de registres de 61 situations, 174 références, 68 entrées de glossaire et 42 concepts ; vérifications documentaires à poursuivre.
+
+## Consolidation scientifique — premier lot texte seul, 5 décembre
+- 20 rétroactions corrigées après rapprochement 05B/05C, 20 fragments institutionnels et harmonisation bibliographique 05A (S001, S023, S034, S043, S045, S046, S047, S060, S152, S162). Concepts conservés, réserves documentaires explicitées ; aucune validation externe.
+- Parité des 61 scènes, 533 décisions et règles; 164 références historiques publiques dans les données générées, 68 notions et 12 modules conservés. Les anciennes routes Comprendre redirigent vers Repères; les modifications des sources historiques ne sont pas une restauration de ces routes.
+- 440 parties runtime, 212 conversions de liens, parité UI/moteur, contrats UI, Éléa, build et 62 essais Chromium réussis (dont 20 nouvelles rétroactions). Lint : 6 avertissements préexistants, 0 erreur.
+- Registre de consolidation post-lot sur Atlas, 261 candidats V/I non intégrés ; décisions A01–A15 et expertises non validées. Aucun changement de moteur, aucune publication.

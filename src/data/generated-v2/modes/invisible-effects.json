@@ -37,7 +37,7 @@
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Jade a une relation avec une fille. La séance ne montre aucune relation heureuse ni situation ordinaire. Elle pourrait renforcer ses inquiétudes à l’idée de parler de sa relation à d’autres personnes."
+          "explanation": "Jade est en couple avec une fille. La séance ne présente aucune relation heureuse ni situation ordinaire. Ce cadrage pourrait renforcer ses inquiétudes à l’idée de parler de sa relation à d’autres personnes."
         },
         "P03": {
           "decision": "stay",
@@ -53,7 +53,7 @@
         },
         "P06": {
           "decision": "stay",
-          "explanation": "Le cadrage peut confirmer l’idée qu’être gay conduit surtout au rejet. Dans un contexte sportif où il reste discret, cela peut renforcer sa vigilance et son choix de ne pas parler de sa relation."
+          "explanation": "La séance présente surtout les risques et ne montre pas de vie LGBT+ heureuse. Mehdi pourrait y trouver peu d’exemples rassurants, notamment lorsqu’il réfléchit à la possibilité de parler de sa relation dans son équipe sportive."
         },
         "P07": {
           "decision": "stay",

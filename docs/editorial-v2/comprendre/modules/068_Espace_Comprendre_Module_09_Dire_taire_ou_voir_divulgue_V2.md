@@ -101,13 +101,13 @@ Les modèles de développement homosexuel ont parfois ordonné la trajectoire au
 
 ### Une généalogie prudente de « coming in »
 
-Une notice atteste un mémoire de DIU de Patrick Papazian intitulé *Coming-in : prise de conscience d’une orientation homosexuelle : affects associés, conséquences sur la sexualité* (2005). Le texte intégral n’a pas été retrouvé dans une archive universitaire publique lors de la recherche. Le titre et la date sont documentés ; une première occurrence absolue ou une « invention » ne le sont pas.
+Une référence secondaire signale un mémoire de Patrick Papazian portant le terme « coming-in » dans son titre, daté de 2005. La notice et le mémoire n’ont pas pu être vérifiés lors du contrôle documentaire. L’origine du terme reste donc non établie.
 
 Natacha Chetcuti-Osorovitz étudie l’autonomination lesbienne comme processus relationnel et social. Cet apport permet de distinguer expérience, catégorie disponible et manière de se dire. Aucune source primaire retrouvée ne permet de lui attribuer l’invention du terme « coming in ». Le module adopte donc une définition de travail sans récit d’origine héroïque.
 
 | Niveau de preuve | Repère |
 |---|---|
-| **Fait établi** | Un mémoire de 2005 portant « coming-in » dans son titre est bibliographiquement attesté ; les travaux de Chetcuti-Osorovitz documentent l’autonomination. |
+| **Fait établi** | Les travaux de Chetcuti-Osorovitz documentent l’autonomination ; l’attribution du mémoire de 2005 reste à vérifier. |
 | **Hypothèse probable** | Plusieurs circulations cliniques, culturelles, militantes et savantes ont contribué aux usages actuels. |
 | **Attribution contestée** | « Une personne a inventé le coming in » ne dispose pas ici d’une source primaire suffisante. |
 | **Absence de preuve suffisante** | Il n’existe pas de définition universitaire unique applicable à toutes les orientations et identités. |
@@ -245,7 +245,7 @@ La circulaire scolaire du 29 septembre 2021 demeure publiée. Lorsqu’un élèv
 - Chetcuti, N. (2010, rééd. 2021). *Se dire lesbienne : vie de couple, sexualité, représentation de soi*. Payot.
 - Chetcuti, N. (2014). « Autonomination lesbienne avec les réseaux numériques ». *Hermès, La Revue*, 69, 39-41. https://shs.cairn.info/revue-hermes-la-revue-2014-2-page-39
 - Goffman, E. (1963). *Stigma: Notes on the Management of Spoiled Identity*. Prentice-Hall. https://cdn.penguin.co.uk/dam-assets/books/9780241548011/9780241548011-sample.pdf
-- Papazian, P. (2005). *Coming-in : prise de conscience d’une orientation homosexuelle : affects associés, conséquences sur la sexualité*. Mémoire de DIU de sexologie, 91 p. Notice : https://catalogue.bigtata.org/cgi-bin/koha/opac-detail.pl?biblionumber=3282
+- Papazian, P. (2005, date signalée). *Coming-in : prise de conscience d’une orientation homosexuelle : affects associés, conséquences sur la sexualité*. Référence secondaire, notice et mémoire non vérifiés ; piste de recherche : https://catalogue.bigtata.org/cgi-bin/koha/opac-detail.pl?biblionumber=3282
 
 ### Recherches scientifiques ou universitaires
 

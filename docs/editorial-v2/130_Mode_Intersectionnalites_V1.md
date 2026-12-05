@@ -187,9 +187,9 @@ La répartition entre les espaces « filles » et « garçons » est réalisée 
 | XP02 — Maya | avance | Maya utilise un fauteuil. La chambre accessible se trouve du côté des filles, ce qui correspond à son identité. Dans cette situation, aucun obstacle supplémentaire n’est retenu pour elle, même si le manque de choix reste discutable. |
 | XP03 — Yanis | avance | Yanis avance. Il n’a pas besoin de la chambre accessible et ses documents ne créent pas de conflit de répartition. Cette situation ne lui impose donc pas d’effort particulier. |
 | XP04 — Charlie | avance | Charlie est non binaire. La répartition entre filles et garçons peut aussi poser problème, mais cette scène se concentre sur le conflit entre accès à la chambre et classement administratif. Charlie ne dépend pas de cette chambre dans son profil. La décision proposée reste discutable. |
-| XP05 — Jade | avance | Jade avance. Elle n’a pas besoin de la chambre accessible et ne rencontre pas ici de difficulté spécifique liée à son profil. |
-| XP06 — Sofia | avance | Sofia avance. La localisation de la chambre accessible et le classement administratif ne créent pas pour elle d’obstacle particulier. |
-| XP07 — Lou | avance | Lou souhaite préserver la confidentialité des informations sur son corps. Dans cette scène, elle ne dépend pas de la chambre accessible et aucun renseignement médical la concernant n’est révélé. |
+| XP05 — Jade | avance | La fiche de Jade ne mentionne pas de besoin de chambre accessible ni de conflit de répartition administrative. La simulation ne retient pas ce croisement précis pour elle. |
+| XP06 — Sofia | avance | La fiche de Sofia ne décrit pas le conflit entre accès à une chambre adaptée et classement administratif. Ce mécanisme précis n'est pas retenu pour elle dans la simulation. |
+| XP07 — Lou | avance | Lou souhaite préserver la confidentialité des informations sur son corps. Sa fiche ne précise pas de besoin de chambre accessible; la scène ne décrit pas de transmission de données médicales. Le croisement précis n'est pas retenu. |
 | XP08 — Noé | avance | Noé est trans, mais il ne dépend pas de la chambre accessible dans ce récit. La répartition selon les documents administratifs pourrait néanmoins lui poser un problème. La décision proposée isole ici le conflit entre accessibilité et classement administratif : c’est une limite du modèle à discuter. |
 
 ---
@@ -259,7 +259,7 @@ Lorsqu’un élève gay racisé parle de son orientation à un adulte du lycée,
 | --- | --- | --- |
 | XP01 — Alex | avance | La fiche d’Alex indique que sa famille la soutient. Un conseil fondé sur un stéréotype familial pourrait également lui nuire, mais le récit étudie un préjugé culturel et religieux précis qui n’est pas établi dans son profil. |
 | XP02 — Maya | avance | Cette situation étudie un conseil fondé sur des suppositions concernant l’origine et la religion d’un élève. La fiche de Maya ne décrit pas cette combinaison ; cela n’exclut pas d’autres préjugés à son égard. |
-| XP03 — Yanis | reste | La famille de Yanis connaît son orientation et le soutient. L’adulte suppose pourtant une réaction hostile à partir de son origine et de sa religion. Ce stéréotype, une idée toute faite sur un groupe, peut l’éloigner de soutiens qui existent réellement. Il serait préférable de l’écouter. |
+| XP03 — Yanis | reste | La famille de Yanis connaît son orientation et le soutient. Pourtant, l’adulte suppose une réaction hostile à partir de sa culture et de sa religion, sans l’interroger. Ce stéréotype, une idée toute faite sur un groupe, peut conduire à méconnaître les soutiens dont il dispose déjà. |
 | XP04 — Charlie | avance | Dans cette scène, l’adulte suppose une réaction familiale à partir de l’origine et de la religion. La fiche de Charlie ne permet pas de lui attribuer cette situation particulière ; sa parole pourrait être disqualifiée autrement. |
 | XP05 — Jade | avance | Jade pourrait également être confrontée à des stéréotypes raciaux sur sa famille. La simulation cible ici un conseil associant origine, pratique religieuse et orientation, combinaison qui n’est pas précisée dans sa fiche. Cette décision n’écarte pas d’autres lectures. |
 | XP06 — Sofia | avance | La reconnaissance des deux mères de Sofia peut soulever d’autres préjugés. Le récit étudie le conseil donné à un élève au sujet de sa propre orientation et de sa famille ; cette situation n’est pas établie pour Sofia. |
@@ -294,7 +294,7 @@ Lorsqu’une personne non binaire et autiste indique son prénom, son pronom et 
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
 | XP01 — Alex | avance | L’identité d’Alex pourrait être contestée à partir d’autres préjugés. Sa fiche ne mentionne pas d’autisme. Le récit isole ici l’utilisation de l’autisme pour mettre en doute l’autodétermination. |
-| XP02 — Maya | avance | Maya utilise un fauteuil et pourrait subir du validisme, c’est-à-dire des traitements inégaux liés au handicap. La scène cible une forme particulière de validisme : attribuer une identité de genre à l’autisme. Ce croisement n’est pas établi pour Maya. |
+| XP02 — Maya | avance | Maya utilise un fauteuil et pourrait subir du validisme : des normes ou pratiques qui désavantagent une personne en raison de son handicap. Ici, l'adulte utilise l'autisme pour mettre en doute l'identité exprimée. Ce croisement n'est pas établi pour Maya. |
 | XP03 — Yanis | avance | La fiche de Yanis ne décrit pas une identité non binaire associée à un diagnostic d’autisme. Le mécanisme précis de cette scène n’est donc pas retenu pour lui. |
 | XP04 — Charlie | reste | Charlie exprime clairement son identité et utilise le pronom « iel ». L’adulte attribue cette parole à l’autisme au lieu de l’écouter. Cette disqualification validiste met en doute sa capacité à se définir : c’est une atteinte à son autodétermination. |
 | XP05 — Jade | avance | La fiche de Jade ne décrit pas le croisement étudié ici. Son expression de genre pourrait susciter d’autres préjugés, sans que cela autorise à lui attribuer un diagnostic. |
@@ -592,11 +592,11 @@ Elle a lieu dans une salle située à l’étage sans ascenseur, à 18 heures ap
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
 | XP01 — Alex | reste | La réunion doit permettre aux élèves LGBT+ de trouver du soutien. Alex utilise un fauteuil ; la salle à l’étage sans ascenseur crée un obstacle physique à sa participation. Une action inclusive sur un point peut exclure sur un autre. |
-| XP02 — Maya | reste | Maya utilise un fauteuil. L’absence d’ascenseur l’empêche d’accéder de manière autonome à la salle. Le soutien annoncé ne lui est donc pas accessible dans ces conditions. |
+| XP02 — Maya | reste | Maya utilise un fauteuil. La salle à l'étage sans ascenseur crée un obstacle à son accès autonome; aucune modalité accessible ni à distance n'est prévue dans la scène. |
 | XP03 — Yanis | avance | La réunion pourrait intéresser Yanis. Sa fiche ne précise pas de difficulté d’accès liée aux transports, aux escaliers ou à l’environnement sensoriel. La simulation ne retient pas d’obstacle supplémentaire pour lui. |
 | XP04 — Charlie | reste | Le bruit et la lumière intense peuvent rendre la participation difficile pour Charlie. Sa fiche mentionne l’autisme, mais les besoins sensoriels varient d’une personne à l’autre : la décision repose ici sur une hypothèse de simulation à discuter avec le groupe. |
 | XP05 — Jade | avance | La réunion pourrait être utile à Jade. Aucun besoin d’accessibilité physique, sensorielle ou géographique n’est précisé dans sa fiche ; le modèle ne retient pas ici d’obstacle supplémentaire. |
-| XP06 — Sofia | avance | Sofia pourrait souhaiter participer, notamment comme enfant de deux mères ou alliée. Sa fiche ne précise pas de contrainte d’accès correspondant à celles décrites. |
+| XP06 — Sofia | avance | Sofia pourrait souhaiter participer, mais la réunion est annoncée pour les élèves LGBT+ et sa fiche ne précise pas si elle est concernée par ce public. Aucun obstacle d'accès de ce type n'est retenu pour elle. |
 | XP07 — Lou | avance | L’aménagement médical de Lou ne suffit pas à déduire des difficultés liées aux escaliers, au bruit ou aux horaires. La simulation ne retient pas ici de besoin d’accessibilité supplémentaire. |
 | XP08 — Noé | reste | La réunion a lieu après le départ des transports scolaires. Dans le profil de Noé, l’éloignement du lycée crée une contrainte géographique. La décision proposée suppose qu’il ne dispose pas d’une autre solution de transport ou d’hébergement pour y assister ; ce point mérite discussion, puisqu’il dépend aussi de l’internat. |
 

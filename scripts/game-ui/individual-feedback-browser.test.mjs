@@ -33,6 +33,13 @@ for(const sid of Array.from({length:12},(_,i)=>"N"+String(i+2).padStart(2,"0")))
 cases.push(["ordinary-norms","N04","P03","P04",320],["ordinary-norms","N07","P08","P04",390],["ordinary-norms","N10","P04","P01",390],["ordinary-norms","N11","P07","P02",320]);
 // Contrôler aussi les hypothèses explicitement signalées pour Charlie et Noé.
 cases.push(["intersectionalities","X12","XP04","XP03",320],["intersectionalities","X12","XP08","XP03",390]);
+// Consolidation scientifique : contrôler les 20 rétroactions effectivement intégrées.
+for(const key of ["V01/P03", "V01/P08", "N01/P05", "N01/P06", "N01/P07", "N01/P08", "N01/P09", "N07/P02", "N09/P09", "N12/P06", "N13/P05", "I01/P02", "I01/P06", "X01/XP05", "X01/XP06", "X01/XP07", "X03/XP03", "X04/XP02", "X12/XP02", "X12/XP06"]){
+ const [sid,cid]=key.split("/");
+ const scene=scenes[sid];
+ const other=Object.keys(scene.feedbacksByCharacter).find(id=>id!==cid);
+ cases.push([scene.modeId==="visible-obstacles"?"discovery":scene.modeId,sid,cid,other,cases.length%2===0?390:1440]);
+}
 const b=await chromium.launch({args:["--no-sandbox"]});
 try{
  for(const [index,[mode,sid,cid,other,width]] of cases.entries()){

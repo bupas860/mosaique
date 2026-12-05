@@ -1256,7 +1256,7 @@
               },
               {
                 "type": "text",
-                "text": " articule organisation spatiale, classement administratif de genre et confidentialité. Retirer le besoin d’accessibilité ou le conflit de classement modifie la scène ; surtout, l’institution les relie en n’offrant qu’une seule chambre et en répartissant les élèves à partir de données administratives."
+                "text": " articule organisation spatiale, classement administratif de genre et confidentialité. Retirer le besoin d’accessibilité ou le conflit de classement modifie la scène ; surtout, l’institution les relie en ne proposant qu’une seule chambre accessible et en répartissant les élèves à partir de données administratives."
               }
             ]
           },
@@ -1274,7 +1274,7 @@
               },
               {
                 "type": "text",
-                "text": " montre une protection. L’équipe associe l’élève à un même plan portant sur déplacement, organisation collective, confidentialité, transport et ressources. Elle ne résout pas un besoin au prix d’un autre. Cette coordination ne rend pas la situation extérieure au pouvoir ; elle transforme qui décide, quelles informations circulent et quelles ressources deviennent utilisables."
+                "text": " montre une protection. L’équipe associe l’élève à une adaptation qui prend en compte l’accessibilité, l’identité de genre, la confidentialité et les ressources de la famille. Le transport et les déplacements peuvent aussi être examinés si nécessaire. L’objectif est de ne pas résoudre un besoin au prix d’un autre. Cette coordination ne rend pas la situation extérieure au pouvoir ; elle transforme qui décide, quelles informations circulent et quelles ressources deviennent utilisables."
               }
             ]
           },
@@ -4023,5 +4023,5 @@
       "Intersectionnalités"
     ]
   },
-  "contentHash": "eb4154827ed3992c3d0017a1825a48ea8aa2f4205da0a278cf25a5c266cfa49d"
+  "contentHash": "afdac4f651a99dc82cf7bf11eca744cd23fc3496bfff1a9470da42a382e8cf29"
 }

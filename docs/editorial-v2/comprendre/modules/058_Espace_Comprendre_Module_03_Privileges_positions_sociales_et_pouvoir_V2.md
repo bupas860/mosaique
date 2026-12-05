@@ -59,7 +59,7 @@ Le formulaire d’une sortie ne comporte que deux rubriques. Sofia vit avec deux
 
 > **Privilège, droit, ressource, protection, pouvoir et absence de toute difficulté ne sont pas des synonymes.**
 
-Un **droit** est une garantie due à tous. Une **ressource** est un moyen mobilisable. Une **protection** réduit un risque ou augmente sécurité, prévisibilité, reconnaissance ou capacité d’agir. Un **privilège** est un avantage relatif ou une absence d’obstacle socialement distribuée. Le **pouvoir** permet de façonner les règles et les accès. Enfin, un avantage dans une scène ne prouve jamais l’absence de difficultés personnelles ou de marginalisation ailleurs.
+Un **droit** est une prérogative ou une garantie reconnue par un cadre juridique, dont le champ et les conditions d’exercice peuvent varier. Une **ressource** est un moyen mobilisable. Une **protection** réduit un risque ou augmente sécurité, prévisibilité, reconnaissance ou capacité d’agir. Un **privilège** est un avantage relatif ou une absence d’obstacle socialement distribuée. Le **pouvoir** permet de façonner les règles et les accès. Enfin, un avantage dans une scène ne prouve jamais l’absence de difficultés personnelles ou de marginalisation ailleurs.
 
 Mosaïque ne doit donc pas appeler privilèges le respect, la non-discrimination, la confidentialité, l’intégrité corporelle, l’éducation ou la sécurité. Certaines personnes bénéficient de leur réalisation ordinaire tandis que d’autres doivent encore les faire reconnaître : l’inégalité porte sur l’effectivité, pas sur la légitimité du droit.
 
@@ -181,7 +181,7 @@ Le formulaire père–mère transforme Sofia en exception administrative. Pour l
 
 ### N12 : institutionnaliser une protection
 
-N12 sépare nom et prénom administratifs, prénom de la vie scolaire, informations accessibles à la famille et informations réservées. Tous les personnages avancent. La protection est anticipée, transparente et non conditionnée à une confession. Elle montre comment une organisation peut redistribuer la capacité d’agir.
+N12 sépare nom et prénom administratifs, prénom de la vie scolaire, informations accessibles à la famille et informations réservées. Tous les personnages avancent. La procédure décrite anticipe la circulation des informations et ne demande aucune confidence personnelle. Elle peut rendre les accès plus prévisibles et illustre comment une organisation peut redistribuer la capacité d’agir. Les habilitations effectives restent à vérifier dans une situation réelle.
 
 Le dispositif reste ponctuel : une procédure protectrice ne prouve pas que toute l’institution est transformée. Mais elle déplace la responsabilité de l’élève qui répare vers l’organisation qui prévoit.
 

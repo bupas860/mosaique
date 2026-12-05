@@ -9,7 +9,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Creighton, A., & Kivel, P. (dir.). (1992). "
+              "text": "Creighton, A., & Kivel, P.. (1992). "
             },
             {
               "type": "emphasis",
@@ -22,7 +22,7 @@
             },
             {
               "type": "text",
-              "text": ". Hunter House. Chapitre « Power Shuffle » crédité à H. Simms, H. Vasquez et R. Sherover."
+              "text": ". Hunter House. Chapitre « Power Shuffle » attribué à H. Simms, H. Vasquez et R. Sherover dans des références ultérieures ; édition originale du chapitre non vérifiée."
             }
           ]
         }
@@ -1053,22 +1053,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Tuchman, G. (1978). "
-            },
-            {
-              "type": "link",
-              "label": [
-                {
-                  "type": "text",
-                  "text": "« The Symbolic Annihilation of Women by the Mass Media »"
-                }
-              ],
-              "href": "https://doi.org/10.1007/978-1-349-62397-6_9",
-              "external": true
-            },
-            {
-              "type": "text",
-              "text": ". Dans G. Tuchman, A. K. Daniels et J. Benét (dir.), "
+              "text": "Tuchman, G. (1978). « The Symbolic Annihilation of Women by the Mass Media ». Dans G. Tuchman, A. K. Daniels et J. Benét (dir.), "
             },
             {
               "type": "emphasis",
@@ -1081,7 +1066,22 @@
             },
             {
               "type": "text",
-              "text": ". Oxford University Press."
+              "text": ". Oxford University Press. "
+            },
+            {
+              "type": "link",
+              "label": [
+                {
+                  "type": "text",
+                  "text": "Réédition 2000"
+                }
+              ],
+              "href": "https://doi.org/10.1007/978-1-349-62397-6_9",
+              "external": true
+            },
+            {
+              "type": "text",
+              "text": "."
             }
           ]
         }
@@ -1093,7 +1093,7 @@
       "status": "Durable ; extension prudente",
       "links": [
         {
-          "label": "« The Symbolic Annihilation of Women by the Mass Media »",
+          "label": "Réédition 2000",
           "href": "https://doi.org/10.1007/978-1-349-62397-6_9"
         }
       ]
@@ -1555,7 +1555,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Papazian, P. (2005). "
+              "text": "Papazian, P. (2005, date signalée). "
             },
             {
               "type": "emphasis",
@@ -1568,14 +1568,14 @@
             },
             {
               "type": "text",
-              "text": ". Mémoire de DIU de sexologie, 91 p. "
+              "text": ". Mémoire signalé par une référence secondaire. "
             },
             {
               "type": "link",
               "label": [
                 {
                   "type": "text",
-                  "text": "Notice bibliographique"
+                  "text": "Piste de notice non vérifiée"
                 }
               ],
               "href": "https://catalogue.bigtata.org/cgi-bin/koha/opac-detail.pl?biblionumber=3282",
@@ -1591,11 +1591,11 @@
       "moduleIds": [
         "M09"
       ],
-      "nature": "Mémoire non consulté intégralement",
-      "status": "Attestation bibliographique seulement",
+      "nature": "Référence non vérifiée",
+      "status": "Ne pas utiliser comme preuve historique",
       "links": [
         {
-          "label": "Notice bibliographique",
+          "label": "Piste de notice non vérifiée",
           "href": "https://catalogue.bigtata.org/cgi-bin/koha/opac-detail.pl?biblionumber=3282"
         }
       ]
@@ -1899,7 +1899,7 @@
               "label": [
                 {
                   "type": "text",
-                  "text": "« Educating Students about Personal Privilege through an Interactive Modified Privilege Walk »"
+                  "text": "« Educating Students about Personal Privilege as a Social Determinant of Health through an Interactive Modified Privilege Walk: A Pilot and Quality Improvement Study »"
                 }
               ],
               "href": "https://scholarworks.iu.edu/journals/index.php/josotl/article/view/35597",
@@ -1932,7 +1932,7 @@
       "status": "Durable ; dispositif précis",
       "links": [
         {
-          "label": "« Educating Students about Personal Privilege through an Interactive Modified Privilege Walk »",
+          "label": "« Educating Students about Personal Privilege as a Social Determinant of Health through an Interactive Modified Privilege Walk: A Pilot and Quality Improvement Study »",
           "href": "https://scholarworks.iu.edu/journals/index.php/josotl/article/view/35597"
         }
       ]
@@ -2052,14 +2052,14 @@
           "content": [
             {
               "type": "text",
-              "text": "Kivel, B. D., & Kivel, P. (1999). "
+              "text": "Kivel, B., & Yaffee, R. (1999). "
             },
             {
               "type": "link",
               "label": [
                 {
                   "type": "text",
-                  "text": "« Critical Thinking and Empathy as Necessary Components of Social Responsibility »"
+                  "text": "« Social Responsibility Revisited: Critical Thinking and Empathy as Necessary Components of Social Change »"
                 }
               ],
               "href": "https://www.nrpa.org/globalassets/journals/schole/1999/schole-volume-14-pp-69-89.pdf",
@@ -2080,7 +2080,7 @@
             },
             {
               "type": "text",
-              "text": ", 14, 69–89."
+              "text": ", 14(1), 69–89. DOI : https://doi.org/10.1080/1937156X.1999.11949441."
             }
           ]
         }
@@ -2092,7 +2092,7 @@
       "status": "Durable",
       "links": [
         {
-          "label": "« Critical Thinking and Empathy as Necessary Components of Social Responsibility »",
+          "label": "« Social Responsibility Revisited: Critical Thinking and Empathy as Necessary Components of Social Change »",
           "href": "https://www.nrpa.org/globalassets/journals/schole/1999/schole-volume-14-pp-69-89.pdf"
         }
       ]
@@ -2811,7 +2811,7 @@
         "M05"
       ],
       "nature": "Expérience en réseau scolaire",
-      "status": "Durable ; correction publiée sur l’estimation",
+      "status": "Durable ; correctifs 2018 (estimation) et 2019 (financement)",
       "links": [
         {
           "label": "« Changing Climates of Conflict »",
@@ -6871,7 +6871,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Bolger, M. (2020). "
+              "text": "Bolger, M. (2018, 16 février). "
             },
             {
               "type": "link",
@@ -7290,7 +7290,7 @@
           "content": [
             {
               "type": "text",
-              "text": "Joint Learning Initiative on Faith & Local Communities. (2019). "
+              "text": "Episcopal Relief & Development (sans date indiquée). "
             },
             {
               "type": "link",
@@ -7319,7 +7319,7 @@
         "M02"
       ],
       "nature": "Guide associatif de facilitation",
-      "status": "Daté ; variante de pratique",
+      "status": "Date non imprimée ; variante de pratique",
       "links": [
         {
           "label": "Power Walk",

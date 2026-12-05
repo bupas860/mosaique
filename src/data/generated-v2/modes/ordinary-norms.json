@@ -49,23 +49,23 @@
         },
         "P05": {
           "decision": "advance",
-          "explanation": "Sofia vit avec ses deux mères, mais cette liste ne donne pas d’information sur sa famille. Dans cette situation précise, la procédure ne crée pas d’obstacle supplémentaire pour elle."
+          "explanation": "Sofia vit avec deux mères. La scène ne décrit pas d'information familiale sur la liste; aucun obstacle supplémentaire de ce type n'est retenu pour elle."
         },
         "P06": {
           "decision": "advance",
-          "explanation": "Son orientation n’est pas inscrite sur la liste administrative. Il n’a pas à corriger une donnée ni à révéler sa vie privée."
+          "explanation": "La scène ne décrit pas d'information sur l'orientation de Mehdi dans la liste. La simulation ne retient pas ici de risque spécifique de dévoilement de son orientation."
         },
         "P07": {
           "decision": "advance",
-          "explanation": "Son aromantisme et son asexualité ne figurent pas dans les informations administratives. La scène ne produit pas d’obstacle spécifique pour elle."
+          "explanation": "La scène ne précise pas que la liste comporte des informations sur les attirances de Camille. Le modèle ne retient pas ici de risque spécifique de dévoilement de son orientation."
         },
         "P08": {
           "decision": "advance",
-          "explanation": "Lou souhaite que les informations concernant son corps restent confidentielles. Dans ce récit, la liste ne contient pas cette information. La simulation ne retient donc pas d’obstacle supplémentaire pour elle."
+          "explanation": "Lou souhaite que les informations concernant son corps restent confidentielles. La scène ne décrit pas leur présence dans la liste; la simulation ne retient pas cet obstacle spécifique."
         },
         "P09": {
           "decision": "advance",
-          "explanation": "Sa bisexualité n’est pas visible dans les informations administratives. La situation ne l’oblige pas à se dévoiler ni à modifier une donnée."
+          "explanation": "La scène ne décrit pas d'information sur la bisexualité d'Inès dans la liste. Le modèle ne retient pas ici de risque spécifique de dévoilement lié à cette information."
         }
       }
     },
@@ -415,7 +415,7 @@
         },
         "P02": {
           "decision": "stay",
-          "explanation": "Jade choisit à qui parler de son orientation. Elle pourrait surveiller ses gestes de peur que d’autres élèves les interprètent comme une attirance. Cette hypervigilance, le fait de rester constamment sur ses gardes, vient du risque d’être soupçonnée, pas de son orientation en elle-même."
+          "explanation": "Jade choisit à qui parler de son orientation. Elle pourrait être particulièrement attentive à la façon dont ses gestes sont interprétés, par crainte de suppositions. Cette vigilance peut devenir une hypervigilance, c’est-à-dire une attention soutenue aux signes de menace. Ce risque tient au contexte, pas à son orientation elle-même."
         },
         "P03": {
           "decision": "stay",
@@ -569,7 +569,7 @@
         },
         "P09": {
           "decision": "stay",
-          "explanation": "Inès se voit demander d’évaluer sa tenue en fonction du regard supposé des garçons. Cette sexualisation des vêtements, le fait de leur attribuer une signification sexuelle, déplace sur elle une responsabilité qui appartient à chacun."
+          "explanation": "La règle demande à Inès d’adapter sa tenue aux réactions supposées des garçons. On peut y lire une sexualisation des vêtements, c’est-à-dire le fait de leur attribuer une signification sexuelle. La règle fait surtout porter sur les filles la responsabilité de l’attention des autres."
         }
       }
     },
@@ -746,7 +746,7 @@
         },
         "P06": {
           "decision": "advance",
-          "explanation": "Mehdi choisit les contextes où il parle de sa relation. L’organisation limite la circulation d’informations personnelles aux personnes qui en ont réellement besoin, au lieu de les rendre automatiquement accessibles."
+          "explanation": "Mehdi choisit les contextes où il parle de sa relation. Distinguer les informations accessibles à la famille de celles réservées aux professionnels concernés peut limiter les transmissions inutiles et l'aider à préserver sa vie privée."
         },
         "P07": {
           "decision": "advance",
@@ -805,7 +805,7 @@
         },
         "P05": {
           "decision": "advance",
-          "explanation": "Sofia dispose, comme les autres, d’un espace confidentiel pour signaler ses besoins éventuels. Sa famille n’a pas à être expliquée pour pouvoir demander une adaptation."
+          "explanation": "Sofia peut signaler ses besoins éventuels lors d'un échange individuel. Cette possibilité est ouverte à tous, sans devoir expliquer sa famille devant la classe."
         },
         "P06": {
           "decision": "advance",

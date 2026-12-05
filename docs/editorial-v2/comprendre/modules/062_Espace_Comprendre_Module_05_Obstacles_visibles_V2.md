@@ -229,7 +229,7 @@ Après V04, examiner les listes et la circulation du prénom. Après V05, examin
 |---|---|---|---|
 | [Code de l’éducation, art. L. 111-6](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045289043). | Source officielle primaire | Prévention, détection et réponse coordonnée au harcèlement. | Ne qualifie pas chaque scène fictive. |
 | [Code pénal, art. 222-33-2-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045289333). | Source officielle primaire | Délit de harcèlement scolaire. | Application factuelle et probatoire. |
-| [Circulaire du 29 septembre 2021](https://www.education.gouv.fr/bo/21/Hebdo36/MENE2128373C.htm) et [CE, 29 décembre 2023](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2023-12-29/463697). | Instruction et jurisprudence | Cadre du prénom choisi et validation contentieuse. | Conditions précises ; ne remplace pas l’analyse d’un cas. |
+| [Circulaire du 29 septembre 2021](https://www.education.gouv.fr/bo/21/Hebdo36/MENE2128373C.htm) et [CE, 29 décembre 2023](https://www.conseil-etat.fr/fr/arianeweb/CE/decision/2023-12-29/463697). | Instruction et jurisprudence | Cadre du prénom choisi et rejet des recours contre le refus d’abroger la circulaire. | Conditions précises ; ne remplace pas l’analyse d’un cas. |
 | Salmivalli et al., [1996](https://doi.org/10.1002/(SICI)1098-2337(1996)22:1%3C1::AID-AB1%3E3.0.CO;2-T). | Étude empirique | Harcèlement comme processus de groupe. | Terrain finlandais et âge restreint. |
 | Polanin, Espelage & Pigott, [2012](https://doi.org/10.1080/02796015.2012.12087375). | Méta-analyse | Effet moyen des programmes sur l’intervention des témoins. | Peu d’études, mesures hétérogènes. |
 | Poteat & Vecho, [2016](https://doi.org/10.1016/j.jsp.2015.10.002). | Étude scolaire | Intervention face aux comportements homophobes. | Corrélation, non causalité. |
@@ -246,7 +246,7 @@ Après V04, examiner les listes et la circulation du prénom. Après V05, examin
 
 ### Recherches scientifiques ou universitaires
 
-- Paluck, Elizabeth L., Hana Shepherd & Peter M. Aronow, [“Changing Climates of Conflict: A Social Network Experiment in 56 Schools”](https://doi.org/10.1073/pnas.1514483113), *PNAS*, 113(3), 2016, p. 566–571 ; voir les corrections publiées sur l’estimation.
+- Paluck, Elizabeth L., Hana Shepherd & Peter M. Aronow, [“Changing Climates of Conflict: A Social Network Experiment in 56 Schools”](https://doi.org/10.1073/pnas.1514483113), *PNAS*, 113(3), 2016, p. 566–571 ; voir le correctif de 2018 sur l’estimation (https://doi.org/10.1073/pnas.1804429115) et celui de 2019 sur le financement (https://doi.org/10.1073/pnas.1821346116). Ces travaux portent sur une intervention en réseau scolaire, non sur Mosaïque.
 - Polanin, Joshua R., Dorothy L. Espelage & Therese D. Pigott, [“A Meta-Analysis of School-Based Bullying Prevention Programs’ Effects on Bystander Intervention Behavior”](https://doi.org/10.1080/02796015.2012.12087375), *School Psychology Review*, 41(1), 2012, p. 47–65.
 - Poteat, V. Paul & Olivier Vecho, [“Who Intervenes against Homophobic Behavior? Attributes That Distinguish Active Bystanders”](https://doi.org/10.1016/j.jsp.2015.10.002), *Journal of School Psychology*, 54, 2016, p. 17–28.
 - Salmivalli, Christina, Kirsti Lagerspetz, Kaj Björkqvist, Karin Österman & Ari Kaukiainen, [“Bullying as a Group Process”](https://doi.org/10.1002/(SICI)1098-2337(1996)22:1%3C1::AID-AB1%3E3.0.CO;2-T), *Aggressive Behavior*, 22(1), 1996, p. 1–15.

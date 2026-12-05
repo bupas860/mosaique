@@ -197,7 +197,7 @@ Ce module ne permet pas :
 2. Les personnages sont fictifs.
 3. Les biographies visibles par le joueur ne sont pas toutes connues dans la fiction.
 4. Les réponses portent sur la scène et ses informations.
-5. Chacun peut passer une question personnelle ; l’analyse professionnelle à la troisième personne est privilégiée.
+5. Aucune réponse autobiographique n’est demandée. Chacun peut garder le silence ou choisir une activité alternative sans justification publique ; l’analyse des personnages fictifs est privilégiée. Cette modalité ne dispense pas de l’enseignement prévu.
 6. Le désaccord argumenté est possible.
 7. Attaque, insulte, tentative de dévoilement et mise en cause d’une légitimité seront interrompues.
 8. Une information personnelle confiée dans le groupe ne doit pas être retransmise.
@@ -229,7 +229,7 @@ Le groupe ne vote ni sur l’existence d’une identité, ni sur le respect, un 
 | Stéréotype | Nommer la généralisation | Revenir au profil sans solliciter un témoin concerné |
 | Propos discriminatoire ou attaque | Interrompre et rappeler la frontière | Protéger, documenter ou appliquer la procédure selon la gravité |
 | Tentative de divulgation | Stopper sans confirmer ni répéter | Parler en privé et limiter la circulation |
-| Témoignage personnel | Remercier sans demander de détails | Vérifier le consentement avant de poursuivre publiquement |
+| Témoignage personnel | Accueillir la parole sans demander de détails | Proposer un échange individuel avec un personnel compétent ; ne pas prolonger publiquement le témoignage intime |
 | Détresse | Proposer pause et relais | Ne pas diagnostiquer devant le groupe |
 | Révélation préoccupante | Écouter sans enquête contradictoire | Expliquer les limites de confidentialité et appliquer la procédure du rôle |
 
@@ -237,7 +237,7 @@ Le groupe ne vote ni sur l’existence d’une identité, ni sur le respect, un 
 
 - Harcèlement : pHARe et **3018**, gratuit, anonyme et confidentiel, 7 jours sur 7, de 9 h à 23 h.
 - Enfance en danger ou en risque : **119**, 24 heures sur 24, et procédures locales.
-- **Danger grave ou imminent :** services d’urgence **17** ou **112** ; **114** par SMS, application ou site pour les personnes sourdes, sourdaveugles, malentendantes ou aphasiques.
+- **Urgence médicale :** **15** ou **112**. **Menace ou violence nécessitant une intervention de police ou de gendarmerie :** **17** ou **112**. Le **114** est accessible par SMS, application ou site aux personnes sourdes, sourdaveugles, malentendantes ou aphasiques. Le 119 et le 3018 ne remplacent pas les secours immédiats.
 - Prévention du suicide : **3114**, gratuit, 24 heures sur 24 et 7 jours sur 7 ; urgence immédiate vers les secours.
 - Discriminations : Défenseur des droits, **3928** et antidiscriminations.fr.
 

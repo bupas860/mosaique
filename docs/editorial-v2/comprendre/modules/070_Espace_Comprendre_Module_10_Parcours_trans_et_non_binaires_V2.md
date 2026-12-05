@@ -236,7 +236,7 @@ L’OMS classe l’incongruence dans la santé sexuelle, hors des troubles menta
 
 ## Droit et institutions — vérifié le 31 juillet 2026
 
-La circulaire scolaire du 29 septembre 2021 indique que les parcours ne sont pas nécessairement linéaires ou médicaux. Elle encadre, dans son champ et sous certaines conditions, le dialogue avec la famille, le prénom choisi et les espaces. Le Conseil d’État a rejeté le 29 décembre 2023 les recours demandant son retrait.
+La circulaire scolaire du 29 septembre 2021 indique que les parcours ne sont pas nécessairement linéaires ou médicaux. Elle encadre, dans son champ et sous certaines conditions, le dialogue avec la famille, le prénom choisi et les espaces. Le Conseil d’État a rejeté le 29 décembre 2023 les recours contre le refus d’abroger cette circulaire.
 
 Les articles 61-5 et 61-6 du Code civil organisent, pour les personnes majeures ou mineures émancipées, une procédure judiciaire de modification de la mention du sexe à l’état civil ; l’absence de traitement, d’opération ou de stérilisation ne peut motiver un refus. Au 31 juillet 2026, l’état civil français ne prévoit pas de mention de sexe autre que masculin ou féminin. La Cour de cassation l’a affirmé en 2017 ; la CEDH a conclu en 2023, dans *Y c. France*, à l’absence de violation de l’article 8 dans l’affaire examinée. Ces constats datés portent sur le marqueur d’état civil, non sur la légitimité des identités non binaires.
 

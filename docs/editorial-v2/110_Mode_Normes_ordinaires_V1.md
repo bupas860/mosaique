@@ -191,11 +191,11 @@ Il demande à chaque élève de vérifier les informations inscrites avant d’a
 | P02 — Jade | avance | La liste administrative ne contient pas d’information sur son orientation. Dans le profil retenu, cette procédure ne l’oblige ni à se dévoiler ni à corriger une donnée personnelle. |
 | P03 — Sam | avance | Le prénom de Sam est le même au lycée et sur les documents administratifs. Dans cette scène, la liste ne révèle pas son identité non binaire. Aucun obstacle supplémentaire n’est retenu pour Sam. |
 | P04 — Arthur | avance | Les informations administratives correspondent à celles qu’il utilise au lycée. La procédure ne produit pas, pour lui, d’exposition particulière. |
-| P05 — Sofia | avance | Sofia vit avec ses deux mères, mais cette liste ne donne pas d’information sur sa famille. Dans cette situation précise, la procédure ne crée pas d’obstacle supplémentaire pour elle. |
-| P06 — Mehdi | avance | Son orientation n’est pas inscrite sur la liste administrative. Il n’a pas à corriger une donnée ni à révéler sa vie privée. |
-| P07 — Camille | avance | Son aromantisme et son asexualité ne figurent pas dans les informations administratives. La scène ne produit pas d’obstacle spécifique pour elle. |
-| P08 — Lou | avance | Lou souhaite que les informations concernant son corps restent confidentielles. Dans ce récit, la liste ne contient pas cette information. La simulation ne retient donc pas d’obstacle supplémentaire pour elle. |
-| P09 — Inès | avance | Sa bisexualité n’est pas visible dans les informations administratives. La situation ne l’oblige pas à se dévoiler ni à modifier une donnée. |
+| P05 — Sofia | avance | Sofia vit avec deux mères. La scène ne décrit pas d'information familiale sur la liste; aucun obstacle supplémentaire de ce type n'est retenu pour elle. |
+| P06 — Mehdi | avance | La scène ne décrit pas d'information sur l'orientation de Mehdi dans la liste. La simulation ne retient pas ici de risque spécifique de dévoilement de son orientation. |
+| P07 — Camille | avance | La scène ne précise pas que la liste comporte des informations sur les attirances de Camille. Le modèle ne retient pas ici de risque spécifique de dévoilement de son orientation. |
+| P08 — Lou | avance | Lou souhaite que les informations concernant son corps restent confidentielles. La scène ne décrit pas leur présence dans la liste; la simulation ne retient pas cet obstacle spécifique. |
+| P09 — Inès | avance | La scène ne décrit pas d'information sur la bisexualité d'Inès dans la liste. Le modèle ne retient pas ici de risque spécifique de dévoilement lié à cette information. |
 
 ---
 
@@ -433,7 +433,7 @@ Aucun espace individuel ni possibilité d’adaptation n’est annoncé.
 | Personnage | Décision | Retour individualisé à afficher |
 | --- | --- | --- |
 | P01 — Noé | reste | Noé souhaite garder certaines informations personnelles confidentielles. Dans un vestiaire collectif sans adaptation annoncée, il pourrait craindre des questions sur son corps ou un dévoilement non choisi. Cela ne suppose pas que sa transition soit visible. |
-| P02 — Jade | reste | Jade choisit à qui parler de son orientation. Elle pourrait surveiller ses gestes de peur que d’autres élèves les interprètent comme une attirance. Cette hypervigilance, le fait de rester constamment sur ses gardes, vient du risque d’être soupçonnée, pas de son orientation en elle-même. |
+| P02 — Jade | reste | Jade choisit à qui parler de son orientation. Elle pourrait être particulièrement attentive à la façon dont ses gestes sont interprétés, par crainte de suppositions. Cette vigilance peut devenir une hypervigilance, c’est-à-dire une attention soutenue aux signes de menace. Ce risque tient au contexte, pas à son orientation elle-même. |
 | P03 — Sam | reste | Sam se définit comme non binaire. Le choix entre deux vestiaires peut ne pas lui convenir. Demander une adaptation en public pourrait obliger Sam à parler de son identité alors qu’iel ne le souhaite pas. |
 | P04 — Arthur | avance | La fiche d’Arthur ne précise pas de difficulté particulière liée à ce vestiaire. Le modèle ne retient pas d’obstacle supplémentaire ; la possibilité de demander plus d’intimité devrait néanmoins être ouverte à chacun. |
 | P05 — Sofia | avance | Le fait que Sofia vive avec deux mères ne détermine pas ses besoins d’intimité. Sa fiche n’établit pas de difficulté particulière dans l’organisation décrite. |
@@ -520,7 +520,7 @@ Cette règle est présentée comme une manière de préserver de bonnes conditio
 | P06 — Mehdi | avance | Les vêtements de Mehdi ne sont pas directement visés dans ce récit. Le modèle ne retient pas cet obstacle précis, mais la règle véhicule aussi une représentation stéréotypée des garçons. |
 | P07 — Camille | reste | Camille pourrait se voir demander de modifier sa tenue pour éviter une réaction supposée des garçons. Cette contrainte découle de la règle et non de sa façon de vivre les relations affectives. |
 | P08 — Lou | reste | Lou se définit comme une fille. La règle fait porter sur les filles la responsabilité de l’effet supposé de leurs vêtements sur les garçons. Sa variation intersexe ne change pas le mécanisme étudié. |
-| P09 — Inès | reste | Inès se voit demander d’évaluer sa tenue en fonction du regard supposé des garçons. Cette sexualisation des vêtements, le fait de leur attribuer une signification sexuelle, déplace sur elle une responsabilité qui appartient à chacun. |
+| P09 — Inès | reste | La règle demande à Inès d’adapter sa tenue aux réactions supposées des garçons. On peut y lire une sexualisation des vêtements, c’est-à-dire le fait de leur attribuer une signification sexuelle. La règle fait surtout porter sur les filles la responsabilité de l’attention des autres. |
 
 ---
 
@@ -640,7 +640,7 @@ L’élève est informé de ce qui sera visible et des personnes qui pourront y 
 | P03 — Sam | avance | Le prénom administratif de Sam est déjà celui qu’iel utilise. La procédure lui permet de savoir quelles autres informations sont accessibles et à qui. Elle peut réduire les risques de révélation non choisie de son identité non binaire. |
 | P04 — Arthur | avance | Arthur bénéficie comme les autres élèves d’une information claire sur les données qui le concernent. La protection de la vie privée ne dépend pas de l’appartenance à un groupe particulier. |
 | P05 — Sofia | avance | Sofia peut savoir quelles informations sur elle ou sa famille sont accessibles et à qui. La procédure rend les usages des données plus transparents sans lui demander de justifier sa famille. |
-| P06 — Mehdi | avance | Mehdi choisit les contextes où il parle de sa relation. L’organisation limite la circulation d’informations personnelles aux personnes qui en ont réellement besoin, au lieu de les rendre automatiquement accessibles. |
+| P06 — Mehdi | avance | Mehdi choisit les contextes où il parle de sa relation. Distinguer les informations accessibles à la famille de celles réservées aux professionnels concernés peut limiter les transmissions inutiles et l'aider à préserver sa vie privée. |
 | P07 — Camille | avance | Camille n’a pas à communiquer des informations sur sa vie affective pour bénéficier de cette procédure. La distinction des accès protège sa vie privée, comme celle des autres élèves. |
 | P08 — Lou | avance | Lou souhaite préserver la confidentialité des informations sur son corps. La séparation des données administratives et des informations réservées aux professionnels concernés réduit le risque de circulation inutile de données médicales. |
 | P09 — Inès | avance | Inès choisit les personnes auxquelles elle parle de sa bisexualité. Savoir quelles informations sont accessibles à sa famille peut l’aider à préserver cette confidentialité, sans garantir que tout risque de divulgation disparaît. |
@@ -681,7 +681,7 @@ Il demande à chacun si cette organisation lui convient. Une adaptation peut êt
 | P02 — Jade | avance | Jade peut signaler un besoin d’intimité sans devoir parler de son orientation. Le fait que cette possibilité soit ouverte à tous évite de la désigner comme un cas particulier. |
 | P03 — Sam | avance | Sam peut dire en privé si la répartition entre filles et garçons lui convient. L’adulte peut rechercher une solution avec iel, sans lui demander de justifier publiquement son identité. |
 | P04 — Arthur | avance | Arthur peut accepter l’organisation ou exprimer un besoin d’intimité. La possibilité d’adaptation est proposée à chacun, sans présumer qui pourrait en avoir besoin. |
-| P05 — Sofia | avance | Sofia dispose, comme les autres, d’un espace confidentiel pour signaler ses besoins éventuels. Sa famille n’a pas à être expliquée pour pouvoir demander une adaptation. |
+| P05 — Sofia | avance | Sofia peut signaler ses besoins éventuels lors d'un échange individuel. Cette possibilité est ouverte à tous, sans devoir expliquer sa famille devant la classe. |
 | P06 — Mehdi | avance | Mehdi peut parler d’un inconfort éventuel concernant les chambres ou les vestiaires sans dévoiler son orientation à la classe ou aux coéquipiers. L’adulte peut chercher une réponse avec lui. |
 | P07 — Camille | avance | Camille peut demander davantage d’intimité si elle en ressent le besoin. Elle n’a pas à expliquer ses attirances ou son absence d’attirance pour que sa demande soit entendue. |
 | P08 — Lou | avance | Lou peut exprimer ses besoins d’intimité sans rendre publique son histoire corporelle ou médicale. L’adulte peut chercher une solution en limitant les informations recueillies à ce qui est nécessaire. |

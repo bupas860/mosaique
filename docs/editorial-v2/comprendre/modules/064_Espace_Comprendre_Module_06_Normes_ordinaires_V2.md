@@ -175,7 +175,7 @@ Les deux rubriques traitent une configuration comme universelle. Sofia doit rend
 
 ### N03 — visibilité par défaut
 
-L’ENT partage un intitulé avec le compte familial. La situation varie selon les informations déjà connues dans le profil. Le levier consiste à examiner finalité, destinataires, nécessité et options de visibilité, non à promettre une confidentialité absolue.
+L’ENT partage un intitulé avec le compte familial. L’intitulé révèle une participation à l’activité, non une orientation ou une identité certaine. Les risques diffèrent selon les informations connues de la famille et les souhaits du personnage ; une information déjà connue ne vaut pas accord pour toute nouvelle transmission. Le levier consiste à examiner finalité, destinataires, nécessité et options de visibilité, non à promettre une confidentialité absolue.
 
 ### N06 et N07 — classement et espace
 
@@ -183,7 +183,7 @@ N06 classe les élèves et distribue des contenus ; N07 ajoute l’exposition co
 
 ### N12 — informations séparées
 
-La protection repose sur la distinction des données, les habilitations et l’information de l’élève. Elle illustre la minimisation et la prévisibilité. Elle ne vaut pas audit de sécurité informatique.
+La procédure distingue les données et les catégories de destinataires et informe l’élève. Elle vise une meilleure maîtrise de la circulation des informations ; elle ne démontre pas à elle seule que les habilitations techniques sont correctement configurées. Elle illustre la minimisation et la prévisibilité. Elle ne vaut pas audit de sécurité informatique.
 
 ### N13 — adaptation préparée en privé
 

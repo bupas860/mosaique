@@ -197,12 +197,12 @@ Dans la cour, plusieurs élèves lancent un jeu : « Si tu bouges, tu es gay. »
 | --- | --- | --- |
 | P01 — Noé | reste | Noé se définit comme hétérosexuel. Pourtant, il peut lui aussi être confronté à une forme de « police de la masculinité » : certains garçons surveillent ou critiquent les comportements des autres lorsqu’ils ne correspondent pas à ce qu’ils attendent d’un garçon. Dans ce jeu, être gay est présenté comme une punition. Noé pourrait craindre d’être jugé ou pris pour cible. |
 | P02 — Jade | reste | Jade choisit à qui parler de sa relation avec une fille. Puisque le jeu fait de l’homosexualité un motif de moquerie, elle pourrait hésiter davantage à en parler. |
-| P03 — Sam | reste | Les amis de Sam respectent son identité non binaire. Mais dans cette cour, le jeu utilise une identité LGBT+ pour se moquer. Sam pourrait craindre que d’autres identités soient également tournées en ridicule. |
+| P03 — Sam | reste | Les amis de Sam respectent son identité non binaire. Dans cette cour, l'homosexualité sert de motif de moquerie. Sam pourrait craindre que d'autres orientations ou identités soient également tournées en ridicule. |
 | P04 — Arthur | reste | Arthur aime le théâtre et la danse et porte parfois du vernis. Certains élèves peuvent le supposer gay à cause de ces goûts. Le jeu risque de renforcer cette pression à se comporter comme ils attendent d’un garçon. |
 | P05 — Sofia | reste | Sofia vit avec ses deux mères. Entendre les autres utiliser le mot « gay » comme une punition pourrait lui donner l’impression que la relation de ses mères est aussi tournée en ridicule. |
 | P06 — Mehdi | reste | Mehdi fréquente un garçon et n’en a pas parlé à ses coéquipiers. Entendre le mot « gay » utilisé comme une punition pourrait lui faire craindre des moqueries s’il parle de sa relation. |
 | P07 — Camille | avance | Camille ne ressent ni attirance romantique ni attirance sexuelle. Le jeu ne vise pas directement ces caractéristiques et, dans ce récit, aucun obstacle supplémentaire n’est retenu pour elle. Cela ne rend pas le jeu acceptable. |
-| P08 — Lou | avance | Lou est une fille intersexe et souhaite garder cette information privée. Le jeu ne parle pas de cette caractéristique et ne la révèle pas. Dans ce scénario, aucun obstacle supplémentaire n’est retenu pour elle, sans que cela rende la plaisanterie acceptable. |
+| P08 — Lou | avance | Lou se définit comme une fille. Elle présente une variation intersexe et souhaite garder cette information privée. Le jeu ne mentionne pas cette caractéristique. Aucun obstacle spécifique supplémentaire n’est retenu pour elle dans cette scène ; cela ne rend pas la plaisanterie acceptable. |
 | P09 — Inès | reste | Seule une amie proche connaît la bisexualité d’Inès. Puisque le jeu utilise l’homosexualité comme un motif de moquerie, Inès pourrait hésiter à parler de son orientation. |
 
 ---

@@ -1524,7 +1524,7 @@
             "content": [
               {
                 "type": "text",
-                "text": "La circulaire scolaire du 29 septembre 2021 indique que les parcours ne sont pas nécessairement linéaires ou médicaux. Elle encadre, dans son champ et sous certaines conditions, le dialogue avec la famille, le prénom choisi et les espaces. Le Conseil d’État a rejeté le 29 décembre 2023 les recours demandant son retrait."
+                "text": "La circulaire scolaire du 29 septembre 2021 indique que les parcours ne sont pas nécessairement linéaires ou médicaux. Elle encadre, dans son champ et sous certaines conditions, le dialogue avec la famille, le prénom choisi et les espaces. Le Conseil d’État a rejeté le 29 décembre 2023 les recours contre le refus d’abroger cette circulaire."
               }
             ]
           },
@@ -3396,5 +3396,5 @@
       "Effets invisibles"
     ]
   },
-  "contentHash": "367748d7b0098a930391523a3e87291433e65c1163f88ec6eb60ca637862b52d"
+  "contentHash": "115065be24cd2a09388383f1e648608bf988abe47d0faec6ec81359e7b99a878"
 }

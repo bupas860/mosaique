@@ -1412,7 +1412,7 @@
                   "content": [
                     {
                       "type": "text",
-                      "text": "Chacun peut passer une question personnelle ; l’analyse professionnelle à la troisième personne est privilégiée."
+                      "text": "Aucune réponse autobiographique n’est demandée. Chacun peut garder le silence ou choisir une activité alternative sans justification publique ; l’analyse des personnages fictifs est privilégiée. Cette modalité ne dispense pas de l’enseignement prévu."
                     }
                   ]
                 }
@@ -1774,13 +1774,13 @@
                 [
                   {
                     "type": "text",
-                    "text": "Remercier sans demander de détails"
+                    "text": "Accueillir la parole sans demander de détails"
                   }
                 ],
                 [
                   {
                     "type": "text",
-                    "text": "Vérifier le consentement avant de poursuivre publiquement"
+                    "text": "Proposer un échange individuel avec un personnel compétent ; ne pas prolonger publiquement le témoignage intime"
                   }
                 ]
               ],
@@ -1898,13 +1898,52 @@
                       "children": [
                         {
                           "type": "text",
-                          "text": "Danger grave ou imminent :"
+                          "text": "Urgence médicale :"
                         }
                       ]
                     },
                     {
                       "type": "text",
-                      "text": " services d’urgence "
+                      "text": " "
+                    },
+                    {
+                      "type": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "15"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " ou "
+                    },
+                    {
+                      "type": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "112"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": ". "
+                    },
+                    {
+                      "type": "strong",
+                      "children": [
+                        {
+                          "type": "text",
+                          "text": "Menace ou violence nécessitant une intervention de police ou de gendarmerie :"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "text",
+                      "text": " "
                     },
                     {
                       "type": "strong",
@@ -1930,7 +1969,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " ; "
+                      "text": ". Le "
                     },
                     {
                       "type": "strong",
@@ -1943,7 +1982,7 @@
                     },
                     {
                       "type": "text",
-                      "text": " par SMS, application ou site pour les personnes sourdes, sourdaveugles, malentendantes ou aphasiques."
+                      "text": " est accessible par SMS, application ou site aux personnes sourdes, sourdaveugles, malentendantes ou aphasiques. Le 119 et le 3018 ne remplacent pas les secours immédiats."
                     }
                   ]
                 }
@@ -4078,5 +4117,5 @@
       "Les quatre focales et Découverte"
     ]
   },
-  "contentHash": "d0707227c908b59475299bfecea7cf2f0ecf927daa340bf8db2f8662b55c92d3"
+  "contentHash": "f4cbe5ea31f46bd1082f7aa20fc302cb4d18809340b68195fc365b2c45e92b0e"
 }
